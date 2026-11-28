@@ -91,23 +91,36 @@
       "source": "GHIN handicap history screenshot supplied by Ian on 2026-11-22 (Screenshot 2026-11-22 at 15.25.09.png)"
     },
     {
+      "date": "2026-11-28",
+      "label": "11/28",
+      "index": 17.4,
+      "verified": false,
+      "source": "Ian reported current index 17.4 on November 28, 2026, following Escena November 24. Observation date, not confirmed GHIN revision date.",
+      "date_basis": "user_report_date",
+      "effective_date": null,
+      "related_round_date": "2026-11-24"
+    },
+    {
       "date": "2026-12-31",
       "label": "Goal",
-      "index": 13.0,
+      "index": 13,
       "target": true
     }
   ],
   "current": {
-    "date": "2026-11-01",
-    "label": "11/01",
-    "index": 17.9,
-    "verified": true,
-    "source": "GHIN handicap history screenshot supplied by Ian on 2026-11-22 (Screenshot 2026-11-22 at 15.25.09.png)"
+    "date": "2026-11-28",
+    "label": "11/28",
+    "index": 17.4,
+    "verified": false,
+    "source": "Ian reported current index 17.4 on November 28, 2026, following Escena November 24. Observation date, not confirmed GHIN revision date.",
+    "date_basis": "user_report_date",
+    "effective_date": null,
+    "related_round_date": "2026-11-24"
   },
   "target": {
     "date": "2026-12-31",
     "label": "Goal",
-    "index": 13.0,
+    "index": 13,
     "target": true
   }
 }
