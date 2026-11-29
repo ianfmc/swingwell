@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "note": "Dated evidence from November 22 and November 28 diaries. Preserve historical observations. Displayed simulator averages are separate from readable shot subsets; simulator practice is not outdoor round statistics.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -1136,6 +1136,132 @@
           "path": "../Plan/SWINGWELL-Harada-v1.2.md"
         }
       ]
+    },
+    "MG-07": {
+      "facts": [
+        {
+          "date": "2026-11-29",
+          "text": "Ian described Escena as fun rather than necessarily proud."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "Complete weekly review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        }
+      ],
+      "observation_ids": [],
+      "observation_date": "2026-11-29",
+      "next_action": "Preserve enjoyment during Wednesday’s round and Friday’s tournament; no required emotional state."
+    },
+    "PD-01": {
+      "facts": [
+        {
+          "date": "2026-11-29",
+          "text": "Ian said the workload feels right and has capacity for two practices next week alongside Wednesday’s outdoor round and Friday’s indoor tournament."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "Complete weekly review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        }
+      ],
+      "observation_ids": [],
+      "observation_date": "2026-11-29",
+      "next_action": "Use the confirmed two-session plan; no catch-up quota."
+    },
+    "PD-06": {
+      "facts": [
+        {
+          "date": "2026-11-29",
+          "text": "Saturday Review completed on Sunday, November 29, covering Nov 23–29."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "Complete weekly review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        }
+      ],
+      "observation_ids": [],
+      "observation_date": "2026-11-29",
+      "next_action": "Review next week’s play, enjoyment and practice transfer on Saturday Dec 5, or after remaining planned activity."
+    },
+    "PD-07": {
+      "facts": [
+        {
+          "date": "2026-11-29",
+          "text": "Approved two practice focuses for Nov 30–Dec 6: pre-round short game and tournament preparation."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "Complete weekly review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        }
+      ],
+      "observation_ids": [],
+      "observation_date": "2026-11-29",
+      "next_action": "Use Wednesday’s observations for a modest Thursday adjustment, not a new session."
+    },
+    "SG-01": {
+      "facts": [
+        {
+          "date": "2026-11-26",
+          "text": "Uphill first-cut sample: 13/15 chips within 15 ft. Downhill rough sample: 1/15 within 6 ft and 3/15 between 6–15 ft; nine on green beyond 15 ft and two short."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "Complete weekly review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        }
+      ],
+      "observation_ids": [],
+      "observation_date": "2026-11-26",
+      "next_action": "Monday/Tuesday: record contact, finish distance and short/long by lie; repeat downhill rough."
+    },
+    "PU-04": {
+      "facts": [
+        {
+          "date": "2026-11-26",
+          "text": "5-ft conversion 21/27; 7-ft 10/25; 10-ft 7/24. Baseline attempts extended to end an active streak."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "Complete weekly review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        }
+      ],
+      "observation_ids": [],
+      "observation_date": "2026-11-26",
+      "next_action": "Monday/Tuesday: record makes/attempts separately at 5, 7 and 10 ft using the established routine."
+    },
+    "PU-06": {
+      "facts": [
+        {
+          "date": "2026-11-26",
+          "text": "At both 30 and 45 ft, 9/12 lags finished within the fixed 3-ft criterion. The 60-ft category interpretation needs clarification before comparison."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "Complete weekly review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        }
+      ],
+      "observation_ids": [],
+      "observation_date": "2026-11-26",
+      "next_action": "Record exact lag leaves and direction at 30/45/60 ft; use a fixed 3-ft comparison criterion."
     }
   },
   "latest_session": {
@@ -1158,6 +1284,31 @@
     "reference": {
       "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
       "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+    }
+  },
+  "weekly_review": {
+    "date": "2026-11-29",
+    "week_start": "2026-11-23",
+    "week_end": "2026-11-29",
+    "title": "Weekly review: Escena was fun",
+    "reflection": "“This feels like the right amount.” “The round at Escena was just fun.” Enjoyment is the central review takeaway; no need to relabel it as pride.",
+    "facts": [
+      "Escena, Nov 24: 88, 11/13 fairways (84.6%), 9/18 GIR (50%), 39 putts and no penalties. First putts averaged 32.3 ft; after missed greens, 27.6 ft.",
+      "Putting practice: 21/27 at 5 ft, 10/25 at 7 ft, 7/24 at 10 ft. At both 30 and 45 ft, 9/12 lags finished within 3 ft.",
+      "Short game: 16/20 bunker escapes, none thinned; five reported successful up-and-downs. Downhill rough chip proximity was less favorable than the uphill first-cut sample; conditions differ.",
+      "Back 9, Nov 28: three simulated holes in 14 (+2), one GIR, six reported putts. Trusted the tee shots; recovered after two long second-shot mishits.",
+      "All three adapted practice cards completed; cards are not a count of separate visits."
+    ],
+    "hypotheses": [
+      "Escena’s GIR is consistent with approach practice transferring, not proof of causation from one round.",
+      "The 1-2-3-4 putting flow and acceleration feel may help pace; attempts did not isolate either effect.",
+      "Long second-shot situations may invite more doubt than tee shots; two mishits do not establish a pattern or cause.",
+      "The 7.2-yd 7i–6i average carry gap merits another comparable sample before changing stock yardages."
+    ],
+    "decision": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions.",
+    "reference": {
+      "label": "Complete weekly review",
+      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
     }
   }
 }
