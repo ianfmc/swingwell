@@ -211,6 +211,14 @@
     box.hidden = false;
     box.replaceChildren(el('h3', `Latest recorded practice · ${dateLabel(session.date)}`), el('h4', session.title), el('p', session.summary));
     (session.commitment_ids || []).filter(id=>commitments.has(id)).forEach(id => box.append(button(`${id} · View evidence`, () => { location.hash='harada'; showView('harada'); selectCommitment(id); }, 'session-link')));
+    (session.observation_ids || []).forEach(id => {
+      const observation = evidence.observations?.[id];
+      if (!observation) return;
+      const details = el('details', undefined, 'latest-practice-observation');
+      details.append(el('summary', observation.title + ' · averages and carry chart'));
+      renderObservation(details, observation);
+      box.append(details);
+    });
     const ref=session.reference;
     if (ref?.path?.startsWith('../Diary Entries/') && !ref.path.includes('/../')) { const a=el('a', 'Read the complete diary', 'archive-link'); a.href=diaryLink(ref.path); box.append(a); }
   }
