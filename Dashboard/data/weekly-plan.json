@@ -1,71 +1,119 @@
 {
   "schema_version": "1.0",
-  "week_start": "2026-11-23",
-  "week_end": "2026-11-29",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "timezone": "America/Los_Angeles",
   "status": "confirmed",
   "matrix_version": "1.3",
-  "note": "Thanksgiving revision: all three practice cards are complete—putting and combined short-game transfer on Nov 26, then adapted approach consolidation at Back 9 on Nov 28. The Back 9 session used PW/8i/7i/6i practice and three Torrey Pines South tournament-preparation holes. Escena on Nov 24 replaced driver practice. No additional session is required by this plan; review the evidence before planning next week.",
+  "prepared_on": "2026-11-29",
+  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md",
+  "note": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions. The workload felt right and Escena was fun. Practice supports play and enjoyment.",
   "sessions": [
     {
-      "id": "2026-W48-S2",
-      "title": "Completed Nov 26: putting conversion and lag pace",
-      "status": "completed",
-      "completed_on": "2026-11-26",
-      "duration_minutes": null,
-      "purpose": "Putting completed within limited Thanksgiving family time; actual duration unrecorded.",
-      "commitment_ids": [
-        "PU-02",
-        "PU-03",
-        "PU-04",
-        "PU-05",
-        "PU-06"
-      ],
-      "summary": "GREEN. 5 ft: 21/27 (77.8%), consecutive 8; 7 ft: 10/25 (40%), consecutive 2; 10 ft: 7/24 (29.2%), consecutive 2. Lags: 9/12 within 3 ft at both 30 and 45 ft (75% each). Fixed 3-ft criterion; 24-attempt conversion baseline extended to end an active streak. Used 1-2-3-4 flow. Chipping, 60-ft lags and recovery holes moved to the combined session.",
-      "diary_path": "../Diary Entries/2026/2026-11/20261126 - SWINGWELL Golf Diary Entry.md"
-    },
-    {
-      "id": "2026-W48-S4",
-      "title": "Completed Nov 26: chipping and short-game transfer",
-      "duration_minutes": null,
-      "purpose": "Combined chipping distance control, 60-foot lag putting, bunker practice and five 15-yard up-and-downs; actual duration was not recorded.",
+      "id": "2026-W49-S1",
+      "title": "Monday or Tuesday: chipping distance and putting",
+      "duration_minutes": 50,
+      "purpose": "Prepare for Wednesday’s round with predictable chip finishes, lag pace and 5–10-foot conversion.",
       "commitment_ids": [
         "SG-01",
         "SG-04",
         "SG-05",
-        "SG-03",
-        "SG-06",
         "SG-07",
         "PU-02",
+        "PU-04",
         "PU-06",
-        "PU-08",
-        "MG-02",
-        "MG-05",
-        "PD-05"
-      ],
-      "status": "completed",
-      "completed_on": "2026-11-26",
-      "summary": "Three chip sets: 20 yd uphill from first cut (15: 6 within 6 ft, 7 within 6–15 ft, 2 beyond 15 ft); 15 yd downhill from rough (15: 2 short of green, 1 within 6 ft, 3 within 6–15 ft, 9 on green beyond 15 ft); 30 yd over obstacle from even first cut (19: 3 within 6 ft, 10 within 15 ft, 4 fat, 2 thin; proximity categories retained as reported). Chip observation: keep the arms straight. At 60 ft, 18 putts with the 1-2-3-4 approach: 9 within 10 ft and 9 within 6 ft (50% at each overlapping threshold). Bunker: 20 balls, 16 escaped, 4 did not, 0 thinned; all 16 escapes estimated within 15 ft of the pin, exact leaves not measured. Pin 10–15 yd away; Ian moved closer to the lip. Five 15-yd up-and-downs finished at 4, 9, 2, 4 and 5 ft; 5/5. Ian felt comfortable by the end of bunker work.",
-      "diary_path": "../Diary Entries/2026/2026-11/20261126 - SWINGWELL Golf Diary Entry.md"
-    },
-    {
-      "id": "2026-W48-S1",
-      "title": "Completed Nov 28: Back 9 irons and tournament preparation",
-      "duration_minutes": null,
-      "purpose": "PW warm-up and 8i/7i/6i practice followed by Torrey Pines South holes 7–9 on Full Swing for indoor tournament preparation.",
-      "commitment_ids": [
-        "BS-01",
-        "BS-02",
-        "BS-07",
-        "AP-03",
-        "AP-04",
-        "AP-07",
         "MG-02"
       ],
-      "status": "completed",
-      "completed_on": "2026-11-28",
-      "summary": "YELLOW: some residual anxiety, cause unknown. PW warm-up, then 8i/7i/6i practice. Displayed average carries: 104.3/131.0/146.6/153.8 yd. Adapted the approach exercise to Torrey Pines South holes 7–9: 5, 3, 6 (14, +2); one GIR and six reported putts. Strong tee shots: 236, 150 (7i), 240 yd. 4H mishit (reported pulling up) and fat 3W second shot, with less trust than off the tee; recovered for two-putt bogeys. The 3W's recent 190-yd draw saving par at Escena remains positive evidence. Reflection: “A mishit is a new challenge to solve.” Actual duration unrecorded; not every planned drill was reported.",
-      "diary_path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+      "blocks": [
+        {
+          "minutes": 5,
+          "name": "Arrival and warm-up",
+          "instructions": "First 2 minutes: 30 seconds feel your feet and notice GREEN/YELLOW/RED without judgment; 60 seconds breathe naturally and return attention when expectations arise; 30 seconds set the intention: Choose, commit, give the next shot my attention. Remaining 3 minutes: easy warm-up. Roll easy putts to establish pace."
+        },
+        {
+          "minutes": 15,
+          "name": "Chip contact and distance",
+          "instructions": "Use a familiar club. Five balls from each of two lies: uphill first cut and downhill rough, approximately 15–20 yd where available. Record actual starting distance/lie, chosen landing spot, contact, finish distance and short/long for all ten. Hypothesis to explore: an explicit landing spot with your familiar arms-straight feel may help predictable rollout; this is not yet a proven cause. Compare only similar setups."
+        },
+        {
+          "minutes": 12,
+          "name": "Lag pace",
+          "instructions": "Nine putts: three each from 30, 45 and 60 ft, alternating distances. Use the 1-2-3-4 flow. Record exact leave distance and short/long/left/right; count within a fixed 3 ft at every distance. This is a first-putt sample, not a hole-out total."
+        },
+        {
+          "minutes": 8,
+          "name": "Short-putt conversion",
+          "instructions": "Twelve putts: four each from 5, 7 and 10 ft, varying positions. Record makes/attempts separately. Use the normal routine. Keep this sample fixed; any extra streak practice is recorded separately."
+        },
+        {
+          "minutes": 8,
+          "name": "Three recovery holes",
+          "instructions": "Play up to three varied chip-and-putt holes, one ball each, and hole out. Record starting lie/distance, repeated chips, first-putt distance, total strokes and putts. Record actual attempts if time runs short."
+        },
+        {
+          "minutes": 2,
+          "name": "Reflection",
+          "instructions": "Record one observation, whether the landing-spot hypothesis remains useful, and whether the session felt enjoyable and manageable."
+        }
+      ],
+      "success_criteria": [
+        "Capture actual chip outcomes by lie, retaining mishits.",
+        "Record lag leaves and conversion separately; no required make percentage.",
+        "Log actual recovery holes and one reflection."
+      ],
+      "process_commitment": "Choose a landing spot or putting target, commit, and solve the next shot.",
+      "stop_rule": "Respect 50 minutes. Reduce recovery-hole count if needed; do not rush or create catch-up work."
+    },
+    {
+      "id": "2026-W49-S2",
+      "title": "Thursday: Full Swing tournament preparation",
+      "duration_minutes": 45,
+      "purpose": "Prepare for Friday’s indoor tournament with familiar contact and routine, a small iron check and Torrey Pines South transfer.",
+      "commitment_ids": [
+        "BS-01",
+        "BS-07",
+        "AP-01",
+        "AP-02",
+        "AP-07",
+        "MG-02",
+        "MG-03",
+        "MG-04",
+        "MG-05"
+      ],
+      "blocks": [
+        {
+          "minutes": 5,
+          "name": "Arrival and PW warm-up",
+          "instructions": "First 2 minutes: 30 seconds feel your feet and notice GREEN/YELLOW/RED without judgment; 60 seconds breathe naturally and return attention when expectations arise; 30 seconds set the intention: Choose, commit, give the next shot my attention. Remaining 3 minutes: easy warm-up. Use easy PW swings and a few familiar 9-to-3 rehearsals."
+        },
+        {
+          "minutes": 8,
+          "name": "Brief 7i/6i check",
+          "instructions": "Alternate three shots per club to appropriate targets. Keep all six; record carry and signed lateral result. Treat the 7.2-yd prior mean gap as a question, not a new stock yardage. This is a small check, not full calibration."
+        },
+        {
+          "minutes": 10,
+          "name": "4H and 3W contact and trust",
+          "instructions": "Up to six shots alternating 4H/3W from simulated fairway lies. Use the same choose–commit–swing routine used off the tee. Note trust before the shot and contact/outcome afterward. Hypothesis: trust may vary with shot context. Do not infer causation from a few outcomes."
+        },
+        {
+          "minutes": 20,
+          "name": "Torrey Pines South transfer",
+          "instructions": "Play up to three holes using tournament settings if known; otherwise record settings used. One ball, normal routine, no practice mulligans. Observe trust before tee and long second shots; record club, distance, contact, score and putting mode. A mishit is a new challenge to solve. Finish fewer holes if time expires."
+        },
+        {
+          "minutes": 2,
+          "name": "Reflection",
+          "instructions": "Record one useful tournament takeaway and enjoyment. Wednesday’s round may guide a modest adjustment within this session; no extra practice obligation."
+        }
+      ],
+      "success_criteria": [
+        "Retain every measured iron and long-club outcome.",
+        "Record trust before the shot, separately from outcome.",
+        "Log actual simulated holes and settings; keep simulator results separate from outdoor rounds."
+      ],
+      "process_commitment": "Choose, commit, swing; respond to the next challenge.",
+      "stop_rule": "Finish within 45 minutes; reduce hole count if needed. Avoid a last-minute swing overhaul."
     }
-  ],
-  "prepared_on": "2026-11-28"
+  ]
 }

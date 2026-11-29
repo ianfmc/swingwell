@@ -205,6 +205,18 @@
     if (observation.shots) renderShots(section, observation.shots);
     pane.append(section);
   }
+  function renderWeeklyReview() {
+    const r = evidence?.weekly_review;
+    if (!r) return;
+    ['#harada-weekly-review', '#performance-weekly-review'].forEach(selector => {
+      const box = $(selector); if (!box) return;
+      box.hidden = false;
+      box.replaceChildren(el('p', 'Weekly review · ' + dateLabel(r.date), 'eyebrow'), el('h3', r.title), el('p', r.reflection), el('h4', 'Recorded evidence'), list(r.facts), el('h4', 'Hypotheses to test'), list(r.hypotheses), el('h4', 'Confirmed next week'), el('p', r.decision));
+      if (r.reference?.path?.startsWith('../Monthly Summaries/') && !r.reference.path.includes('/../')) {
+        const link = el('a', r.reference.label, 'archive-link'); link.href = r.reference.path; box.append(link);
+      }
+    });
+  }
   function renderLatestEvidence() {
     const box = $('#latest-evidence'), session = evidence?.latest_session;
     if (!session) return;
@@ -324,7 +336,7 @@
       read('data/index-history.json').then(renderGoal).catch(()=>renderGoal(null));
       selectPillar(matrix.pillars.find(p=>p.id==='AP')?.id || matrix.pillars[0].id);
       const results=await Promise.allSettled([read('data/commitment-evidence.json'),read('data/weekly-plan.json')]);
-      if(results[0].status==='fulfilled' && results[0].value.matrix_version===matrix.version) { evidence=results[0].value; renderLatestEvidence(); }
+      if(results[0].status==='fulfilled' && results[0].value.matrix_version===matrix.version) { evidence=results[0].value; renderLatestEvidence(); renderWeeklyReview(); }
       else $('#pillar-detail').append(el('p','Commitment evidence is unavailable or uses a different matrix version.','helper'));
       try {
         if(results[1].status!=='fulfilled') throw new Error('Plan unavailable');

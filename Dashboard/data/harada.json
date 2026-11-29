@@ -4,7 +4,7 @@
   "status": "approved",
   "approved_on": "2026-11-22",
   "objective": {
-    "handicap_index_target": 13.0,
+    "handicap_index_target": 13,
     "target_date": "2027-06-30",
     "baseline_index": 19.9,
     "latest_verified_index": 17.9,
@@ -400,5 +400,14 @@
     "approved_on": "2026-11-22",
     "review_on": "2026-11-28",
     "note": "Approved pillar attention levels. Review alongside Saturday findings; revise strategic priorities only through an explicit decision. Selection, planned practice and measured performance do not automatically change focus. No pillar is currently deferred to Future."
+  },
+  "weekly_focus": {
+    "approved_on": "2026-11-29",
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-06",
+    "theme": "Support two opportunities to play; preserve enjoyment.",
+    "practice_sessions": 2,
+    "note": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions.",
+    "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
   }
 }

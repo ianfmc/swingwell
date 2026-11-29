@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "status": "confirmed",
+  "matrix_version": "1.3",
+  "note": "Thanksgiving revision: all three practice cards are complete—putting and combined short-game transfer on Nov 26, then adapted approach consolidation at Back 9 on Nov 28. The Back 9 session used PW/8i/7i/6i practice and three Torrey Pines South tournament-preparation holes. Escena on Nov 24 replaced driver practice. No additional session is required by this plan; review the evidence before planning next week.",
+  "sessions": [
+    {
+      "id": "2026-W48-S2",
+      "title": "Completed Nov 26: putting conversion and lag pace",
+      "status": "completed",
+      "completed_on": "2026-11-26",
+      "duration_minutes": null,
+      "purpose": "Putting completed within limited Thanksgiving family time; actual duration unrecorded.",
+      "commitment_ids": [
+        "PU-02",
+        "PU-03",
+        "PU-04",
+        "PU-05",
+        "PU-06"
+      ],
+      "summary": "GREEN. 5 ft: 21/27 (77.8%), consecutive 8; 7 ft: 10/25 (40%), consecutive 2; 10 ft: 7/24 (29.2%), consecutive 2. Lags: 9/12 within 3 ft at both 30 and 45 ft (75% each). Fixed 3-ft criterion; 24-attempt conversion baseline extended to end an active streak. Used 1-2-3-4 flow. Chipping, 60-ft lags and recovery holes moved to the combined session.",
+      "diary_path": "../Diary Entries/2026/2026-11/20261126 - SWINGWELL Golf Diary Entry.md"
+    },
+    {
+      "id": "2026-W48-S4",
+      "title": "Completed Nov 26: chipping and short-game transfer",
+      "duration_minutes": null,
+      "purpose": "Combined chipping distance control, 60-foot lag putting, bunker practice and five 15-yard up-and-downs; actual duration was not recorded.",
+      "commitment_ids": [
+        "SG-01",
+        "SG-04",
+        "SG-05",
+        "SG-03",
+        "SG-06",
+        "SG-07",
+        "PU-02",
+        "PU-06",
+        "PU-08",
+        "MG-02",
+        "MG-05",
+        "PD-05"
+      ],
+      "status": "completed",
+      "completed_on": "2026-11-26",
+      "summary": "Three chip sets: 20 yd uphill from first cut (15: 6 within 6 ft, 7 within 6–15 ft, 2 beyond 15 ft); 15 yd downhill from rough (15: 2 short of green, 1 within 6 ft, 3 within 6–15 ft, 9 on green beyond 15 ft); 30 yd over obstacle from even first cut (19: 3 within 6 ft, 10 within 15 ft, 4 fat, 2 thin; proximity categories retained as reported). Chip observation: keep the arms straight. At 60 ft, 18 putts with the 1-2-3-4 approach: 9 within 10 ft and 9 within 6 ft (50% at each overlapping threshold). Bunker: 20 balls, 16 escaped, 4 did not, 0 thinned; all 16 escapes estimated within 15 ft of the pin, exact leaves not measured. Pin 10–15 yd away; Ian moved closer to the lip. Five 15-yd up-and-downs finished at 4, 9, 2, 4 and 5 ft; 5/5. Ian felt comfortable by the end of bunker work.",
+      "diary_path": "../Diary Entries/2026/2026-11/20261126 - SWINGWELL Golf Diary Entry.md"
+    },
+    {
+      "id": "2026-W48-S1",
+      "title": "Completed Nov 28: Back 9 irons and tournament preparation",
+      "duration_minutes": null,
+      "purpose": "PW warm-up and 8i/7i/6i practice followed by Torrey Pines South holes 7–9 on Full Swing for indoor tournament preparation.",
+      "commitment_ids": [
+        "BS-01",
+        "BS-02",
+        "BS-07",
+        "AP-03",
+        "AP-04",
+        "AP-07",
+        "MG-02"
+      ],
+      "status": "completed",
+      "completed_on": "2026-11-28",
+      "summary": "YELLOW: some residual anxiety, cause unknown. PW warm-up, then 8i/7i/6i practice. Displayed average carries: 104.3/131.0/146.6/153.8 yd. Adapted the approach exercise to Torrey Pines South holes 7–9: 5, 3, 6 (14, +2); one GIR and six reported putts. Strong tee shots: 236, 150 (7i), 240 yd. 4H mishit (reported pulling up) and fat 3W second shot, with less trust than off the tee; recovered for two-putt bogeys. The 3W's recent 190-yd draw saving par at Escena remains positive evidence. Reflection: “A mishit is a new challenge to solve.” Actual duration unrecorded; not every planned drill was reported.",
+      "diary_path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+    }
+  ],
+  "prepared_on": "2026-11-28"
+}
