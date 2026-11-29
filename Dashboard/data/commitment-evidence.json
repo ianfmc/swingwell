@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-11-22",
-  "note": "Evidence transcribed from the November 22 diary. Full Swing only. No missing shots, counts, lateral deviations or causal findings have been invented. Simulator results are not outdoor round statistics.",
+  "updated": "2026-11-28",
+  "note": "Dated evidence from November 22 and November 28 diaries. Preserve historical observations. Displayed simulator averages are separate from readable shot subsets; simulator practice is not outdoor round statistics.",
   "observations": {
     "2026-11-22-full-swing-6i": {
       "title": "6i calibration",
@@ -60,7 +60,7 @@
           143.9,
           143.7,
           159.9,
-          150.0,
+          150,
           156.6
         ],
         "coverage": "partial",
@@ -184,37 +184,557 @@
         "unit": "yd",
         "carry": [
           165.3,
-          188.0,
+          188,
           177.7,
-          148.0,
+          148,
           153.9,
-          188.0,
+          188,
           179.7
         ],
         "coverage": "partial",
         "label": "3W — readable carry subset",
         "order": "Displayed order; not chronological"
       }
+    },
+    "2026-11-28-full-swing-PW": {
+      "title": "PW — Back 9 practice",
+      "date": "2026-11-28",
+      "source": "Full Swing · November 28 screenshots and canonical diary",
+      "sample_note": "Seven individual rows visible per club; complete sample count unconfirmed.",
+      "summary_note": "Displayed averages retained separately from the readable subset. Target distances unconfirmed; proximity is not lateral dispersion. Simulator practice is not outdoor round evidence.",
+      "metrics": [
+        {
+          "label": "Carry (yd)",
+          "value": "104.3",
+          "unit": ""
+        },
+        {
+          "label": "Total (yd)",
+          "value": "110.6",
+          "unit": ""
+        },
+        {
+          "label": "Proximity (ft)",
+          "value": "30.6",
+          "unit": ""
+        },
+        {
+          "label": "Ball speed (mph)",
+          "value": "87.6",
+          "unit": ""
+        },
+        {
+          "label": "Club speed (mph)",
+          "value": "74.9",
+          "unit": ""
+        },
+        {
+          "label": "Smash factor",
+          "value": "1.17",
+          "unit": ""
+        },
+        {
+          "label": "Apex (ft)",
+          "value": "71.5",
+          "unit": ""
+        },
+        {
+          "label": "Spin (rpm)",
+          "value": "8961",
+          "unit": ""
+        },
+        {
+          "label": "Spin axis",
+          "value": "1° L",
+          "unit": ""
+        },
+        {
+          "label": "Launch angle",
+          "value": "28.0°",
+          "unit": ""
+        },
+        {
+          "label": "Descent angle",
+          "value": "49.0°",
+          "unit": ""
+        },
+        {
+          "label": "Horizontal launch",
+          "value": "1.6° L",
+          "unit": ""
+        },
+        {
+          "label": "Face angle",
+          "value": "2.1° L",
+          "unit": ""
+        },
+        {
+          "label": "Club path",
+          "value": "0.6° R",
+          "unit": ""
+        },
+        {
+          "label": "Face to path",
+          "value": "2.7° L",
+          "unit": ""
+        },
+        {
+          "label": "Side carry (yd)",
+          "value": "4.5 L",
+          "unit": ""
+        },
+        {
+          "label": "Side total (yd)",
+          "value": "5.2 L",
+          "unit": ""
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          95.9,
+          111.2,
+          113.8,
+          103.6,
+          103.2,
+          98.6,
+          102.3
+        ],
+        "lateral_carry": [
+          -4,
+          -19,
+          -4.4,
+          -0.5,
+          0.9,
+          -2.2,
+          -4.7
+        ],
+        "shot_ids": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "coverage": "partial",
+        "label": "PW — readable carry subset",
+        "order": "Newest to oldest, as displayed. All visible outcomes retained."
+      }
+    },
+    "2026-11-28-full-swing-8i": {
+      "title": "8i — Back 9 practice",
+      "date": "2026-11-28",
+      "source": "Full Swing · November 28 screenshots and canonical diary",
+      "sample_note": "Seven individual rows visible per club; complete sample count unconfirmed.",
+      "summary_note": "Displayed averages retained separately from the readable subset. Target distances unconfirmed; proximity is not lateral dispersion. Simulator practice is not outdoor round evidence.",
+      "metrics": [
+        {
+          "label": "Carry (yd)",
+          "value": "131.0",
+          "unit": ""
+        },
+        {
+          "label": "Total (yd)",
+          "value": "144.6",
+          "unit": ""
+        },
+        {
+          "label": "Proximity (ft)",
+          "value": "43.3",
+          "unit": ""
+        },
+        {
+          "label": "Ball speed (mph)",
+          "value": "99.6",
+          "unit": ""
+        },
+        {
+          "label": "Club speed (mph)",
+          "value": "76.8",
+          "unit": ""
+        },
+        {
+          "label": "Smash factor",
+          "value": "1.30",
+          "unit": ""
+        },
+        {
+          "label": "Apex (ft)",
+          "value": "72.7",
+          "unit": ""
+        },
+        {
+          "label": "Spin (rpm)",
+          "value": "6615",
+          "unit": ""
+        },
+        {
+          "label": "Spin axis",
+          "value": "1° R",
+          "unit": ""
+        },
+        {
+          "label": "Launch angle",
+          "value": "22.5°",
+          "unit": ""
+        },
+        {
+          "label": "Descent angle",
+          "value": "43.3°",
+          "unit": ""
+        },
+        {
+          "label": "Horizontal launch",
+          "value": "1.5° L",
+          "unit": ""
+        },
+        {
+          "label": "Face angle",
+          "value": "1.7° L",
+          "unit": ""
+        },
+        {
+          "label": "Club path",
+          "value": "0.7° L",
+          "unit": ""
+        },
+        {
+          "label": "Face to path",
+          "value": "1.0° L",
+          "unit": ""
+        },
+        {
+          "label": "Side carry (yd)",
+          "value": "4.0 L",
+          "unit": ""
+        },
+        {
+          "label": "Side total (yd)",
+          "value": "5.5 L",
+          "unit": ""
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          122.4,
+          125.9,
+          122.4,
+          121.2,
+          141.3,
+          125.2,
+          152.2
+        ],
+        "lateral_carry": [
+          6.9,
+          1.4,
+          -12,
+          -8.5,
+          -0.7,
+          4.9,
+          -12.4
+        ],
+        "shot_ids": [
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "coverage": "partial",
+        "label": "8i — readable carry subset",
+        "order": "Newest to oldest, as displayed. All visible outcomes retained."
+      }
+    },
+    "2026-11-28-full-swing-7i": {
+      "title": "7i — Back 9 practice",
+      "date": "2026-11-28",
+      "source": "Full Swing · November 28 screenshots and canonical diary",
+      "sample_note": "Seven individual rows visible per club; complete sample count unconfirmed.",
+      "summary_note": "Displayed averages retained separately from the readable subset. Target distances unconfirmed; proximity is not lateral dispersion. Simulator practice is not outdoor round evidence.",
+      "metrics": [
+        {
+          "label": "Carry (yd)",
+          "value": "146.6",
+          "unit": ""
+        },
+        {
+          "label": "Total (yd)",
+          "value": "154.5",
+          "unit": ""
+        },
+        {
+          "label": "Proximity (ft)",
+          "value": "47.8",
+          "unit": ""
+        },
+        {
+          "label": "Ball speed (mph)",
+          "value": "105.5",
+          "unit": ""
+        },
+        {
+          "label": "Club speed (mph)",
+          "value": "77.5",
+          "unit": ""
+        },
+        {
+          "label": "Smash factor",
+          "value": "1.36",
+          "unit": ""
+        },
+        {
+          "label": "Apex (ft)",
+          "value": "87.2",
+          "unit": ""
+        },
+        {
+          "label": "Spin (rpm)",
+          "value": "6347",
+          "unit": ""
+        },
+        {
+          "label": "Spin axis",
+          "value": "2° R",
+          "unit": ""
+        },
+        {
+          "label": "Launch angle",
+          "value": "23.4°",
+          "unit": ""
+        },
+        {
+          "label": "Descent angle",
+          "value": "45.8°",
+          "unit": ""
+        },
+        {
+          "label": "Horizontal launch",
+          "value": "1.1° R",
+          "unit": ""
+        },
+        {
+          "label": "Face angle",
+          "value": "1.0° R",
+          "unit": ""
+        },
+        {
+          "label": "Club path",
+          "value": "1.7° R",
+          "unit": ""
+        },
+        {
+          "label": "Face to path",
+          "value": "0.7° L",
+          "unit": ""
+        },
+        {
+          "label": "Side carry (yd)",
+          "value": "1.1 R",
+          "unit": ""
+        },
+        {
+          "label": "Side total (yd)",
+          "value": "1.2 R",
+          "unit": ""
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          149.9,
+          158.8,
+          148.1,
+          128.3,
+          155.3,
+          141.2,
+          144.4
+        ],
+        "lateral_carry": [
+          15,
+          -2,
+          6.4,
+          9.1,
+          -15.6,
+          1.1,
+          -6.4
+        ],
+        "shot_ids": [
+          23,
+          22,
+          21,
+          20,
+          19,
+          18,
+          17
+        ],
+        "coverage": "partial",
+        "label": "7i — readable carry subset",
+        "order": "Newest to oldest, as displayed. All visible outcomes retained."
+      }
+    },
+    "2026-11-28-full-swing-6i": {
+      "title": "6i — Back 9 practice",
+      "date": "2026-11-28",
+      "source": "Full Swing · November 28 screenshots and canonical diary",
+      "sample_note": "Seven individual rows visible per club; complete sample count unconfirmed.",
+      "summary_note": "Displayed averages retained separately from the readable subset. Target distances unconfirmed; proximity is not lateral dispersion. Simulator practice is not outdoor round evidence.",
+      "metrics": [
+        {
+          "label": "Carry (yd)",
+          "value": "153.8",
+          "unit": ""
+        },
+        {
+          "label": "Total (yd)",
+          "value": "161.4",
+          "unit": ""
+        },
+        {
+          "label": "Proximity (ft)",
+          "value": "30.6",
+          "unit": ""
+        },
+        {
+          "label": "Ball speed (mph)",
+          "value": "109.1",
+          "unit": ""
+        },
+        {
+          "label": "Club speed (mph)",
+          "value": "78.6",
+          "unit": ""
+        },
+        {
+          "label": "Smash factor",
+          "value": "1.39",
+          "unit": ""
+        },
+        {
+          "label": "Apex (ft)",
+          "value": "87.3",
+          "unit": ""
+        },
+        {
+          "label": "Spin (rpm)",
+          "value": "6337",
+          "unit": ""
+        },
+        {
+          "label": "Spin axis",
+          "value": "1° L",
+          "unit": ""
+        },
+        {
+          "label": "Launch angle",
+          "value": "21.6°",
+          "unit": ""
+        },
+        {
+          "label": "Descent angle",
+          "value": "44.7°",
+          "unit": ""
+        },
+        {
+          "label": "Horizontal launch",
+          "value": "0.4° L",
+          "unit": ""
+        },
+        {
+          "label": "Face angle",
+          "value": "0.9° L",
+          "unit": ""
+        },
+        {
+          "label": "Club path",
+          "value": "1.9° R",
+          "unit": ""
+        },
+        {
+          "label": "Face to path",
+          "value": "2.8° L",
+          "unit": ""
+        },
+        {
+          "label": "Side carry (yd)",
+          "value": "4.6 L",
+          "unit": ""
+        },
+        {
+          "label": "Side total (yd)",
+          "value": "5.2 L",
+          "unit": ""
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          158.5,
+          157.1,
+          157.1,
+          145.4,
+          156.9,
+          150.9,
+          150.7
+        ],
+        "lateral_carry": [
+          6.9,
+          -9.3,
+          -8.3,
+          -0.5,
+          -22.1,
+          -4.1,
+          5.3
+        ],
+        "shot_ids": [
+          31,
+          30,
+          29,
+          28,
+          27,
+          26,
+          25
+        ],
+        "coverage": "partial",
+        "label": "6i — readable carry subset",
+        "order": "Newest to oldest, as displayed. All visible outcomes retained."
+      }
     }
   },
   "commitments": {
     "AP-01": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "6i shot-history mean carry was 151.2 yd at the chosen manageable pace. Eight shots confirmed; seven carries fully readable. This session does not establish a durable carry window."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Displayed mean carries: PW 104.3, 8i 131.0, 7i 146.6, 6i 153.8 yd. Full sample counts unconfirmed."
         }
       ],
       "observation_ids": [
-        "2026-11-22-full-swing-6i"
+        "2026-11-22-full-swing-6i",
+        "2026-11-28-full-swing-PW",
+        "2026-11-28-full-swing-8i",
+        "2026-11-28-full-swing-7i",
+        "2026-11-28-full-swing-6i"
       ],
       "hypotheses": [],
-      "next_action": "Proposed: repeat the 6i sample on Full Swing at a committed pace, retaining all shots and recording the actual count.",
+      "next_action": "Proposed: repeat comparable targets and capture full shot counts before changing stock carry guidance.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -266,51 +786,85 @@
       ]
     },
     "AP-03": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Seven readable carries per club are preserved, including shorter outcomes. They are incomplete subsets and do not provide full-sample dispersion."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Displayed 8i–7i mean carry gap 15.6 yd; 7i–6i gap 7.2 yd. Visible carry ranges overlap."
         }
       ],
       "observation_ids": [
         "2026-11-22-full-swing-6i",
         "2026-11-22-full-swing-4H",
-        "2026-11-22-full-swing-3W"
+        "2026-11-22-full-swing-3W",
+        "2026-11-28-full-swing-PW",
+        "2026-11-28-full-swing-8i",
+        "2026-11-28-full-swing-7i",
+        "2026-11-28-full-swing-6i"
       ],
-      "hypotheses": [],
+      "hypotheses": [
+        {
+          "date": "2026-11-28",
+          "text": "The smaller 7i–6i gap merits a comparable repeat sample; one session does not establish durable gapping."
+        }
+      ],
       "next_action": "Proposed: capture the entire shot history and shot count so carry dispersion can be calculated without reconstruction.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "AP-04": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Exact lateral deviations were not captured. The diary describes a relatively narrow 6i pattern and broader 4H / two-sided 3W patterns qualitatively. Proximity is not lateral deviation."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "7i mean side carry 1.1 yd right, but visible outcomes span 15.6 yd left to 15.0 yd right. 8i and 6i average side carry 4.0 and 4.6 yd left."
         }
       ],
-      "observation_ids": [],
+      "observation_ids": [
+        "2026-11-28-full-swing-PW",
+        "2026-11-28-full-swing-8i",
+        "2026-11-28-full-swing-7i",
+        "2026-11-28-full-swing-6i"
+      ],
       "hypotheses": [],
-      "next_action": "Proposed: record signed left/right landing distances alongside carry; do not substitute proximity or spin axis.",
+      "next_action": "Proposed: retain signed carry and lateral results with targets and sample counts; centered means alone do not establish tight dispersion.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "AP-07": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Two simulated approaches used 4H and 6i; both missed the green. First approach: 4H carry 153 yd, finishing rough. Second: 6i carry 139 yd, finishing fairway. No randomized calibration success rate was recorded."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Tournament preparation replaced the planned approach exercise: Torrey Pines South holes 7–9 in 14 (+2). Tee shots reported 236, 150 (7i), 240 yd; carry/total unspecified. 4H and 3W second shots were mishits."
         }
       ],
       "observation_ids": [],
@@ -320,15 +874,23 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "AP-08": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Reconstructed simulator GIR was 0/2 across two played holes. This is not an outdoor round or a confirmed 150–180 yd GIR baseline."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Simulator transfer GIR 1/3 and six reported putts across holes 7–9. Putting settings unrecorded; kept separate from outdoor GIR."
         }
       ],
       "observation_ids": [],
@@ -338,15 +900,23 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "BS-01": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Low-point work was planned, but warm-up completion and thin/fat contact counts were not recorded. Low-point control was not measured directly."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Ian reported pulling up on the 4H mishit and a fat 3W second shot; no direct low-point measurement or iron contact-success count."
         }
       ],
       "observation_ids": [],
@@ -356,11 +926,15 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "BS-02": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
@@ -369,15 +943,28 @@
         {
           "date": "2026-11-22",
           "text": "The second-hole 6i smash was 1.30 versus 1.38 during calibration. Centered strike cannot be established from that comparison alone."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Displayed smash averages: PW 1.17, 8i 1.30, 7i 1.36, 6i 1.39. No impact-location measurements."
         }
       ],
-      "observation_ids": [],
+      "observation_ids": [
+        "2026-11-28-full-swing-PW",
+        "2026-11-28-full-swing-8i",
+        "2026-11-28-full-swing-7i",
+        "2026-11-28-full-swing-6i"
+      ],
       "hypotheses": [],
       "next_action": "Proposed: add a simple contact-quality observation to the next sample; avoid assuming face-contact location from smash alone.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -404,11 +991,15 @@
       ]
     },
     "MG-01": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Self-reported starting state GREEN; shifted to YELLOW when distance fell short of expectations. A return to GREEN was not confirmed."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Starting state 'maybe YELLOW': residual anxiety of unknown cause. Finishing state not explicitly rated."
         }
       ],
       "observation_ids": [],
@@ -418,6 +1009,10 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -440,11 +1035,15 @@
       ]
     },
     "MG-04": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Self-reported: directed the second-hole 6i and felt distance was lost. Carry was 139 yd, 12.2 yd below that session’s mean."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Trusted all three tee shots, but reported not trusting the two mishit long second shots. Recent 3W success: a 190-yd draw helped save par on Escena's 18th."
         }
       ],
       "observation_ids": [],
@@ -452,22 +1051,34 @@
         {
           "date": "2026-11-22",
           "text": "Steering may have contributed to the shorter second-hole approach; the measurements do not independently establish that cause."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Long second-shot situations may invite more doubt than tee shots; two shots do not establish a pattern or show anxiety caused contact errors."
         }
       ],
-      "next_action": "Use the diary takeaway: choose the shot and manageable pace, then swing without directing the club through impact.",
+      "next_action": "Proposed: alternate tee and fairway 4H/3W shots; record trust before each shot and contact afterward using the same routine.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "MG-05": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Self-reported: frustration occurred, but the golfer could put the previous shot behind him and focus on the next swing. Improvement after mishits was noticed but not counted."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Disappointed after mishits but recovered to two-putt bogeys. Reflection: 'A mishit is a new challenge to solve.'"
         }
       ],
       "observation_ids": [],
@@ -477,15 +1088,23 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "PD-05": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-11-28",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "A completed diary records calibration, two simulated holes, plan-versus-actual differences and reflection. Screenshot capture was limited by the seven-row display."
+        },
+        {
+          "date": "2026-11-28",
+          "text": "Canonical diary includes screenshot averages, visible carries, simulator transfer and reflections; flight plan marks the adapted approach session completed."
         }
       ],
       "observation_ids": [],
@@ -495,6 +1114,10 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+          "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -516,17 +1139,25 @@
     }
   },
   "latest_session": {
-    "date": "2026-11-22",
-    "title": "Full Swing calibration and two simulated holes",
-    "summary": "6i, 4H and 3W calibration at a manageable pace. Two simulated holes were reconstructed as bogey and par (+1), including simulator gimmes; keep these separate from outdoor round statistics. Started GREEN, shifted to YELLOW, and used the same pre-strike routine to refocus.",
+    "date": "2026-11-28",
+    "title": "Back 9 irons and Torrey Pines tournament preparation",
+    "summary": "PW warm-up, then 8i/7i/6i practice. Displayed mean carries 104.3/131.0/146.6/153.8 yd. Torrey Pines South holes 7–9: 5, 3, 6 (14, +2), one GIR and six reported putts. Trusted three strong tee shots; two long second-shot mishits followed by effective recoveries. Starting state: maybe YELLOW. Simulator practice only.",
     "commitment_ids": [
       "AP-01",
-      "AP-02",
-      "MG-03"
+      "AP-03",
+      "AP-04",
+      "MG-04",
+      "MG-05"
+    ],
+    "observation_ids": [
+      "2026-11-28-full-swing-PW",
+      "2026-11-28-full-swing-8i",
+      "2026-11-28-full-swing-7i",
+      "2026-11-28-full-swing-6i"
     ],
     "reference": {
-      "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
-      "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+      "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
+      "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
     }
   }
 }
