@@ -4,7 +4,7 @@
   "week_end": "2026-11-29",
   "status": "confirmed",
   "matrix_version": "1.3",
-  "note": "Thanksgiving revision: three practice sessions total—putting and combined chipping/short-game transfer completed Nov 26; approach consolidation remains. Escena on Nov 24 replaced driver practice and is not another practice card. Family time takes priority; adapt scope rather than rush. Actual duration for the short-game session was not recorded.",
+  "note": "Thanksgiving revision: all three practice cards are complete—putting and combined short-game transfer on Nov 26, then adapted approach consolidation at Back 9 on Nov 28. The Back 9 session used PW/8i/7i/6i practice and three Torrey Pines South tournament-preparation holes. Escena on Nov 24 replaced driver practice. No additional session is required by this plan; review the evidence before planning next week.",
   "sessions": [
     {
       "id": "2026-W48-S2",
@@ -45,13 +45,13 @@
       "status": "completed",
       "completed_on": "2026-11-26",
       "summary": "Three chip sets: 20 yd uphill from first cut (15: 6 within 6 ft, 7 within 6–15 ft, 2 beyond 15 ft); 15 yd downhill from rough (15: 2 short of green, 1 within 6 ft, 3 within 6–15 ft, 9 on green beyond 15 ft); 30 yd over obstacle from even first cut (19: 3 within 6 ft, 10 within 15 ft, 4 fat, 2 thin; proximity categories retained as reported). Chip observation: keep the arms straight. At 60 ft, 18 putts with the 1-2-3-4 approach: 9 within 10 ft and 9 within 6 ft (50% at each overlapping threshold). Bunker: 20 balls, 16 escaped, 4 did not, 0 thinned; all 16 escapes estimated within 15 ft of the pin, exact leaves not measured. Pin 10–15 yd away; Ian moved closer to the lip. Five 15-yd up-and-downs finished at 4, 9, 2, 4 and 5 ft; 5/5. Ian felt comfortable by the end of bunker work.",
-      "diary_path": "../Diary Entries/2026/2026-11/20261126 - SWINGWELL Short Game Diary Entry.md"
+      "diary_path": "../Diary Entries/2026/2026-11/20261126 - SWINGWELL Golf Diary Entry.md"
     },
     {
       "id": "2026-W48-S1",
-      "title": "Approaches: consolidate the 50% GIR round",
-      "duration_minutes": 55,
-      "purpose": "Build on 9/18 GIR at Escena, which Ian reports is well above his average. Retain the routine and contact work that may be transferring; monitor the left pattern without assuming a swing fault.",
+      "title": "Completed Nov 28: Back 9 irons and tournament preparation",
+      "duration_minutes": null,
+      "purpose": "PW warm-up and 8i/7i/6i practice followed by Torrey Pines South holes 7–9 on Full Swing for indoor tournament preparation.",
       "commitment_ids": [
         "BS-01",
         "BS-02",
@@ -61,41 +61,11 @@
         "AP-07",
         "MG-02"
       ],
-      "blocks": [
-        {
-          "minutes": 5,
-          "name": "Warm-up + arrival",
-          "instructions": "First 2 minutes — arrival routine:\n30 seconds: Feel your feet; notice tension and your GREEN/YELLOW/RED state without judging it.\n60 seconds: Breathe naturally. When expectations show up, acknowledge them and return attention to breathing.\n30 seconds: Set the intention: “Some shots will miss. Choose, commit, then give the next shot my attention.”\nRemaining 3 minutes — physical warm-up: Easy wedges and 8i; find balanced rhythm."
-        },
-        {
-          "minutes": 10,
-          "name": "Low point",
-          "instructions": "Slapshot rehearsals then 9-to-3 8i; progress to full swings. Define acceptable contact."
-        },
-        {
-          "minutes": 25,
-          "name": "Long-approach sample",
-          "instructions": "Randomize 6i, 7i and 8i to appropriate targets. Record carry, lateral finish, target and club for at least 10 shots; use a natural committed swing. Check alignment before the set. Observe left misses without presuming face, path or rotation caused them."
-        },
-        {
-          "minutes": 10,
-          "name": "Transfer",
-          "instructions": "Three simulated par-3s at varied distances; one ball per hole, no mulligans."
-        },
-        {
-          "minutes": 5,
-          "name": "Diary",
-          "instructions": "Record contact success, sample sizes, misses, and one takeaway."
-        }
-      ],
-      "success_criteria": [
-        "Record at least 10 long-approach shots with carry and lateral deviation",
-        "Log contact quality for a 10-shot randomized iron sample",
-        "Record GIR and decision/execution notes for three simulated holes",
-        "Take the two-minute arrival pause and choose the intention. Success does not require feeling calm or hitting the first ball perfectly."
-      ],
-      "process_commitment": "Choose the target, commit, and swing without steering."
+      "status": "completed",
+      "completed_on": "2026-11-28",
+      "summary": "YELLOW: some residual anxiety, cause unknown. PW warm-up, then 8i/7i/6i practice. Displayed average carries: 104.3/131.0/146.6/153.8 yd. Adapted the approach exercise to Torrey Pines South holes 7–9: 5, 3, 6 (14, +2); one GIR and six reported putts. Strong tee shots: 236, 150 (7i), 240 yd. 4H mishit (reported pulling up) and fat 3W second shot, with less trust than off the tee; recovered for two-putt bogeys. The 3W's recent 190-yd draw saving par at Escena remains positive evidence. Reflection: “A mishit is a new challenge to solve.” Actual duration unrecorded; not every planned drill was reported.",
+      "diary_path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
     }
   ],
-  "prepared_on": "2026-11-27"
+  "prepared_on": "2026-11-28"
 }
