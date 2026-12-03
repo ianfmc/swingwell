@@ -7,7 +7,7 @@
   "matrix_version": "1.3",
   "prepared_on": "2026-11-29",
   "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md",
-  "note": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions. The workload felt right and Escena was fun. Practice supports play and enjoyment. Wednesday Dec 2: completed 12 holes at Indian Wells Players (55 on par 46, 23 putts, 3 GIR, 6/8 fairways, one penalty). GHIN index was 17.2 on Dec 3.",
+  "note": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions. The workload felt right and Escena was fun. Practice supports play and enjoyment. Wednesday Dec 2: completed 12 holes at Indian Wells Players (55 on par 46, 23 putts, 3 GIR, 6/8 fairways, one penalty). GHIN index was 17.2 on Dec 3. Thursday Dec 3 Full Swing tournament-prep session completed; four Torrey Pines South simulator holes were practice transfer, not outdoor-round data. YELLOW: Ian noticed rising expectations after a good round adding pressure.",
   "sessions": [
     {
       "id": "2026-W49-S1",
@@ -117,7 +117,12 @@
         "Log actual simulated holes and settings; keep simulator results separate from outdoor rounds."
       ],
       "process_commitment": "Choose, commit, swing; respond to the next challenge.",
-      "stop_rule": "Finish within 45 minutes; reduce hole count if needed. Avoid a last-minute swing overhaul."
+      "stop_rule": "Finish within 45 minutes; reduce hole count if needed. Avoid a last-minute swing overhaul.",
+      "status": "completed",
+      "completed_on": "2026-12-03",
+      "actual_duration_minutes": null,
+      "summary": "Completed tournament preparation with Full Swing shot-history evidence for PW, 6i and Driver, followed by four Torrey Pines South practice holes: birdie, par, bogey, bogey (+1), 50% GIR, 75% fairways and no three-putts. YELLOW: after a good round, expectations rose quickly and added pressure. Supplied evidence does not confirm the planned 7i, 4H or 3W blocks; no catch-up work assigned.",
+      "diary_path": "../Diary Entries/2026/2026-12/20261203 - SWINGWELL Golf Diary Entry.md"
     }
   ]
 }
