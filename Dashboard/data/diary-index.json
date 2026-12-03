@@ -529,5 +529,23 @@
     "session_type": "Practice",
     "location": "Back 9 — Full Swing simulator",
     "mental_state": "YELLOW"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Chipping distance and putting",
+    "path": "Diary Entries/2026/2026-11/20261130 - SWINGWELL Golf Diary Entry.md",
+    "source": "Ian's November 30 practice notes and two supplied green photos",
+    "session_type": "Practice",
+    "location": "Outdoor practice green; facility not recorded",
+    "mental_state": "YELLOW"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Indian Wells Players — 12 holes",
+    "path": "Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md",
+    "source": "Ian's December 2 round report, Journal 18 pages and raw scorecard",
+    "session_type": "Half-Round",
+    "location": "Indian Wells Golf Resort — Players Course, White tees",
+    "mental_state": "YELLOW"
   }
 ]

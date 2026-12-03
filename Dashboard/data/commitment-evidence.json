@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "note": "Dated evidence from November 22 and November 28 diaries. Preserve historical observations. Displayed simulator averages are separate from readable shot subsets; simulator practice is not outdoor round statistics.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -786,7 +786,7 @@
       ]
     },
     "AP-03": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-02",
       "facts": [
         {
           "date": "2026-11-22",
@@ -795,6 +795,10 @@
         {
           "date": "2026-11-28",
           "text": "Displayed 8i–7i mean carry gap 15.6 yd; 7i–6i gap 7.2 yd. Visible carry ranges overlap."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "12 holes: 3/12 GIR (25%), which Ian described as lower than Escena's 50% and more typical for this round. Technical note reports a left miss and shorter/hooking irons; the interview form marks right as the common miss, so direction remains unresolved."
         }
       ],
       "observation_ids": [
@@ -821,6 +825,10 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 2 diary — Indian Wells Players, 12 holes",
+          "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -908,7 +916,7 @@
       ]
     },
     "BS-01": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-02",
       "facts": [
         {
           "date": "2026-11-22",
@@ -917,6 +925,10 @@
         {
           "date": "2026-11-28",
           "text": "Ian reported pulling up on the 4H mishit and a fat 3W second shot; no direct low-point measurement or iron contact-success count."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Ian identified short drives as a stroke cost. The range was closed, preventing the planned driver practice; no additional driver sample was recorded."
         }
       ],
       "observation_ids": [],
@@ -930,6 +942,10 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 2 diary — Indian Wells Players, 12 holes",
+          "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -969,7 +985,7 @@
       ]
     },
     "CM-02": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-12-02",
       "facts": [
         {
           "date": "2026-11-22",
@@ -978,6 +994,10 @@
         {
           "date": "2026-11-22",
           "text": "The diary does not record pre-shot target choices or acceptable misses, so decision quality cannot be scored from outcomes alone."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "One water penalty on hole 1. On hole 3, Ian chose 4H and avoided hazards. He noted choosing the wrong club twice and selected choosing club for distance as a decision takeaway."
         }
       ],
       "observation_ids": [],
@@ -987,6 +1007,10 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "December 2 diary — Indian Wells Players, 12 holes",
+          "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -1017,11 +1041,15 @@
       ]
     },
     "MG-03": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-12-02",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Self-reported: the same pre-strike routine helped restore attention to the next swing during frustration, often followed by a better shot. No shot-by-shot count was recorded."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Ian said focus exercises are paying off. He had delayed a difficult conversation until after the round to protect his play, but reported that concern ironically affected his focus."
         }
       ],
       "observation_ids": [],
@@ -1031,6 +1059,10 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "December 2 diary — Indian Wells Players, 12 holes",
+          "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -1070,7 +1102,7 @@
       ]
     },
     "MG-05": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-02",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1079,6 +1111,10 @@
         {
           "date": "2026-11-28",
           "text": "Disappointed after mishits but recovered to two-putt bogeys. Reflection: 'A mishit is a new challenge to solve.'"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Ian reported good recovery from mistakes and solid holes after mistakes, alongside disappointment after missed shots. Scorecard: 55 (+9) through 12 holes, one three-putt and 23 putts."
         }
       ],
       "observation_ids": [],
@@ -1092,6 +1128,10 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 2 diary — Indian Wells Players, 12 holes",
+          "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -1214,6 +1254,14 @@
         {
           "date": "2026-11-26",
           "text": "Uphill first-cut sample: 13/15 chips within 15 ft. Downhill rough sample: 1/15 within 6 ft and 3/15 between 6–15 ft; nine on green beyond 15 ft and two short."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Reported maximum chip finish: 12 ft from 20 yd and 8 ft from 10 yd. Attempt counts, lie and individual outcomes were not recorded; no success rate can be calculated."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Ian reported no holes requiring two chips during the 12-hole Indian Wells Players round. The scorecard records one water penalty, 3 GIR and 23 putts; no chip-by-chip sample was kept."
         }
       ],
       "hypotheses": [],
@@ -1221,17 +1269,29 @@
         {
           "label": "Complete weekly review",
           "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        },
+        {
+          "label": "November 30 diary — time-constrained chipping distance and putting",
+          "path": "../Diary Entries/2026/2026-11/20261130 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 2 diary — Indian Wells Players, 12 holes",
+          "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
         }
       ],
       "observation_ids": [],
-      "observation_date": "2026-11-26",
-      "next_action": "Monday/Tuesday: record contact, finish distance and short/long by lie; repeat downhill rough."
+      "observation_date": "2026-12-02",
+      "next_action": "Use only the next already-planned short-game opportunity to record reps, lie and individual finish distances; do not create catch-up work."
     },
     "PU-04": {
       "facts": [
         {
           "date": "2026-11-26",
           "text": "5-ft conversion 21/27; 7-ft 10/25; 10-ft 7/24. Baseline attempts extended to end an active streak."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "5-ft putting: 23/29 made (79.3%); 7-ft: 5/8 (62.5%). No 10-ft sample was reported. Slash notation interpreted as attempts/makes/misses because each set reconciles."
         }
       ],
       "hypotheses": [],
@@ -1239,11 +1299,15 @@
         {
           "label": "Complete weekly review",
           "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        },
+        {
+          "label": "November 30 diary — time-constrained chipping distance and putting",
+          "path": "../Diary Entries/2026/2026-11/20261130 - SWINGWELL Golf Diary Entry.md"
         }
       ],
       "observation_ids": [],
-      "observation_date": "2026-11-26",
-      "next_action": "Monday/Tuesday: record makes/attempts separately at 5, 7 and 10 ft using the established routine."
+      "observation_date": "2026-11-30",
+      "next_action": "Keep future conversion samples explicit: record distance, attempts and makes, and separate any extra practice from a fixed comparison sample."
     },
     "PU-06": {
       "facts": [
@@ -1265,25 +1329,23 @@
     }
   },
   "latest_session": {
-    "date": "2026-11-28",
-    "title": "Back 9 irons and Torrey Pines tournament preparation",
-    "summary": "PW warm-up, then 8i/7i/6i practice. Displayed mean carries 104.3/131.0/146.6/153.8 yd. Torrey Pines South holes 7–9: 5, 3, 6 (14, +2), one GIR and six reported putts. Trusted three strong tee shots; two long second-shot mishits followed by effective recoveries. Starting state: maybe YELLOW. Simulator practice only.",
+    "date": "2026-11-30",
+    "title": "Chipping distance and putting",
+    "summary": "Time-constrained outdoor short-game session; First Tee groups began about 30 minutes after arrival and movement between practice areas added pressure. YELLOW. Logged 5-ft putting 23/29 and 7-ft 5/8; furthest reported chips finished 12 ft away from 20 yd and 8 ft away from 10 yd. Lag and recovery-hole results were not recorded.",
     "commitment_ids": [
-      "AP-01",
-      "AP-03",
-      "AP-04",
-      "MG-04",
-      "MG-05"
+      "SG-01",
+      "SG-04",
+      "SG-05",
+      "SG-07",
+      "PU-02",
+      "PU-04",
+      "PU-06",
+      "MG-02"
     ],
-    "observation_ids": [
-      "2026-11-28-full-swing-PW",
-      "2026-11-28-full-swing-8i",
-      "2026-11-28-full-swing-7i",
-      "2026-11-28-full-swing-6i"
-    ],
+    "observation_ids": [],
     "reference": {
-      "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
-      "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+      "label": "November 30 diary — time-constrained chipping distance and putting",
+      "path": "../Diary Entries/2026/2026-11/20261130 - SWINGWELL Golf Diary Entry.md"
     }
   },
   "weekly_review": {

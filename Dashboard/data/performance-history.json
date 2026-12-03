@@ -1,5 +1,5 @@
 {
-  "source": "Canonical round data, 2026-06-21 diary correction, and 2026-06-27 scorecard/manual GIR note; GHIN Revision Scores screenshot supplied 2026-11-22 (posted scores only); four Golfshot scorecard screenshots supplied 2026-11-22; GHIN date/score precedence confirmed by Ian; November 24 Escena Journal 18 and Ian's confirmed corrections",
+  "source": "Canonical round data, 2026-06-21 diary correction, and 2026-06-27 scorecard/manual GIR note; GHIN Revision Scores screenshot supplied 2026-11-22 (posted scores only); four Golfshot scorecard screenshots supplied 2026-11-22; GHIN date/score precedence confirmed by Ian; November 24 Escena Journal 18 and Ian's confirmed corrections; November 30 short-game diary; December 2 Indian Wells Players 12-hole Journal 18 scorecard; December 3 GHIN index-history screenshot",
   "series": [
     {
       "date": "2026-01-09",
@@ -194,6 +194,39 @@
         "front_putts": 20,
         "back_putts": 19,
         "reconciliation_note": "Escena November 24: journal score 88, 39 putts confirmed by Ian; not identified as a GHIN-posted score. Putting-distribution boxes remain provisional at 40 attempts."
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "label": "12/02",
+      "course": "Indian Wells Players — White tees",
+      "score_display": "55 (+9) through 12 holes",
+      "fairways_pct": 75,
+      "gir_pct": 25,
+      "source": "Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md",
+      "observation_type": "journal-scorecard-partial",
+      "note": "12 completed holes, par 46. Partial round; do not extrapolate to 18 holes. Ian reports no two-chip holes.",
+      "scorecard": {
+        "source": "Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md",
+        "date_shown": "2026-12-02",
+        "score_shown": 55,
+        "holes_recorded": 12,
+        "par_for_recorded_holes": 46,
+        "fairways_pct_reported": 75,
+        "gir_pct_reported": 25,
+        "fairways_hit": 6,
+        "fairway_opportunities": 8,
+        "greens_hit": 3,
+        "gir_status": "journal-marked",
+        "putts": 23,
+        "three_putts": 1,
+        "penalties": 1,
+        "sand_shots": null,
+        "front_score": 42,
+        "front_par": 35,
+        "back_score": 13,
+        "back_par": 11,
+        "note": "Score covers holes 1–12 only. New index is recorded separately from the scorecard."
       }
     }
   ]

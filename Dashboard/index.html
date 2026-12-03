@@ -295,7 +295,7 @@
 
   <script src="assets/performance-data.js"></script>
   <script>
-    fetch('data/round-metrics.json?v=20261124')
+    fetch('data/round-metrics.json?v=20261203')
       .then((response) => response.json())
       .then((metrics) => {
         if (metrics?.penalties) {
@@ -303,7 +303,7 @@
         }
       });
 
-    fetch('data/practice-round-metrics.json?v=20261128')
+    fetch('data/practice-round-metrics.json?v=20261203')
       .then((response) => response.json())
       .then((metrics) => {
         document.querySelector('#practice-round-ratio').textContent = metrics.ratio.toFixed(1);

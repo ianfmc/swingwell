@@ -1,5 +1,5 @@
 {
-  "source": "Analysis/SWINGWELL Dashboard v3 - GIR Projection.xlsx; November 24 Escena canonical diary",
+  "source": "Analysis/SWINGWELL Dashboard v3 - GIR Projection.xlsx; November 24 Escena canonical diary; December 2 Indian Wells Players 12-hole Journal 18 scorecard",
   "rounds": [
     {
       "date": "2026-01-09",
@@ -79,13 +79,31 @@
       "three_putts": 3,
       "penalties": 0,
       "source": "Diary Entries/2026/2026-11/20261124 - SWINGWELL Golf Diary Entry.md"
+    },
+    {
+      "date": "2026-12-02",
+      "course": "Indian Wells Golf Resort — Players Course (White tees)",
+      "holes": 12,
+      "score": 55,
+      "par": 46,
+      "front_score": 42,
+      "front_par": 35,
+      "back_score": 13,
+      "back_par": 11,
+      "fairways_hit": 6,
+      "fairway_opportunities": 8,
+      "gir": 3,
+      "putts": 23,
+      "three_putts": 1,
+      "penalties": 1,
+      "source": "Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
     }
   ],
   "penalties": {
     "goal_per_round": 0,
-    "recent_per_round": 0.2,
+    "recent_per_round": 0.4,
     "all_per_round": 1,
     "recent_round_count": 5,
-    "round_count": 9
+    "round_count": 10
   }
 }

@@ -7,7 +7,7 @@
   "matrix_version": "1.3",
   "prepared_on": "2026-11-29",
   "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md",
-  "note": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions. The workload felt right and Escena was fun. Practice supports play and enjoyment.",
+  "note": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions. The workload felt right and Escena was fun. Practice supports play and enjoyment. Wednesday Dec 2: completed 12 holes at Indian Wells Players (55 on par 46, 23 putts, 3 GIR, 6/8 fairways, one penalty). GHIN index was 17.2 on Dec 3.",
   "sessions": [
     {
       "id": "2026-W49-S1",
@@ -62,7 +62,11 @@
         "Log actual recovery holes and one reflection."
       ],
       "process_commitment": "Choose a landing spot or putting target, commit, and solve the next shot.",
-      "stop_rule": "Respect 50 minutes. Reduce recovery-hole count if needed; do not rush or create catch-up work."
+      "stop_rule": "Respect 50 minutes. Reduce recovery-hole count if needed; do not rush or create catch-up work.",
+      "status": "completed",
+      "completed_on": "2026-11-30",
+      "summary": "Shortened because the First Tee sessions began about 30 minutes after arrival, with movement between practice areas adding time pressure. Recorded 5-ft putting at 23/29 and 7-ft at 5/8; furthest reported chips finished 12 ft away from 20 yd and 8 ft away from 10 yd. YELLOW due to time pressure. Lag, 10-ft putting and recovery-hole outcomes were not recorded. Partial completion; no catch-up work.",
+      "diary_path": "../Diary Entries/2026/2026-11/20261130 - SWINGWELL Golf Diary Entry.md"
     },
     {
       "id": "2026-W49-S2",
