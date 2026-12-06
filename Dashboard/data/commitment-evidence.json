@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "note": "Dated evidence from November 22 and 28 practice diaries and the December 2 Indian Wells Players round. Preserve historical observations. Simulator averages are separate from readable shot subsets; simulator practice is not outdoor-round statistics.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -1178,7 +1178,7 @@
       ]
     },
     "MG-05": {
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-06",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1191,6 +1191,10 @@
         {
           "date": "2026-12-02",
           "text": "Ian reported good recovery from mistakes and solid holes after mistakes, alongside disappointment after missed shots. Scorecard: 55 (+9) through 12 holes, one three-putt and 23 putts."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "During the Back 9 indoor tournament, Ian reported frustration but was able to refocus on the next shot. He identifies indoor competition as useful pressure exposure; its score remains outside overall performance and handicap metrics."
         }
       ],
       "observation_ids": [
@@ -1210,6 +1214,10 @@
         {
           "label": "December 2 diary — Indian Wells Players, 12 holes",
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 6 diary — Back 9 indoor tournament, Torrey Pines South",
+          "path": "../Diary Entries/2026/2026-12/20261206 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
@@ -1439,28 +1447,28 @@
     }
   },
   "weekly_review": {
-    "date": "2026-11-29",
-    "week_start": "2026-11-23",
-    "week_end": "2026-11-29",
-    "title": "Weekly review: Escena was fun",
-    "reflection": "“This feels like the right amount.” “The round at Escena was just fun.” Enjoyment is the central review takeaway; no need to relabel it as pride.",
+    "date": "2026-12-06",
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-06",
+    "title": "Weekly review: keep the next shot in focus",
+    "reflection": "A time-compressed practice, a solid but mentally burdened outdoor partial round, and a difficult indoor tournament produced different kinds of evidence. The indoor event was valuable pressure exposure; it remains outside overall performance and handicap metrics. Across the week, the most durable learning is to protect readiness and keep returning attention to the next shot.",
     "facts": [
-      "Escena, Nov 24: 88, 11/13 fairways (84.6%), 9/18 GIR (50%), 39 putts and no penalties. First putts averaged 32.3 ft; after missed greens, 27.6 ft.",
-      "Putting practice: 21/27 at 5 ft, 10/25 at 7 ft, 7/24 at 10 ft. At both 30 and 45 ft, 9/12 lags finished within 3 ft.",
-      "Short game: 16/20 bunker escapes, none thinned; five reported successful up-and-downs. Downhill rough chip proximity was less favorable than the uphill first-cut sample; conditions differ.",
-      "Back 9, Nov 28: three simulated holes in 14 (+2), one GIR, six reported putts. Trusted the tee shots; recovered after two long second-shot mishits.",
-      "All three adapted practice cards completed; cards are not a count of separate visits."
+      "Nov 30 short-game practice was time-constrained by First Tee sessions beginning about 30 minutes after arrival and movement between areas. 5-ft putting 23/29; 7-ft 5/8. Furthest reported chip finishes: 12 ft from 20 yd and 8 ft from 10 yd. Lag, 10-ft and recovery-hole results were not recorded.",
+      "Dec 2 Indian Wells Players outdoor partial round: 55 (+9) through 12 holes; 6/8 fairways (75%), 3/12 GIR (25%), 23 putts, one three-putt, one penalty, and no holes requiring two chips. GHIN showed 17.2 on Dec 3.",
+      "Dec 3 Torrey Pines South simulator practice: four practice holes, birdie-par-bogey-bogey (+1), 50% GIR, 75% fairways and no three-putts. Practice-hole results remain in the diary only.",
+      "Dec 6 Back 9 indoor tournament: 92 (49 front, 43 back), three triple bogeys, three penalties, no one-putts and several three-putts; fairways under 50% and GIR about 25% were estimates. This is competition pressure-exposure evidence, not an overall performance or handicap metric.",
+      "After the tournament, Ian replayed the same simulator front nine after warming up and shot 41. In the subsequent six-iron range practice, Full Swing showed 143.8 yd average carry and 156.9 yd average total; Ian's feel was about 150–155 yd carry and 158–160 yd total. No stock-yardage change is inferred."
     ],
     "hypotheses": [
-      "Escena’s GIR is consistent with approach practice transferring, not proof of causation from one round.",
-      "The 1-2-3-4 putting flow and acceleration feel may help pace; attempts did not isolate either effect.",
-      "Long second-shot situations may invite more doubt than tee shots; two mishits do not establish a pattern or cause.",
-      "The 7.2-yd 7i–6i average carry gap merits another comparable sample before changing stock yardages."
+      "A warm-up may improve opening-hole readiness and driver distance. The 49-to-41 same-nine comparison is suggestive but does not isolate warm-up from other conditions.",
+      "Excitement and rising expectations after a good round may prompt a rushed start or add pressure. Notice the pattern without treating it as a settled cause.",
+      "Returning attention to the next shot despite frustration is a useful pressure skill; the indoor tournament is a place to practice it, not a basis for merging simulator and outdoor scoring data.",
+      "The six-iron distance merits another comparable sample before changing stock yardage."
     ],
-    "decision": "Nov 30–Dec 6: two practices supporting two opportunities to play. Monday or Tuesday: chipping and putting, 50 minutes. Wednesday Dec 2: outdoor round. Thursday Dec 3: Full Swing tournament preparation, 45 minutes, with a brief 7i/6i check. Friday Dec 4: indoor tournament round 1 of 2. No catch-up sessions.",
+    "decision": "Dec 7–13: Germany travel Sunday through Friday; no practice sessions scheduled. Resume planning after the trip. No catch-up work.",
     "reference": {
       "label": "Complete weekly review",
-      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W49.md"
     }
   }
 }
