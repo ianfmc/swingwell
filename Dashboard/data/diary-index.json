@@ -556,5 +556,23 @@
     "session_type": "Practice",
     "location": "Back 9 — Full Swing simulator",
     "mental_state": "YELLOW"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Back 9 Full Swing tournament — Torrey Pines South",
+    "path": "Diary Entries/2026/2026-12/20261206 - SWINGWELL Indoor Tournament Diary Entry.md",
+    "source": "Ian's December 6 voice memo",
+    "session_type": "Indoor Tournament",
+    "location": "Back 9 — Full Swing simulator",
+    "mental_state": ""
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Post-tournament six-iron range session",
+    "path": "Diary Entries/2026/2026-12/20261206 - SWINGWELL Six-Iron Practice Diary Entry.md",
+    "source": "Ian's December 6 voice memo and Full Swing screenshots",
+    "session_type": "Practice",
+    "location": "Back 9 — Full Swing simulator range",
+    "mental_state": ""
   }
 ]
