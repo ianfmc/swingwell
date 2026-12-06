@@ -93,4 +93,4 @@ The tournament's reduced distance may have been situational rather than a new ba
 - Full Swing 6i shot-history distance summary: IMG_1133.webp.
 - Full Swing 6i shot-history directional summary: IMG_1134.webp.
 - Full Swing 6i shot-dispersion summary: Al Trases & Chipersios 1 O.webp.
-- Related diary: [Indoor tournament round](20261206 - SWINGWELL Indoor Tournament Diary Entry.md).
+- Related diary: [Indoor tournament round](<20261206 - SWINGWELL Indoor Tournament Diary Entry.md>).
