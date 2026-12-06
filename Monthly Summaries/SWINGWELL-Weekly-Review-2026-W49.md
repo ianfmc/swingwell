@@ -6,7 +6,7 @@ Review held Sunday, December 6, after the indoor tournament and follow-up range 
 
 This was a compressed week, with two planned practice sessions and two very different playing contexts. The November 30 short-game session was sharply time-limited: First Tee sessions began about 30 minutes after arrival, and moving among practice areas further reduced the available time. You classified that session YELLOW. The December 3 tournament-prep session was also YELLOW; after the strong Escena round, expectations rose quickly and added pressure.
 
-The December 2 round was YELLOW because a difficult conversation was weighing on you. You delayed it to protect your focus, but noticed that the concern still affected your play. Even so, you said the focus exercises are paying off. On December 6, excitement led you to start the tournament without warming up. You reported frustration, but kept returning your attention to the next shot. The tournament itself was not assigned a GREEN/YELLOW/RED rating in the source report.
+The December 2 round was YELLOW because a difficult conversation was weighing on you. You delayed it to protect your focus, but noticed that the concern still affected your play. Even so, you said the focus exercises are paying off. On December 6, excitement led you to start the tournament without warming up. You reported frustration, but kept returning your attention to the next shot. The tournament itself was not assigned a GREEN/YELLOW/RED rating in the source report. You also clarified that indoor competition is useful pressure exposure, while remaining separate from overall index and performance metrics.
 
 You have Germany travel from Sunday through Friday next week and no practice time available. W50 is intentionally a zero-practice week; there is no catch-up work.
 
@@ -18,7 +18,7 @@ You have Germany travel from Sunday through Friday next week and no practice tim
 - **Dec 6 indoor tournament, Back 9 Full Swing / Torrey Pines South:** 92 (49 front, 43 back), three triple bogeys, three penalties, no one-putts, and several three-putts. Fairways were estimated below 50% and GIR around 25%; exact counts were not recorded. You started without a warm-up. Afterward, you replayed the same front nine following a warm-up and shot 41. The comparison is useful, but does not establish that warm-up alone caused the difference.
 - **Dec 6 six-iron range practice:** Full Swing showed 143.8 yd average carry and 156.9 yd average total. Your feel was about 150–155 yd carry and 158–160 yd total. One selected shot carried 163.3 yd and finished at 182.5 yd. This is a useful counterpoint to the distance loss you felt during competition, not enough evidence to change stock yardages.
 
-The Dec 6 tournament remains in the diary as indoor competition. Its score and estimates are not added to outdoor performance history or handicap records. Simulator practice holes likewise stay in diary summaries.
+The Dec 6 tournament is useful pressure exposure and remains in the diary as indoor competition. Its score and estimates are not added to overall performance or handicap metrics. Simulator practice holes likewise stay in diary summaries.
 
 ## What seems to matter
 
