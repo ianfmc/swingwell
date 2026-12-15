@@ -1,12 +1,217 @@
 {
   "schema_version": "1.0",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
   "timezone": "America/Los_Angeles",
   "status": "confirmed",
   "matrix_version": "1.3",
-  "prepared_on": "2026-12-06",
-  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W49.md",
-  "note": "Dec 7–13: Germany travel Sunday through Friday. No practice sessions scheduled. Resume planning after the trip; no catch-up work.",
-  "sessions": []
+  "prepared_on": "2026-12-15",
+  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md",
+  "note": "Theme: Choose. Commit. Swing freely. Return progressively from travel; keep high ambition and low attachment to individual shots. Four practice sessions (Tuesday/Thursday 16:00, Saturday 14:00, Sunday 11:30), adjustable for readiness. Daily brief mindfulness is optional; retain the approved two-minute arrival pause. Indoor competition is specialized practice; scores stay in the diary.",
+  "sessions": [
+    {
+      "id": "2026-W51-S1",
+      "title": "Tue Dec 15 · 16:00 — Driver: trust the swing",
+      "duration_minutes": 55,
+      "purpose": "Convert existing driver capability into committed, playable swings; speed is telemetry, not today's target.",
+      "commitment_ids": [
+        "DR-02",
+        "DR-05",
+        "DR-06",
+        "DR-07",
+        "MG-01",
+        "MG-02",
+        "MG-03",
+        "MG-04",
+        "PD-03"
+      ],
+      "blocks": [
+        {
+          "title": "Progressive warm-up",
+          "minutes": 10,
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). PW and 7i, then five relaxed drivers without distance targets."
+        },
+        {
+          "title": "Commitment repetitions",
+          "minutes": 12,
+          "instructions": "Ten drivers: select target, commit and swing freely. Record C (committed) or S (steered) for each, independently of result."
+        },
+        {
+          "title": "Scored corridor",
+          "minutes": 13,
+          "instructions": "Ten more drives; use a defined 40-yd landing corridor (±20 yd). Record C/S, playable/corridor outcome, club and ball speed, and dispersion. Retain every shot."
+        },
+        {
+          "title": "Transfer",
+          "minutes": 15,
+          "instructions": "Play three simulator holes with full pre-shot routine; no mechanical cue during play. Reset after each poor outcome."
+        },
+        {
+          "title": "Debrief",
+          "minutes": 5,
+          "instructions": "Record C/S totals, denominator, corridor count, dispersion, speed and mental state. Keep transfer scores in diary only."
+        }
+      ],
+      "success_criteria": [
+        "At least 80% committed among 20 observed driver repetitions (experimental process target).",
+        "Secondary: at least 75% in corridor among ten scored shots (8/10 meets criterion); retain all misses.",
+        "Evaluate speed/distance after session; not a speed test."
+      ],
+      "process_commitment": "Choose. Commit. Swing freely. A committed miss is a successful process repetition.",
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+    },
+    {
+      "id": "2026-W51-S2",
+      "title": "Thu Dec 17 · 16:00 — Long-approach reliability",
+      "duration_minutes": 60,
+      "purpose": "Calibrate reliable carry and playable misses with 7i, 6i and 4H; prioritize 150–180 yards, extending toward 190 when appropriate.",
+      "commitment_ids": [
+        "BS-01",
+        "BS-02",
+        "BS-07",
+        "AP-01",
+        "AP-02",
+        "AP-03",
+        "AP-04",
+        "AP-07",
+        "MG-02",
+        "MG-03",
+        "CM-03"
+      ],
+      "blocks": [
+        {
+          "title": "Warm-up",
+          "minutes": 10,
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Progress from short iron to mid iron; pick one low-point or weight-forward cue only for technical practice."
+        },
+        {
+          "title": "Comparable calibration",
+          "minutes": 20,
+          "instructions": "7i, 6i, 4H; record every carry, actual signed lateral result if available, club speed, ball speed and counts. Define acceptable contact and carry/lateral windows beforehand."
+        },
+        {
+          "title": "Randomized targets",
+          "minutes": 15,
+          "instructions": "Ten randomized targets between 150 and 190 yd. Select based on actual carry, define acceptable miss, commit."
+        },
+        {
+          "title": "Transfer",
+          "minutes": 10,
+          "instructions": "Play three simulator holes with no mechanical swing thoughts. Choose target and suitable club; record play qualitatively in diary."
+        },
+        {
+          "title": "Debrief",
+          "minutes": 5,
+          "instructions": "Log actual sample counts, carry windows and playable misses. No permanent yardage updates from one sample."
+        }
+      ],
+      "success_criteria": [
+        "Track acceptable contact; initial benchmark 8/10 on randomized iron work where applicable.",
+        "Aim for 7/10 in agreed carry and lateral windows. Keep each club sample distinct."
+      ],
+      "process_commitment": "Choose a realistic target; trust the chosen club and swing freely.",
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+    },
+    {
+      "id": "2026-W51-S3",
+      "title": "Sat Dec 19 · 14:00 — Outdoor short game",
+      "duration_minutes": 60,
+      "purpose": "Validate outdoor recovery and sloped-green lag putting rather than using simulated putting or sand results as an outdoor baseline.",
+      "commitment_ids": [
+        "SG-01",
+        "SG-02",
+        "SG-03",
+        "SG-06",
+        "SG-07",
+        "SG-08",
+        "PU-02",
+        "PU-06",
+        "PU-07",
+        "PU-08",
+        "MG-02"
+      ],
+      "blocks": [
+        {
+          "title": "Arrival",
+          "minutes": 5,
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Select targets, lies and green slopes."
+        },
+        {
+          "title": "Up-and-down and pitch",
+          "minutes": 20,
+          "instructions": "Ten 15-yd up-and-down attempts, then ten 30-yd pitches over an obstacle. Record actual attempts, initial leave and any two-chip outcomes."
+        },
+        {
+          "title": "Bunker",
+          "minutes": 10,
+          "instructions": "Ten escapes from safe practice bunker; record escapes onto green, leave and failed attempts separately."
+        },
+        {
+          "title": "Sloped-green lag",
+          "minutes": 20,
+          "instructions": "18 lags from around 60 ft on varied slopes; note first-putt leave within 6 and 10 ft (overlapping thresholds); finish as time allows and record three-putts if observed."
+        },
+        {
+          "title": "Debrief",
+          "minutes": 5,
+          "instructions": "Log actual results, conditions, uncompleted work and mental state."
+        }
+      ],
+      "success_criteria": [
+        "Aim for no two-chip practice holes; at least 9/10 bunker escapes safely onto green.",
+        "Measure lag leave and finish rate; aim for zero three-putts when finishing holes."
+      ],
+      "process_commitment": "Focus on landing spot, pace and constructive reset; never demand a perfect result.",
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+    },
+    {
+      "id": "2026-W51-S4",
+      "title": "Sun Dec 20 · 11:30 — Integrated competitive practice",
+      "duration_minutes": 60,
+      "purpose": "Transfer calibration and mental commitment into pressure exposure without contaminating official performance statistics.",
+      "commitment_ids": [
+        "DR-07",
+        "DR-08",
+        "AP-07",
+        "CM-01",
+        "CM-05",
+        "CM-07",
+        "MG-01",
+        "MG-02",
+        "MG-03",
+        "MG-04",
+        "MG-05",
+        "MG-06",
+        "PD-05"
+      ],
+      "blocks": [
+        {
+          "title": "Progressive warm-up",
+          "minutes": 10,
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Warm up progressively with wedges, mid irons and longer clubs."
+        },
+        {
+          "title": "Randomized range",
+          "minutes": 10,
+          "instructions": "Alternate clubs and targets; use a full decision routine, no repeated perfect-shot chasing."
+        },
+        {
+          "title": "Simulated pressure transfer",
+          "minutes": 35,
+          "instructions": "Play six simulator holes without mulligans, time permitting. Choose tee club and conservative recovery according to landing area, hazards and expected shot pattern. After a miss, reset and address the next shot; note commitment quality."
+        },
+        {
+          "title": "Debrief",
+          "minutes": 5,
+          "instructions": "Note state and reset behavior, committed vs steered swings, actual work and reflections. Simulator outcomes stay in the practice diary only."
+        }
+      ],
+      "success_criteria": [
+        "Complete full pre-shot decision process and reset after each mistake; assess process independently of score.",
+        "Record actual holes and learning in practice diary; no official round/index update."
+      ],
+      "process_commitment": "Hit a bad shot, move on. High ambition; low attachment to individual outcomes.",
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+    }
+  ]
 }

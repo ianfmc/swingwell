@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "timezone": "America/Los_Angeles",
+  "status": "confirmed",
+  "matrix_version": "1.3",
+  "prepared_on": "2026-12-06",
+  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W49.md",
+  "note": "Germany travel: no scheduled practice during the trip; two unscheduled practice opportunities on return. No make-up quota. Indoor tournaments are specialized practice; their scores remain in the diary only.",
+  "sessions": [
+    {
+      "id": "2026-W50-S1",
+      "title": "Completed Dec 12: PW, 4H and driver technical practice",
+      "status": "completed",
+      "completed_on": "2026-12-12",
+      "duration_minutes": null,
+      "purpose": "Unplanned practice opportunity after travel; record only work actually completed.",
+      "commitment_ids": [
+        "BS-01",
+        "AP-01",
+        "AP-02",
+        "DR-05",
+        "DR-06",
+        "PD-05"
+      ],
+      "summary": "Full Swing range with PW, 4H and driver; reviewed dispersion and shot-history evidence. Actual duration and mental state unrecorded.",
+      "diary_path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
+    },
+    {
+      "id": "2026-W50-S2",
+      "title": "Completed Dec 13: progressive warm-up and pressure practice",
+      "status": "completed",
+      "completed_on": "2026-12-13",
+      "duration_minutes": null,
+      "purpose": "Unplanned practice opportunity after travel; record only work actually completed.",
+      "commitment_ids": [
+        "DR-07",
+        "MG-01",
+        "MG-03",
+        "MG-04",
+        "MG-05",
+        "CM-05",
+        "PD-05"
+      ],
+      "summary": "GW, 7i, 3W and driver warm-up; practiced next-shot reset and commitment under simulator pressure. Full debrief is in the diary; no tournament metrics included in this plan.",
+      "diary_path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+    }
+  ]
+}

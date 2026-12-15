@@ -303,7 +303,7 @@
         }
       });
 
-    fetch('data/practice-round-metrics.json?v=20261203')
+    fetch('data/practice-round-metrics.json?v=20261215')
       .then((response) => response.json())
       .then((metrics) => {
         document.querySelector('#practice-round-ratio').textContent = metrics.ratio.toFixed(1);
@@ -478,7 +478,7 @@
         add(`Still needed: any rounds missing from the displayed history, and new scorecards from ${label(next.toISOString().slice(0, 10))} onward. Share them in SWINGWELL ChatGPT with fairways, GIR, putts and penalties where available. No manual dashboard entry is needed.`);
       } else add('Round history is unavailable. Share a GHIN history or golf-app scorecards in SWINGWELL ChatGPT to reconcile the missing evidence.');
       if (history.status === 'rejected') add('The historical handicap file could not be loaded; the chart shows only the available verified observation.');
-      add('Simulator practice is shown separately above and is not treated as an outdoor round. Missing statistics remain unrecorded.');
+      add('Simulator practice and indoor tournaments are specialized practice activities, never outdoor rounds. Tournament scores remain in the diary only. Missing statistics remain unrecorded.');
     });
   </script>
   <script src="assets/harada.js?v=20261129" defer></script>
