@@ -54,8 +54,12 @@ def session_counts(entries: list[dict[str, str]]) -> tuple[int, int, int]:
     for entry in entries:
         session_type = (entry.get("session_type") or "").lower()
         title = entry.get("title") or ""
-        if "duplicate" in title.lower() or "draft" in session_type:
+        if "duplicate" in (title + " " + (entry.get("path") or "")).lower() or "draft" in session_type:
             excluded += 1
+            continue
+        # Indoor tournaments are specialized practice activities, never outdoor rounds.
+        if "indoor tournament" in session_type:
+            practice += 1
             continue
         if "round" in session_type:
             rounds += 1

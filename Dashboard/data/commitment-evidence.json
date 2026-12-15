@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-12-06",
-  "note": "Dated evidence from November 22 and 28 practice diaries and the December 2 Indian Wells Players round. Preserve historical observations. Simulator averages are separate from readable shot subsets; simulator practice is not outdoor-round statistics.",
+  "updated": "2026-12-15",
+  "note": "Dated practice and outdoor evidence retained. All indoor tournament play is specialized practice; tournament scores/metrics remain in diaries, excluded from official Performance and GHIN. Practice averages separate from actual readable carries; no stock-yardage change inferred.",
   "observations": {
     "2026-11-22-full-swing-6i": {
       "title": "6i calibration",
@@ -758,11 +758,277 @@
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
         }
       ]
+    },
+    "2026-12-12-full-swing-PW": {
+      "title": "Dec 12 — PW technical practice",
+      "date": "2026-12-12",
+      "source": "Full Swing shot-history screenshot(s): IMG_6E653EF5-EE98-454B-83AF-410D9A37B7F7.webp",
+      "sample_note": "7 readable distinct rows, full sample count unconfirmed; actual displayed row IDs 15, 14, 13, 12, 11, 10, 9.",
+      "summary_note": "Relative lateral grouping with variable distance; intended swing lengths unknown. Do not infer contact faults from distance alone. Simulator averages are reported separately from the readable carry subset, not inferred from dispersion coordinates.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 97.9,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 106.5,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 83,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 67.7,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.23,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 65.6,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 7718,
+          "unit": "rpm"
+        },
+        {
+          "label": "Spin axis",
+          "value": "9° L",
+          "unit": ""
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 45.5,
+          "unit": "ft"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          112.4,
+          128.9,
+          119.9,
+          114.8,
+          90.7,
+          96.5,
+          101.3
+        ],
+        "shot_ids": [
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "coverage": "partial",
+        "label": "Dec 12 PW — readable carry subset",
+        "order": "Newest to oldest as displayed; all visible outcomes retained."
+      },
+      "references": [
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
+        }
+      ]
+    },
+    "2026-12-12-full-swing-4H": {
+      "title": "Dec 12 — 4H technical practice",
+      "date": "2026-12-12",
+      "source": "Full Swing shot-history screenshot(s): IMG_C0B18E5F-C401-4EBF-B92B-30B98A9BBF8B.webp; IMG_D33B8ADF-B6AD-4955-94F3-5EFBE4464AF1.webp (same rows)",
+      "sample_note": "6 readable distinct rows, full sample count unconfirmed; actual displayed row IDs 37, 36, 35, 34, 33, 32.",
+      "summary_note": "Six visible rows; mean approximately matches displayed average. Carry window needs a comparable repeat before updating stock yardages. Simulator averages are reported separately from the readable carry subset, not inferred from dispersion coordinates.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 176.4,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 202.7,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 121.6,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 84.3,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.44,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 60.1,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 2709,
+          "unit": "rpm"
+        },
+        {
+          "label": "Spin axis",
+          "value": "6° L",
+          "unit": ""
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 66.4,
+          "unit": "ft"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          185.8,
+          191.8,
+          171.3,
+          169.7,
+          161.2,
+          178.3
+        ],
+        "shot_ids": [
+          37,
+          36,
+          35,
+          34,
+          33,
+          32
+        ],
+        "coverage": "partial",
+        "label": "Dec 12 4H — readable carry subset",
+        "order": "Newest to oldest as displayed; all visible outcomes retained."
+      },
+      "references": [
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
+        }
+      ]
+    },
+    "2026-12-12-full-swing-D": {
+      "title": "Dec 12 — Driver technical practice",
+      "date": "2026-12-12",
+      "source": "Full Swing shot-history screenshot(s): IMG_DEA7452B-F57F-4A11-861D-97432AB67D0F.webp; IMG_84331360-7553-407E-A67A-D38C11131C31.webp",
+      "sample_note": "15 readable distinct rows, full sample count unconfirmed; actual displayed row IDs 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17.",
+      "summary_note": "Shot 28: 239.6 yd carry, 257.3 yd total, 100.7 mph club speed, 149.0 mph ball speed. Broad dispersion; range rather than speed is the next test. Exact signed lateral carry is unavailable. Simulator averages are reported separately from the readable carry subset, not inferred from dispersion coordinates.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 208.3,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 233.6,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 138.4,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 95.4,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.45,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 75.3,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 2438,
+          "unit": "rpm"
+        },
+        {
+          "label": "Spin axis",
+          "value": "11° L",
+          "unit": ""
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 100.6,
+          "unit": "ft"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          202.9,
+          190.6,
+          208.2,
+          239.6,
+          186.9,
+          194.7,
+          216.1,
+          215.9,
+          212.5,
+          224.8,
+          228.7,
+          230.3,
+          163.2,
+          218,
+          210.2
+        ],
+        "shot_ids": [
+          31,
+          30,
+          29,
+          28,
+          27,
+          26,
+          25,
+          24,
+          23,
+          22,
+          21,
+          20,
+          19,
+          18,
+          17
+        ],
+        "coverage": "partial",
+        "label": "Dec 12 Driver — readable carry subset",
+        "order": "Newest to oldest as displayed; all visible outcomes retained."
+      },
+      "references": [
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
+        }
+      ]
     }
   },
   "commitments": {
     "AP-01": {
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-12",
       "facts": [
         {
           "date": "2026-11-22",
@@ -775,6 +1041,10 @@
         {
           "date": "2026-12-02",
           "text": "December 2: 3 GIR in 12 holes (25%); this was a partial round and is one observation, not a trend."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "PW displayed average carry 97.9 yd and total 106.5 yd; seven readable carries retained. No stock yardage changed."
         }
       ],
       "observation_ids": [
@@ -783,10 +1053,11 @@
         "2026-11-28-full-swing-8i",
         "2026-11-28-full-swing-7i",
         "2026-11-28-full-swing-6i",
-        "2026-12-02-IWGR-round"
+        "2026-12-02-IWGR-round",
+        "2026-12-12-full-swing-PW"
       ],
       "hypotheses": [],
-      "next_action": "Proposed: repeat comparable targets and capture full shot counts before changing stock carry guidance.",
+      "next_action": "CW51 Thursday: calibrate 7i, 6i and 4H from comparable targets; capture actual counts.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -799,11 +1070,15 @@
         {
           "label": "December 2 diary — Indian Wells Players, 12 holes",
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "AP-02": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-12-12",
       "facts": [
         {
           "date": "2026-11-22",
@@ -812,18 +1087,27 @@
         {
           "date": "2026-11-22",
           "text": "3W added 6.4 yd mean carry and 11.6 yd mean total distance over 4H. Overlapping observed carries did not establish a reliably separate 3W carry window."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "4H displayed 176.4 yd carry and 202.7 yd total, with six readable carries 161.2–191.8 yd; 4H exact lateral data not confirmed."
         }
       ],
       "observation_ids": [
         "2026-11-22-full-swing-4H",
-        "2026-11-22-full-swing-3W"
+        "2026-11-22-full-swing-3W",
+        "2026-12-12-full-swing-4H"
       ],
       "hypotheses": [],
-      "next_action": "Proposed: repeat 4H and 3W from comparable lies on Full Swing; record every carry, lateral deviation and actual sample count.",
+      "next_action": "Repeat 4H on Thursday at comparable targets; record carry and speed. Preserve existing stock guidance until comparable samples support a change.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -897,7 +1181,7 @@
       ]
     },
     "AP-04": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-13",
       "facts": [
         {
           "date": "2026-11-22",
@@ -906,6 +1190,10 @@
         {
           "date": "2026-11-28",
           "text": "7i mean side carry 1.1 yd right, but visible outcomes span 15.6 yd left to 15.0 yd right. 8i and 6i average side carry 4.0 and 4.6 yd left."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "The warm-up plot showed compact 7i lateral grouping but a broader 3W pattern. No numerical lateral dispersion or full shot counts inferred from the plot."
         }
       ],
       "observation_ids": [
@@ -915,7 +1203,7 @@
         "2026-11-28-full-swing-6i"
       ],
       "hypotheses": [],
-      "next_action": "Proposed: retain signed carry and lateral results with targets and sample counts; centered means alone do not establish tight dispersion.",
+      "next_action": "CW51 Thursday: capture signed lateral results against predefined targets and windows.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -924,11 +1212,15 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
     "AP-07": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-13",
       "facts": [
         {
           "date": "2026-11-22",
@@ -937,11 +1229,15 @@
         {
           "date": "2026-11-28",
           "text": "Tournament preparation replaced the planned approach exercise: Torrey Pines South holes 7–9 in 14 (+2). Tee shots reported 236, 150 (7i), 240 yd; carry/total unspecified. 4H and 3W second shots were mishits."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Qualitatively, warm-up grouping was promising; transfer under specialized competition remained inconsistent. No competition score or outcome added to performance series."
         }
       ],
       "observation_ids": [],
       "hypotheses": [],
-      "next_action": "Proposed: use club, target and acceptable miss before the next transfer sample; capture each approach result separately from calibration.",
+      "next_action": "Randomize 150–190 yd target selection and use three simulator holes for transfer; diary only.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -950,6 +1246,10 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
@@ -980,7 +1280,7 @@
       ]
     },
     "BS-01": {
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-12",
       "facts": [
         {
           "date": "2026-11-22",
@@ -993,11 +1293,17 @@
         {
           "date": "2026-12-02",
           "text": "Ian identified short drives as a stroke cost. The range was closed, preventing the planned driver practice; no additional driver sample was recorded."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "PW showed relatively tight lateral grouping but variable carry. Intended swing lengths and acceptable contact count unconfirmed; no direct low-point measure."
         }
       ],
-      "observation_ids": [],
+      "observation_ids": [
+        "2026-12-12-full-swing-PW"
+      ],
       "hypotheses": [],
-      "next_action": "Proposed: define acceptable contact and count it during the next randomized iron sample.",
+      "next_action": "CW51 Thursday: define acceptable contact before randomized iron work and record denominator; one low-point cue only in technical block.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -1010,11 +1316,15 @@
         {
           "label": "December 2 diary — Indian Wells Players, 12 holes",
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "BS-02": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-13",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1027,6 +1337,10 @@
         {
           "date": "2026-11-28",
           "text": "Displayed smash averages: PW 1.17, 8i 1.30, 7i 1.36, 6i 1.39. No impact-location measurements."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Sunday pre-tournament warm-up showed a compact 7i lateral pattern; strike-location and exact contact measure unavailable."
         }
       ],
       "observation_ids": [
@@ -1036,7 +1350,7 @@
         "2026-11-28-full-swing-6i"
       ],
       "hypotheses": [],
-      "next_action": "Proposed: add a simple contact-quality observation to the next sample; avoid assuming face-contact location from smash alone.",
+      "next_action": "Repeat 7i and 6i with measured contact criterion; distinguish direction from centered impact.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -1045,6 +1359,10 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
@@ -1079,7 +1397,7 @@
       ]
     },
     "MG-01": {
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-13",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1092,13 +1410,17 @@
         {
           "date": "2026-12-02",
           "text": "December 2: YELLOW before the round because a difficult conversation was pending; Ian delayed it until after play, but reported that the concern ironically affected his focus."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Self-reported YELLOW after international travel; fatigue and lower expectations. State is not a performance grade."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round"
       ],
       "hypotheses": [],
-      "next_action": "Continue noting mental state without treating it as a score or demanding a particular emotion.",
+      "next_action": "Notice GREEN/YELLOW/RED without judgment before and after every CW51 session.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -1111,11 +1433,15 @@
         {
           "label": "December 2 diary — Indian Wells Players, 12 holes",
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
     "MG-03": {
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-13",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1124,13 +1450,17 @@
         {
           "date": "2026-12-02",
           "text": "Ian said focus exercises are paying off. He had delayed a difficult conversation until after the round to protect his play, but reported that concern ironically affected his focus."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Ian recognized steering/tension and described effective next-shot recovery. A per-shot commitment rate has not been measured."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round"
       ],
       "hypotheses": [],
-      "next_action": "Keep the same pre-strike routine after every outcome; choose the shot and give the next swing full attention.",
+      "next_action": "Experimental CW51 driver test: 20 C/S observations, aim for ≥80% committed independent of result, ten scored corridor shots as secondary target.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -1139,11 +1469,15 @@
         {
           "label": "December 2 diary — Indian Wells Players, 12 holes",
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
     "MG-04": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-13",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1152,6 +1486,10 @@
         {
           "date": "2026-11-28",
           "text": "Trusted all three tee shots, but reported not trusting the two mishit long second shots. Recent 3W success: a 190-yd draw helped save par on Escena's 18th."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Ian identified tension or steering during simulator tournament play. This is self-reported, not a confirmed technical diagnosis."
         }
       ],
       "observation_ids": [],
@@ -1163,9 +1501,13 @@
         {
           "date": "2026-11-28",
           "text": "Long second-shot situations may invite more doubt than tee shots; two shots do not establish a pattern or show anxiety caused contact errors."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Steering may be influenced by fatigue or outcome pressure; test process under comparable conditions instead of introducing another mechanical cue."
         }
       ],
-      "next_action": "Proposed: alternate tee and fairway 4H/3W shots; record trust before each shot and contact afterward using the same routine.",
+      "next_action": "Choose, commit, swing freely. Record committed vs steered after each scored driver shot.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -1174,11 +1516,15 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
     "MG-05": {
-      "observation_date": "2026-12-06",
+      "observation_date": "2026-12-13",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1195,13 +1541,17 @@
         {
           "date": "2026-12-06",
           "text": "During the Back 9 indoor tournament, Ian reported frustration but was able to refocus on the next shot. He identifies indoor competition as useful pressure exposure; its score remains outside overall performance and handicap metrics."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Ian: “Hit a bad shot, moved on.” Lower expectations coincided with constructive emotional recovery despite YELLOW."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round"
       ],
       "hypotheses": [],
-      "next_action": "Preserve the constructive response described in the diary; review the response separately from shot outcome.",
+      "next_action": "Reinforce next-shot reset; treat a committed miss as a successful process repetition.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -1218,11 +1568,15 @@
         {
           "label": "December 6 diary — Back 9 indoor tournament, Torrey Pines South",
           "path": "../Diary Entries/2026/2026-12/20261206 - SWINGWELL Indoor Tournament Diary Entry.md"
+        },
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ]
     },
     "PD-05": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-15",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1231,11 +1585,15 @@
         {
           "date": "2026-11-28",
           "text": "Canonical diary includes screenshot averages, visible carries, simulator transfer and reflections; flight plan marks the adapted approach session completed."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Two new diary entries reconcile Dec 12 technical practice and Dec 13 specialized practice; Sunday scorecard retained separately."
         }
       ],
       "observation_ids": [],
       "hypotheses": [],
-      "next_action": "Use the diary’s capture improvement: briefly record club, starting distance, result and score; keep detail proportional to learning value.",
+      "next_action": "Record actual work and practice-only evidence. All indoor tournaments are specialized practice, never an outdoor result.",
       "references": [
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
@@ -1244,6 +1602,10 @@
         {
           "label": "November 28 diary — Back 9 irons and Torrey Pines tournament preparation",
           "path": "../Diary Entries/2026/2026-11/20261128 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "Complete CW50 review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md"
         }
       ]
     },
@@ -1286,6 +1648,10 @@
         {
           "date": "2026-11-29",
           "text": "Ian said the workload feels right and has capacity for two practices next week alongside Wednesday’s outdoor round and Friday’s indoor tournament."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Germany travel was a planned interruption; two unplanned practice days on return. CW51 four sessions prepared with flexible stop rules."
         }
       ],
       "hypotheses": [],
@@ -1293,17 +1659,25 @@
         {
           "label": "Complete weekly review",
           "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        },
+        {
+          "label": "Complete CW50 review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md"
         }
       ],
       "observation_ids": [],
-      "observation_date": "2026-11-29",
-      "next_action": "Use the confirmed two-session plan; no catch-up quota."
+      "observation_date": "2026-12-15",
+      "next_action": "Follow confirmed four-session plan if readiness allows; no backlog or catch-up quota."
     },
     "PD-06": {
       "facts": [
         {
           "date": "2026-11-29",
           "text": "Saturday Review completed on Sunday, November 29, covering Nov 23–29."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "CW50 weekly review completed on Dec 15 following the weekend activities and debrief."
         }
       ],
       "hypotheses": [],
@@ -1311,17 +1685,25 @@
         {
           "label": "Complete weekly review",
           "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        },
+        {
+          "label": "Complete CW50 review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md"
         }
       ],
       "observation_ids": [],
-      "observation_date": "2026-11-29",
-      "next_action": "Review next week’s play, enjoyment and practice transfer on Saturday Dec 5, or after remaining planned activity."
+      "observation_date": "2026-12-15",
+      "next_action": "Review CW51 evidence and readiness next weekend; no strategic priority change without explicit decision."
     },
     "PD-07": {
       "facts": [
         {
           "date": "2026-11-29",
           "text": "Approved two practice focuses for Nov 30–Dec 6: pre-round short game and tournament preparation."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "CW51 Flight Plan prepared and requested for update: driver, approach, outdoor short game and integrated competitive practice."
         }
       ],
       "hypotheses": [],
@@ -1329,11 +1711,15 @@
         {
           "label": "Complete weekly review",
           "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
+        },
+        {
+          "label": "Complete CW50 review",
+          "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md"
         }
       ],
       "observation_ids": [],
-      "observation_date": "2026-11-29",
-      "next_action": "Use Wednesday’s observations for a modest Thursday adjustment, not a new session."
+      "observation_date": "2026-12-15",
+      "next_action": "Use the four-session plan; treat the commitment target as an experiment, not a new Harada commitment."
     },
     "SG-01": {
       "facts": [
@@ -1424,51 +1810,205 @@
       ],
       "observation_date": "2026-12-02",
       "next_action": "Record exact lag leaves and direction at 30/45/60 ft; use a fixed 3-ft comparison criterion."
+    },
+    "DR-02": {
+      "facts": [
+        {
+          "date": "2026-12-13",
+          "text": "Saturday's driver plot was broad; the smaller Sunday warm-up plot appeared tighter. Exact comparable dispersion is unavailable."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [
+        "2026-12-12-full-swing-D"
+      ],
+      "references": [
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-13",
+      "next_action": "Tuesday: defined 40-yd landing corridor for ten scored drives; retain every shot."
+    },
+    "DR-05": {
+      "facts": [
+        {
+          "date": "2026-12-12",
+          "text": "Driver displayed 95.4 mph mean club speed, 138.4 mph ball speed, 1.45 smash. Shot 28 reached 100.7 mph club speed."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [
+        "2026-12-12-full-swing-D"
+      ],
+      "references": [
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-12",
+      "next_action": "Treat speed as telemetry; use manageable pace and evaluate after the session."
+    },
+    "DR-06": {
+      "facts": [
+        {
+          "date": "2026-12-12",
+          "text": "Driver displayed mean carry 208.3 yd and mean total 233.6 yd; shot 28 was 239.6 carry/257.3 total. Broad dispersion; isolated longest result is not stock distance."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [
+        "2026-12-12-full-swing-D"
+      ],
+      "references": [
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-12",
+      "next_action": "Prioritize playable distance and corridor accuracy, not maximum speed."
+    },
+    "DR-07": {
+      "facts": [
+        {
+          "date": "2026-12-13",
+          "text": "Ian reports tension/steering in competitive practice despite a visually tighter warm-up pattern."
+        }
+      ],
+      "hypotheses": [
+        {
+          "date": "2026-12-13",
+          "text": "Warm-up, pressure and fatigue may affect execution; comparison is uncontrolled and does not isolate cause."
+        }
+      ],
+      "observation_ids": [],
+      "references": [
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-13",
+      "next_action": "Tuesday: C/S commitment experiment and 40-yard corridor; Sunday: transfer with pre-shot routine."
+    },
+    "DR-08": {
+      "facts": [
+        {
+          "date": "2026-12-13",
+          "text": "Ian reported driver tension/steering in simulated competition; penalty club/cause not confirmed."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [],
+      "references": [
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-13",
+      "next_action": "Use conservative tee-club decisions on Sunday and track commitment separately from result."
+    },
+    "CM-05": {
+      "facts": [
+        {
+          "date": "2026-12-13",
+          "text": "Ian reported good recovery golf: hit a bad shot and moved on. No compounding error was reported; specialized practice only."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [],
+      "references": [
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-13",
+      "next_action": "Sunday: choose a recovery that restores a playable position; reset before next shot."
+    },
+    "MG-06": {
+      "facts": [
+        {
+          "date": "2026-12-13",
+          "text": "Ian reported lower expectations and international-travel fatigue, yet continued to recover after poor shots."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [],
+      "references": [
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-13",
+      "next_action": "Carry the same attitude forward after fatigue subsides: high ambition, low attachment to individual outcomes."
+    },
+    "MG-08": {
+      "facts": [
+        {
+          "date": "2026-12-15",
+          "text": "CW50 debrief completed; identified fatigue, steering, low expectations and constructive recovery. No enjoyment rating inferred."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [],
+      "references": [
+        {
+          "label": "December 13 diary — indoor tournament / specialized competitive practice",
+          "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-15",
+      "next_action": "End each session with one observation and one next action, without self-criticism."
     }
   },
   "latest_session": {
-    "date": "2026-11-30",
-    "title": "Chipping distance and putting",
-    "summary": "Time-constrained outdoor short-game session; First Tee groups began about 30 minutes after arrival and movement between practice areas added pressure. YELLOW. Logged 5-ft putting 23/29 and 7-ft 5/8; furthest reported chips finished 12 ft away from 20 yd and 8 ft away from 10 yd. Lag and recovery-hole results were not recorded.",
+    "date": "2026-12-13",
+    "title": "Pre-competition warm-up — GW, 7i, 3W and driver",
+    "summary": "Sunday's four-club warm-up showed visibly tighter driver grouping than Saturday and compact 7i lateral grouping. Exact counts and lateral coordinates unavailable. Qualitative specialized-practice debrief: YELLOW, travel fatigue and tension/steering; effective next-shot resets. The preceding Dec 12 standalone technical practice is shown in the dated expandable charts below (not Sunday's warm-up or competition).",
     "commitment_ids": [
-      "SG-01",
-      "SG-04",
-      "SG-05",
-      "SG-07",
-      "PU-02",
-      "PU-04",
-      "PU-06",
-      "MG-02"
+      "AP-04",
+      "DR-07",
+      "MG-01",
+      "MG-03",
+      "MG-04",
+      "MG-05"
     ],
-    "observation_ids": [],
+    "observation_ids": [
+      "2026-12-12-full-swing-PW",
+      "2026-12-12-full-swing-4H",
+      "2026-12-12-full-swing-D"
+    ],
     "reference": {
-      "label": "November 30 diary — time-constrained chipping distance and putting",
-      "path": "../Diary Entries/2026/2026-11/20261130 - SWINGWELL Golf Diary Entry.md"
+      "label": "December 13 diary — indoor tournament / specialized competitive practice",
+      "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
     }
   },
   "weekly_review": {
-    "date": "2026-12-06",
-    "week_start": "2026-11-30",
-    "week_end": "2026-12-06",
-    "title": "Weekly review: keep the next shot in focus",
-    "reflection": "A time-compressed practice, a solid but mentally burdened outdoor partial round, and a difficult indoor tournament produced different kinds of evidence. The indoor event was valuable pressure exposure; it remains outside overall performance and handicap metrics. Across the week, the most durable learning is to protect readiness and keep returning attention to the next shot.",
+    "date": "2026-12-15",
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-13",
+    "title": "CW50 — Hit a bad shot, moved on",
+    "reflection": "Light week following Germany travel; Saturday technical practice and Sunday warm-up/specialized competitive practice. Despite YELLOW state and fatigue, Ian reported lower expectations and constructive response to mistakes. Mental-game behavior can progress while mental state remains YELLOW.",
     "facts": [
-      "Nov 30 short-game practice was time-constrained by First Tee sessions beginning about 30 minutes after arrival and movement between areas. 5-ft putting 23/29; 7-ft 5/8. Furthest reported chip finishes: 12 ft from 20 yd and 8 ft from 10 yd. Lag, 10-ft and recovery-hole results were not recorded.",
-      "Dec 2 Indian Wells Players outdoor partial round: 55 (+9) through 12 holes; 6/8 fairways (75%), 3/12 GIR (25%), 23 putts, one three-putt, one penalty, and no holes requiring two chips. GHIN showed 17.2 on Dec 3.",
-      "Dec 3 Torrey Pines South simulator practice: four practice holes, birdie-par-bogey-bogey (+1), 50% GIR, 75% fairways and no three-putts. Practice-hole results remain in the diary only.",
-      "Dec 6 Back 9 indoor tournament: 92 (49 front, 43 back), three triple bogeys, three penalties, no one-putts and several three-putts; fairways under 50% and GIR about 25% were estimates. This is competition pressure-exposure evidence, not an overall performance or handicap metric.",
-      "After the tournament, Ian replayed the same simulator front nine after warming up and shot 41. In the subsequent six-iron range practice, Full Swing showed 143.8 yd average carry and 156.9 yd average total; Ian's feel was about 150–155 yd carry and 158–160 yd total. No stock-yardage change is inferred."
+      "Dec 12 PW, 4H, driver Full Swing range; driver average 208.3 yd carry, 233.6 yd total, 95.4 mph club speed; one shot 257.3 yd total. Broad dispersion. 4H reported mean carry 176.4 yd. No new stock yardages inferred.",
+      "Dec 13 progressive four-club warm-up (GW, 7i, 3W, driver): smaller driver dispersion plot and compact 7i lateral grouping, exact sample counts and distance type unconfirmed.",
+      "Ian reported fatigue, tension/steering and lower expectations. “Hit a bad shot, moved on.” The tournament scorecard is available in the specialized-practice diary only.",
+      "No outdoor short-game practice this week. No official performance or GHIN updates."
     ],
     "hypotheses": [
-      "A warm-up may improve opening-hole readiness and driver distance. The 49-to-41 same-nine comparison is suggestive but does not isolate warm-up from other conditions.",
-      "Excitement and rising expectations after a good round may prompt a rushed start or add pressure. Notice the pattern without treating it as a settled cause.",
-      "Returning attention to the next shot despite frustration is a useful pressure skill; the indoor tournament is a place to practice it, not a basis for merging simulator and outdoor scoring data.",
-      "The six-iron distance merits another comparable sample before changing stock yardage."
+      "Warm-up and lower expectations may support readiness and constructive recovery, but do not establish causation.",
+      "Test whether commitment rate and playable driver dispersion improve with a progressive warm-up and full pre-shot routine."
     ],
-    "decision": "Dec 7–13: Germany travel Sunday through Friday; no practice sessions scheduled. Resume planning after the trip. No catch-up work.",
+    "decision": "CW51: Choose. Commit. Swing freely. Tuesday driver trust, Thursday long approaches, Saturday outdoor short game, Sunday integrated practice. Experimental 80% commitment target; secondary 75% corridor target. Keep Harada 1.3 priorities and 13.0 objective unchanged. No catch-up work.",
     "reference": {
-      "label": "Complete weekly review",
-      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W49.md"
+      "label": "Complete CW50 review",
+      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md"
     }
   }
 }
