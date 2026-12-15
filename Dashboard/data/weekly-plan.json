@@ -27,29 +27,29 @@
       ],
       "blocks": [
         {
-          "title": "Progressive warm-up",
           "minutes": 10,
-          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). PW and 7i, then five relaxed drivers without distance targets."
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). PW and 7i, then five relaxed drivers without distance targets.",
+          "name": "Progressive warm-up"
         },
         {
-          "title": "Commitment repetitions",
           "minutes": 12,
-          "instructions": "Ten drivers: select target, commit and swing freely. Record C (committed) or S (steered) for each, independently of result."
+          "instructions": "Ten drivers: select target, commit and swing freely. Record C (committed) or S (steered) for each, independently of result.",
+          "name": "Commitment repetitions"
         },
         {
-          "title": "Scored corridor",
           "minutes": 13,
-          "instructions": "Ten more drives; use a defined 40-yd landing corridor (±20 yd). Record C/S, playable/corridor outcome, club and ball speed, and dispersion. Retain every shot."
+          "instructions": "Ten more drives; use a defined 40-yd landing corridor (±20 yd). Record C/S, playable/corridor outcome, club and ball speed, and dispersion. Retain every shot.",
+          "name": "Scored corridor"
         },
         {
-          "title": "Transfer",
           "minutes": 15,
-          "instructions": "Play three simulator holes with full pre-shot routine; no mechanical cue during play. Reset after each poor outcome."
+          "instructions": "Play three simulator holes with full pre-shot routine; no mechanical cue during play. Reset after each poor outcome.",
+          "name": "Transfer"
         },
         {
-          "title": "Debrief",
           "minutes": 5,
-          "instructions": "Record C/S totals, denominator, corridor count, dispersion, speed and mental state. Keep transfer scores in diary only."
+          "instructions": "Record C/S totals, denominator, corridor count, dispersion, speed and mental state. Keep transfer scores in diary only.",
+          "name": "Debrief"
         }
       ],
       "success_criteria": [
@@ -80,29 +80,29 @@
       ],
       "blocks": [
         {
-          "title": "Warm-up",
           "minutes": 10,
-          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Progress from short iron to mid iron; pick one low-point or weight-forward cue only for technical practice."
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Progress from short iron to mid iron; pick one low-point or weight-forward cue only for technical practice.",
+          "name": "Warm-up"
         },
         {
-          "title": "Comparable calibration",
           "minutes": 20,
-          "instructions": "7i, 6i, 4H; record every carry, actual signed lateral result if available, club speed, ball speed and counts. Define acceptable contact and carry/lateral windows beforehand."
+          "instructions": "7i, 6i, 4H; record every carry, actual signed lateral result if available, club speed, ball speed and counts. Define acceptable contact and carry/lateral windows beforehand.",
+          "name": "Comparable calibration"
         },
         {
-          "title": "Randomized targets",
           "minutes": 15,
-          "instructions": "Ten randomized targets between 150 and 190 yd. Select based on actual carry, define acceptable miss, commit."
+          "instructions": "Ten randomized targets between 150 and 190 yd. Select based on actual carry, define acceptable miss, commit.",
+          "name": "Randomized targets"
         },
         {
-          "title": "Transfer",
           "minutes": 10,
-          "instructions": "Play three simulator holes with no mechanical swing thoughts. Choose target and suitable club; record play qualitatively in diary."
+          "instructions": "Play three simulator holes with no mechanical swing thoughts. Choose target and suitable club; record play qualitatively in diary.",
+          "name": "Transfer"
         },
         {
-          "title": "Debrief",
           "minutes": 5,
-          "instructions": "Log actual sample counts, carry windows and playable misses. No permanent yardage updates from one sample."
+          "instructions": "Log actual sample counts, carry windows and playable misses. No permanent yardage updates from one sample.",
+          "name": "Debrief"
         }
       ],
       "success_criteria": [
@@ -132,29 +132,29 @@
       ],
       "blocks": [
         {
-          "title": "Arrival",
           "minutes": 5,
-          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Select targets, lies and green slopes."
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Select targets, lies and green slopes.",
+          "name": "Arrival"
         },
         {
-          "title": "Up-and-down and pitch",
           "minutes": 20,
-          "instructions": "Ten 15-yd up-and-down attempts, then ten 30-yd pitches over an obstacle. Record actual attempts, initial leave and any two-chip outcomes."
+          "instructions": "Ten 15-yd up-and-down attempts, then ten 30-yd pitches over an obstacle. Record actual attempts, initial leave and any two-chip outcomes.",
+          "name": "Up-and-down and pitch"
         },
         {
-          "title": "Bunker",
           "minutes": 10,
-          "instructions": "Ten escapes from safe practice bunker; record escapes onto green, leave and failed attempts separately."
+          "instructions": "Ten escapes from safe practice bunker; record escapes onto green, leave and failed attempts separately.",
+          "name": "Bunker"
         },
         {
-          "title": "Sloped-green lag",
           "minutes": 20,
-          "instructions": "18 lags from around 60 ft on varied slopes; note first-putt leave within 6 and 10 ft (overlapping thresholds); finish as time allows and record three-putts if observed."
+          "instructions": "18 lags from around 60 ft on varied slopes; note first-putt leave within 6 and 10 ft (overlapping thresholds); finish as time allows and record three-putts if observed.",
+          "name": "Sloped-green lag"
         },
         {
-          "title": "Debrief",
           "minutes": 5,
-          "instructions": "Log actual results, conditions, uncompleted work and mental state."
+          "instructions": "Log actual results, conditions, uncompleted work and mental state.",
+          "name": "Debrief"
         }
       ],
       "success_criteria": [
@@ -186,24 +186,24 @@
       ],
       "blocks": [
         {
-          "title": "Progressive warm-up",
           "minutes": 10,
-          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Warm up progressively with wedges, mid irons and longer clubs."
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Warm up progressively with wedges, mid irons and longer clubs.",
+          "name": "Progressive warm-up"
         },
         {
-          "title": "Randomized range",
           "minutes": 10,
-          "instructions": "Alternate clubs and targets; use a full decision routine, no repeated perfect-shot chasing."
+          "instructions": "Alternate clubs and targets; use a full decision routine, no repeated perfect-shot chasing.",
+          "name": "Randomized range"
         },
         {
-          "title": "Simulated pressure transfer",
           "minutes": 35,
-          "instructions": "Play six simulator holes without mulligans, time permitting. Choose tee club and conservative recovery according to landing area, hazards and expected shot pattern. After a miss, reset and address the next shot; note commitment quality."
+          "instructions": "Play six simulator holes without mulligans, time permitting. Choose tee club and conservative recovery according to landing area, hazards and expected shot pattern. After a miss, reset and address the next shot; note commitment quality.",
+          "name": "Simulated pressure transfer"
         },
         {
-          "title": "Debrief",
           "minutes": 5,
-          "instructions": "Note state and reset behavior, committed vs steered swings, actual work and reflections. Simulator outcomes stay in the practice diary only."
+          "instructions": "Note state and reset behavior, committed vs steered swings, actual work and reflections. Simulator outcomes stay in the practice diary only.",
+          "name": "Debrief"
         }
       ],
       "success_criteria": [
