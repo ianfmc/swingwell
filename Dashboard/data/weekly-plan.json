@@ -7,7 +7,7 @@
   "matrix_version": "1.3",
   "prepared_on": "2026-12-15",
   "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md",
-  "note": "Theme: Choose. Commit. Swing freely. Return progressively from travel; keep high ambition and low attachment to individual shots. Four practice sessions (Tuesday/Thursday 16:00, Saturday 14:00, Sunday 11:30), adjustable for readiness. Daily brief mindfulness is optional; retain the approved two-minute arrival pause. Indoor competition is specialized practice; scores stay in the diary.",
+  "note": "Theme: Choose. Commit. Swing freely. Return progressively from travel; keep high ambition and low attachment to individual shots. Four practice sessions (Tuesday/Thursday 16:00, Saturday 14:00, Sunday 11:30), adjustable for readiness. Daily brief mindfulness is optional; retain the approved two-minute arrival pause. Indoor competition is specialized practice; scores stay in the diary. CW50 calibration anchor: Dec 12 Full Swing means were 4H 176.4 yd carry / 202.7 yd total and driver 208.3 / 233.6 yd, with one 257.3-yd total drive and a broad driver pattern. These are simulator baselines; W51 work tests repeatable playable distance.",
   "sessions": [
     {
       "id": "2026-W51-S1",
@@ -86,7 +86,7 @@
         },
         {
           "minutes": 20,
-          "instructions": "7i, 6i, 4H; record every carry, actual signed lateral result if available, club speed, ball speed and counts. Define acceptable contact and carry/lateral windows beforehand.",
+          "instructions": "7i, 6i, 4H; record every carry, actual signed lateral result if available, club speed, ball speed and counts. Define acceptable contact and carry/lateral windows beforehand. For 4H, compare with the Dec 12 displayed 176.4-yd mean carry; record actual sample count and all outcomes. Do not revise stock yardage from this comparison alone.",
           "name": "Comparable calibration"
         },
         {
@@ -101,7 +101,7 @@
         },
         {
           "minutes": 5,
-          "instructions": "Log actual sample counts, carry windows and playable misses. No permanent yardage updates from one sample.",
+          "instructions": "Log actual sample counts, carry windows and playable misses. No permanent yardage updates from one sample. Note how today's 4H sample compares with the Dec 12 Full Swing baseline.",
           "name": "Debrief"
         }
       ],

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Dated practice and outdoor evidence retained. All indoor tournament play is specialized practice; tournament scores/metrics remain in diaries, excluded from official Performance and GHIN. Practice averages separate from actual readable carries; no stock-yardage change inferred.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -1112,17 +1112,23 @@
       ]
     },
     "AP-05": {
-      "observation_date": "2026-11-22",
+      "observation_date": "2026-12-12",
       "facts": [
         {
           "date": "2026-11-22",
           "text": "Today’s simulator averages describe this session, not maximum-distance capability. Historical 165 / 190 / 200 yd references have no established comparable measurement conditions."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "December 12 displayed simulator mean carries were PW 97.9 yd, 4H 176.4 yd and driver 208.3 yd. Keep them as session baselines; no established outdoor stock-yardage change."
         }
       ],
       "observation_ids": [
         "2026-11-22-full-swing-6i",
         "2026-11-22-full-swing-4H",
-        "2026-11-22-full-swing-3W"
+        "2026-11-22-full-swing-3W",
+        "2026-12-12-full-swing-PW",
+        "2026-12-12-full-swing-4H"
       ],
       "hypotheses": [],
       "next_action": "Use this dated Full Swing evidence as a session baseline; confirm repeatability before replacing established club guidance.",
@@ -1130,11 +1136,15 @@
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
+        },
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "AP-03": {
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-12",
       "facts": [
         {
           "date": "2026-11-22",
@@ -1147,6 +1157,10 @@
         {
           "date": "2026-12-02",
           "text": "12 holes: 3/12 GIR (25%), which Ian described as lower than Escena's 50% and more typical for this round. Technical note reports a left miss and shorter/hooking irons; the interview form marks right as the common miss, so direction remains unresolved."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "December 12 Full Swing readable carry subsets were PW 90.7–128.9 yd (7 rows) and 4H 161.2–191.8 yd (6 rows); complete sample counts and intended target distances are unknown, so these do not define controlled distance-dispersion windows."
         }
       ],
       "observation_ids": [
@@ -1156,7 +1170,9 @@
         "2026-11-28-full-swing-PW",
         "2026-11-28-full-swing-8i",
         "2026-11-28-full-swing-7i",
-        "2026-11-28-full-swing-6i"
+        "2026-11-28-full-swing-6i",
+        "2026-12-12-full-swing-PW",
+        "2026-12-12-full-swing-4H"
       ],
       "hypotheses": [
         {
@@ -1177,6 +1193,10 @@
         {
           "label": "December 2 diary — Indian Wells Players, 12 holes",
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -1192,6 +1212,10 @@
           "text": "7i mean side carry 1.1 yd right, but visible outcomes span 15.6 yd left to 15.0 yd right. 8i and 6i average side carry 4.0 and 4.6 yd left."
         },
         {
+          "date": "2026-12-12",
+          "text": "December 12 driver dispersion plot appeared broad; the screenshots do not expose exact lateral coordinates. Simulator proximity values are not signed lateral deviation."
+        },
+        {
           "date": "2026-12-13",
           "text": "The warm-up plot showed compact 7i lateral grouping but a broader 3W pattern. No numerical lateral dispersion or full shot counts inferred from the plot."
         }
@@ -1200,7 +1224,10 @@
         "2026-11-28-full-swing-PW",
         "2026-11-28-full-swing-8i",
         "2026-11-28-full-swing-7i",
-        "2026-11-28-full-swing-6i"
+        "2026-11-28-full-swing-6i",
+        "2026-12-12-full-swing-PW",
+        "2026-12-12-full-swing-4H",
+        "2026-12-12-full-swing-D"
       ],
       "hypotheses": [],
       "next_action": "CW51 Thursday: capture signed lateral results against predefined targets and windows.",
@@ -1216,6 +1243,10 @@
         {
           "label": "December 13 diary — indoor tournament / specialized competitive practice",
           "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        },
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -1814,6 +1845,10 @@
     "DR-02": {
       "facts": [
         {
+          "date": "2026-12-12",
+          "text": "December 12 Full Swing driver average spin axis was 11° left and the dispersion display appeared broad; neither establishes a measured start line or signed lateral miss."
+        },
+        {
           "date": "2026-12-13",
           "text": "Saturday's driver plot was broad; the smaller Sunday warm-up plot appeared tighter. Exact comparable dispersion is unavailable."
         }
@@ -1826,10 +1861,14 @@
         {
           "label": "December 13 diary — indoor tournament / specialized competitive practice",
           "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
+        },
+        {
+          "label": "December 12 diary — PW, 4H and driver technical practice",
+          "path": "../Diary Entries/2026/2026-12/20261212 - SWINGWELL Golf Diary Entry.md"
         }
       ],
       "observation_date": "2026-12-13",
-      "next_action": "Tuesday: defined 40-yd landing corridor for ten scored drives; retain every shot."
+      "next_action": "At the next driver practice, use a defined 40-yd landing corridor for ten scored drives; record commitment separately from the result and retain every shot."
     },
     "DR-05": {
       "facts": [
