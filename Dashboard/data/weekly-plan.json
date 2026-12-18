@@ -67,7 +67,7 @@
     },
     {
       "id": "2026-W51-S2",
-      "title": "Thu Dec 17 · 16:00 — Long-approach reliability",
+      "title": "Wed Dec 16 — Long-approach reliability (moved from Thursday)",
       "duration_minutes": 60,
       "purpose": "Calibrate reliable carry and playable misses with 7i, 6i and 4H; prioritize 150–180 yards, extending toward 190 when appropriate. Test whether outcome-related tension affects 5i contact and commitment at comparable long-approach distances.",
       "commitment_ids": [
@@ -119,7 +119,12 @@
         "For the 5i test, compare good-contact and C/S rates by group; record relaxed/tense before each shot. No minimum sample quota beyond time/readiness; no need for identical outcomes."
       ],
       "process_commitment": "Choose. Commit. Swing freely. Observe with curiosity rather than judgment. Commitment does not guarantee the outcome.",
-      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota.",
+      "status": "completed",
+      "completed_on": "2026-12-16",
+      "summary": "YELLOW — closer to GREEN ('chartreuse'). CW51-S2 moved to Wed Dec 16. Displayed range mean carry/total: 7i 144.3/149.9, 6i 150.8/162.9, 4H 171.8/196.6 yd. Three randomized targets (4H 180, 6i 164, 7i 149 yd): carries 173.1/160.3/153.4 yd, path −0.7° to +1.2°, face −3.3° to +2.9°. Ian reported pushes/hooks and guiding to cope; he can adjust setup but the downswing feels automatic from the top. One 340-yd par 4 played twice: bogey then par, practice only. Planned matched 5i A/B comparison not evidenced; no commitment/contact tallies or actual duration. Next: restore commitment before takeaway, not mid-downswing; keep guiding as a coping observation, not the prescribed swing.",
+      "diary_path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md",
+      "actual_duration_minutes": null
     },
     {
       "id": "2026-W51-S3",
@@ -201,7 +206,7 @@
         },
         {
           "minutes": 10,
-          "instructions": "Alternate clubs and targets; use a full decision routine, no repeated perfect-shot chasing.",
+          "instructions": "Alternate clubs and targets; use a full decision routine, no repeated perfect-shot chasing. Sunday within existing practice: select club/target, settle setup, exhale and commit before takeaway; step away if not ready. Let the swing happen from P4; afterward tag free/guided separately from contact/outcome.",
           "name": "Randomized range"
         },
         {
@@ -211,7 +216,7 @@
         },
         {
           "minutes": 5,
-          "instructions": "Note state and reset behavior, committed vs steered swings, actual work and reflections. Simulator outcomes stay in the practice diary only.",
+          "instructions": "Note state and reset behavior, committed vs steered swings, actual work and reflections. Simulator outcomes stay in the practice diary only. Record free/guided separately from contact and outcome; no quota.",
           "name": "Debrief"
         }
       ],
@@ -219,7 +224,7 @@
         "Complete full pre-shot decision process and reset after each mistake; assess process independently of score.",
         "Record actual holes and learning in practice diary; no official round/index update."
       ],
-      "process_commitment": "Hit a bad shot, move on. High ambition; low attachment to individual outcomes.",
+      "process_commitment": "Hit a bad shot, move on. High ambition; low attachment to individual outcomes. Sunday within existing practice: select club/target, settle setup, exhale and commit before takeaway; step away if not ready. Let the swing happen from P4; afterward tag free/guided separately from contact/outcome.",
       "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
     }
   ]
