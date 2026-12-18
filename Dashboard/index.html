@@ -523,7 +523,7 @@
       if (current) add(`Handicap: ${current.index.toFixed(1)}, ${current.verified ? 'verified' : 'recorded'} ${label(current.date)}. The index reflects its dated observation.`);
       else add('Handicap observations could not be loaded. No current value is assumed.');
       if (lastRound) {
-        add(`Round statistics: available through ${label(lastRound)}, Individual statistics may be unrecorded. Recent putts and penalties appear in the round table. The latest-round snapshot is shown below; June session cards remain historical.`);
+        add(`Round statistics: available through ${label(lastRound)}. Individual statistics may be unrecorded. Recent putts and penalties appear in the round table. The latest-round snapshot is shown below; June session cards remain historical.`);
           add(`Round history confirmed complete as of December 17, 2026. For future outdoor rounds, share scorecards and available fairways, GIR, putts and penalties in SWINGWELL ChatGPT. No manual dashboard entry is needed.`);
       } else add('Round history is unavailable. Share a GHIN history or golf-app scorecards in SWINGWELL ChatGPT to reconcile the missing evidence.');
       if (history.status === 'rejected') add('The historical handicap file could not be loaded; the chart shows only the available verified observation.');
