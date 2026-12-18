@@ -113,7 +113,7 @@
 
       <section id="posted-scores" hidden>
         <p class="eyebrow">Additional round evidence</p><h2>Recent rounds · scorecards and journals</h2>
-        <p class="data-note">Partial history from GHIN, Golfshot and Journal 18. GHIN controls posted scores where supplied; journal rounds are labeled separately. Partial rounds are not converted to 18-hole totals. “—” means unrecorded, not zero.</p>
+        <p class="data-note">Rounds with available score evidence from GHIN, Golfshot and Journal 18. GHIN controls posted scores where supplied; journal rounds are labeled separately. Partial rounds are not converted to 18-hole totals. “—” means unrecorded, not zero.</p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Recent round statistics; scroll horizontally if needed"><table><thead><tr><th>Round date</th><th>Course</th><th>Recorded score</th><th>Holes recorded</th><th>Fairways</th><th>GIR</th><th>Putts</th><th>Penalties</th></tr></thead><tbody id="posted-score-rows"></tbody></table></div>
         <div id="scorecard-notes" class="data-note"></div>
       </section>
@@ -518,14 +518,13 @@
           body.append(row);
             if (card.reconciliation_note) { const note = document.createElement('p'); note.textContent = card.reconciliation_note; document.querySelector('#scorecard-notes').append(note); }
         });
-        add(`Recorded scores: ${posted.length} entries through ${label(posted[0].date)}, from supplied GHIN, Golfshot and journal evidence. This is a partial list, not a complete playing history.`);
+        add(`Recorded scores: ${posted.length} entries through ${label(posted[0].date)}, from supplied GHIN, Golfshot and journal evidence. This table includes rounds for which score values are available.`);
       }
-      if (current) add(`Handicap: ${current.index.toFixed(1)}, ${current.verified ? 'verified' : 'recorded'} ${label(current.date)}. This does not establish the dates or results of intervening rounds.`);
+      if (current) add(`Handicap: ${current.index.toFixed(1)}, ${current.verified ? 'verified' : 'recorded'} ${label(current.date)}. The index reflects its dated observation.`);
       else add('Handicap observations could not be loaded. No current value is assumed.');
       if (lastRound) {
-        add(`Round statistics: available through ${label(lastRound)}, with gaps. Recent putts and penalties appear in the round table. The latest-round snapshot is shown below; June session cards remain historical.`);
-        const next = new Date(`${lastRound}T12:00:00Z`); next.setUTCDate(next.getUTCDate() + 1);
-        add(`Still needed: any rounds missing from the displayed history, and new scorecards from ${label(next.toISOString().slice(0, 10))} onward. Share them in SWINGWELL ChatGPT with fairways, GIR, putts and penalties where available. No manual dashboard entry is needed.`);
+        add(`Round statistics: available through ${label(lastRound)}, Individual statistics may be unrecorded. Recent putts and penalties appear in the round table. The latest-round snapshot is shown below; June session cards remain historical.`);
+          add(`Round history confirmed complete as of December 17, 2026. For future outdoor rounds, share scorecards and available fairways, GIR, putts and penalties in SWINGWELL ChatGPT. No manual dashboard entry is needed.`);
       } else add('Round history is unavailable. Share a GHIN history or golf-app scorecards in SWINGWELL ChatGPT to reconcile the missing evidence.');
       if (history.status === 'rejected') add('The historical handicap file could not be loaded; the chart shows only the available verified observation.');
       add('Simulator practice and indoor tournaments are specialized practice activities, never outdoor rounds. Tournament scores remain in the diary only. Missing statistics remain unrecorded.');
