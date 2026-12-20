@@ -1,9 +1,9 @@
 {
-  "practice_count": 50,
+  "practice_count": 51,
   "round_count": 17,
   "excluded_count": 2,
-  "ratio": 2.9411764705882355,
+  "ratio": 3,
   "target_ratio": 3,
-  "label": "50:17",
-  "status": "under_target"
+  "label": "51:17",
+  "status": "on_target"
 }
