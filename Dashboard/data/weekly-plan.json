@@ -1,19 +1,18 @@
 {
   "schema_version": "1.0",
-  "week_start": "2026-12-14",
-  "week_end": "2026-12-20",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
   "timezone": "America/Los_Angeles",
-  "status": "confirmed",
+  "status": "provisional",
   "matrix_version": "1.3",
-  "prepared_on": "2026-12-20",
-  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md",
-  "note": "Theme: Choose. Commit. Swing freely. Return progressively from travel; keep high ambition and low attachment to individual shots. Four practice sessions (Tuesday/Thursday 16:00, Saturday 14:00, Sunday 11:30), adjustable for readiness. Daily brief mindfulness is optional; retain the approved two-minute arrival pause. Indoor competition is specialized practice; scores stay in the diary. CW50 calibration anchor: Dec 12 Full Swing means were 4H 176.4 yd carry / 202.7 yd total and driver 208.3 / 233.6 yd, with one 257.3-yd total drive and a broad driver pattern. These are simulator baselines; W51 work tests repeatable playable distance. Dec 19: integrated session moved to Saturday; outdoor short game deferred intact to CW52 (../Monthly Summaries/SWINGWELL-CW52-Outdoor-Short-Game-Carryover.md). Sunday Back 9 indoor: keep freedom, improve face control via setup-only experiment. No short-game substitute.",
+  "prepared_on": "2026-12-22",
+  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W51.md",
+  "note": "Theme: Trust after setup. Four flexible sessions, Christmas Day free; no catch-up quota. Dates proposed, adjust to holiday schedules. Saturday outdoor practice preserved intact. Keep official round data separate from indoor practice. Two independent tags: free/guarded and solid/mishit.",
   "sessions": [
     {
-      "id": "2026-W51-S1",
-      "title": "Tue Dec 15 · 16:00 — Driver: trust the swing",
-      "duration_minutes": 55,
-      "purpose": "Convert existing driver capability into committed, playable swings; speed is telemetry, not today's target.",
+      "id": "2026-W52-S1",
+      "title": "Tue Dec 22 · flexible — Driver: trust after setup",
+      "purpose": "Test deliberate address check and free execution without sacrificing speed.",
       "commitment_ids": [
         "DR-02",
         "DR-05",
@@ -25,51 +24,40 @@
         "MG-04",
         "PD-03"
       ],
+      "duration_minutes": 50,
       "blocks": [
         {
+          "name": "Arrival / warm-up",
           "minutes": 10,
-          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). PW and 7i, then five relaxed drivers without distance targets.",
-          "name": "Progressive warm-up"
+          "instructions": "Two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set intention (30 sec): choose, commit, swing freely; give next shot attention. Progressive PW then easy drivers."
         },
         {
-          "minutes": 12,
-          "instructions": "Ten drivers: select target, commit and swing freely. Record C (committed) or S (steered) for each, independently of result.",
-          "name": "Commitment repetitions"
+          "name": "Driver setup comparison",
+          "minutes": 20,
+          "instructions": "Two groups of five drives, alternating ordinary setup and deliberate square-face/grip/alignment check; same target. After each swing tag free/guarded independently of contact; then record carry, side carry/total, club speed, face-to-path. Retain every shot; ±20 yd corridor."
         },
         {
-          "minutes": 13,
-          "instructions": "Ten more drives; use a defined 40-yd landing corridor (±20 yd). Record C/S, playable/corridor outcome, club and ball speed, and dispersion. Retain every shot.",
-          "name": "Scored corridor"
-        },
-        {
+          "name": "Randomized transfer",
           "minutes": 15,
-          "instructions": "Play three simulator holes with full pre-shot routine; no mechanical cue during play. Reset after each poor outcome.",
-          "name": "Transfer"
+          "instructions": "Alternate driver and 8i targets; full preshot routine, step away if not ready, no technical thoughts after takeaway."
         },
         {
+          "name": "Debrief",
           "minutes": 5,
-          "instructions": "Record C/S totals, denominator, corridor count, dispersion, speed and mental state. Keep transfer scores in diary only.",
-          "name": "Debrief"
+          "instructions": "Record denominators, corridor count and speed by group; compare free/guarded and contact separately. No causal conclusion."
         }
       ],
       "success_criteria": [
-        "At least 80% committed among 20 observed driver repetitions (experimental process target).",
-        "Secondary: at least 75% in corridor among ten scored shots (8/10 meets criterion); retain all misses.",
-        "Evaluate speed/distance after session; not a speed test."
+        "Log actual group counts, free/guarded and corridor rate; aim for 75% playable as secondary benchmark, not a demand.",
+        "Preserve natural tempo. No compensating manipulation."
       ],
-      "process_commitment": "Choose. Commit. Swing freely. A committed miss is a successful process repetition.",
-      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota.",
-      "status": "completed",
-      "completed_on": "2026-12-15",
-      "summary": "GREEN. Adapted warm-up: 9-to-3 GW and five 9-to-3 drivers; two 12-drive groups (dial-in and ±20 yd corridor). Inferred corridor set: 7/12 at landing, 6/12 at finish. Both driver groups displayed 93.9 mph mean club speed. Four simulated holes and six 170-yd 5i shots (5/6 good strikes). C/S counts, arrival pause and actual duration not confirmed; all visible misses retained. Transfer scores in diary only. Follow-up: five flush shots (3 small draws, 2 slight pushes), estimated within about 5 yd of the 170-yd target; Ian suspects outcome-related tension during simulated play.",
-      "diary_path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md",
-      "actual_duration_minutes": null
+      "process_commitment": "Setup, commit, let it happen.",
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
     },
     {
-      "id": "2026-W51-S2",
-      "title": "Wed Dec 16 — Long-approach reliability (moved from Thursday)",
-      "duration_minutes": 60,
-      "purpose": "Calibrate reliable carry and playable misses with 7i, 6i and 4H; prioritize 150–180 yards, extending toward 190 when appropriate. Test whether outcome-related tension affects 5i contact and commitment at comparable long-approach distances.",
+      "id": "2026-W52-S2",
+      "title": "Wed Dec 23 · flexible — Approach: raise the floor",
+      "purpose": "Test low-point consistency and independent trust rating, especially 150–180 yd.",
       "commitment_ids": [
         "BS-01",
         "BS-02",
@@ -79,160 +67,138 @@
         "AP-03",
         "AP-04",
         "AP-07",
+        "MG-03",
+        "MG-04"
+      ],
+      "duration_minutes": 55,
+      "blocks": [
+        {
+          "name": "Arrival / 9-to-3",
+          "minutes": 10,
+          "instructions": "Two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set intention (30 sec): choose, commit, swing freely; give next shot attention. Seven easy wedge 9-to-3 shots; only coach-approved setup cue."
+        },
+        {
+          "name": "8i contact",
+          "minutes": 15,
+          "instructions": "Up to ten 8i shots, same target. Before inspecting data tag free/guarded, then solid/mishit; note carry and signed lateral. Define solid and window beforehand."
+        },
+        {
+          "name": "Random approaches",
+          "minutes": 20,
+          "instructions": "Alternate 7i, 6i, 4H and 8i as targets vary 135–180 yd; use realistic carry, not roll. Same two tags, retain misses. No repeated perfect-shot chasing."
+        },
+        {
+          "name": "Transfer / debrief",
+          "minutes": 10,
+          "instructions": "Play two or three single-shot approach scenarios. Record data and actual counts; avoid stock-yardage changes from one session."
+        }
+      ],
+      "success_criteria": [
+        "Track contact (initial benchmark 8/10 acceptable), carry/lateral window (7/10 experimental).",
+        "Compare free vs guarded outcomes descriptively; fewer shots acceptable."
+      ],
+      "process_commitment": "Choose the shot, trust the swing; a committed miss is useful evidence.",
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+    },
+    {
+      "id": "2026-W52-S3",
+      "title": "Sat Dec 26 · flexible — Outdoor short game (CW51 carryover)",
+      "purpose": "Validate outdoor recovery and sloped-green lag putting rather than using simulated putting or sand results as an outdoor baseline.",
+      "commitment_ids": [
+        "SG-01",
+        "SG-02",
+        "SG-03",
+        "SG-06",
+        "SG-07",
+        "SG-08",
+        "PU-02",
+        "PU-06",
+        "PU-07",
+        "PU-08",
+        "MG-02"
+      ],
+      "duration_minutes": 60,
+      "blocks": [
+        {
+          "name": "Arrival",
+          "minutes": 5,
+          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Select targets, lies and green slopes."
+        },
+        {
+          "name": "Up-and-down and pitch",
+          "minutes": 20,
+          "instructions": "Ten 15-yd up-and-down attempts, then ten 30-yd pitches over an obstacle. Record actual attempts, initial leave and any two-chip outcomes."
+        },
+        {
+          "name": "Bunker",
+          "minutes": 10,
+          "instructions": "Ten escapes from safe practice bunker; record escapes onto green, leave and failed attempts separately."
+        },
+        {
+          "name": "Sloped-green lag",
+          "minutes": 20,
+          "instructions": "18 lags from around 60 ft on varied slopes; note first-putt leave within 6 and 10 ft (overlapping thresholds); finish as time allows and record three-putts if observed."
+        },
+        {
+          "name": "Debrief",
+          "minutes": 5,
+          "instructions": "Log actual results, conditions, uncompleted work and mental state."
+        }
+      ],
+      "success_criteria": [
+        "Aim for no two-chip practice holes; at least 9/10 bunker escapes safely onto green.",
+        "Measure lag leave and finish rate; aim for zero three-putts when finishing holes."
+      ],
+      "process_commitment": "Focus on landing spot, pace and constructive reset; never demand a perfect result.",
+      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+    },
+    {
+      "id": "2026-W52-S4",
+      "title": "Sun Dec 27 · flexible — Integrated no-mulligan play",
+      "purpose": "Transfer decisions and swing trust to simulated or real play; simulator remains practice.",
+      "commitment_ids": [
+        "DR-07",
+        "DR-08",
+        "AP-07",
+        "CM-01",
+        "CM-05",
+        "CM-07",
+        "MG-01",
         "MG-02",
         "MG-03",
-        "CM-03",
-        "MG-01",
-        "MG-04",
-        "PD-03"
-      ],
-      "blocks": [
-        {
-          "minutes": 10,
-          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Progress from short iron to mid iron; pick one low-point or weight-forward cue only for technical practice.",
-          "name": "Warm-up"
-        },
-        {
-          "minutes": 20,
-          "instructions": "7i, 6i, 4H; record every carry, actual signed lateral result if available, club speed, ball speed and counts. Define acceptable contact and carry/lateral windows beforehand. For 4H, compare with the Dec 12 displayed 176.4-yd mean carry; record actual sample count and all outcomes. Do not revise stock yardage from this comparison alone.",
-          "name": "Comparable calibration"
-        },
-        {
-          "minutes": 15,
-          "instructions": "Compare two groups of up to six 5i shots within this 15-minute block: (A) repeated shots toward a 170-yd target green with hazards; (B) single-shot approaches at comparable 170–178 yd targets, changing target/context each time, no second attempts. Notice relaxed/tense before each shot; select a realistic target, commit, swing freely. After each shot tag C/S (committed/steered), good/mishit contact, and carry/landing if available. Retain every result. No mechanical cues in B. Shorten the sample if needed; no catch-up quota.",
-          "name": "5i precision vs pressure transfer"
-        },
-        {
-          "minutes": 10,
-          "instructions": "Play up to three simulator holes with no mechanical swing thoughts. Before each approach, choose the club and target; notice tension, commit and swing freely. Afterward, observe with curiosity instead of judgment; reset after the result. Scores remain diary-only.",
-          "name": "Transfer"
-        },
-        {
-          "minutes": 5,
-          "instructions": "Log actual sample counts, carry windows and playable misses. No permanent yardage updates from one sample. Note how today's 4H sample compares with the Dec 12 Full Swing baseline. Compare A vs B contact, C/S and tension counts with actual denominators; no causal conclusion from one sample.",
-          "name": "Debrief"
-        }
-      ],
-      "success_criteria": [
-        "Track acceptable contact; initial benchmark 8/10 on randomized iron work where applicable.",
-        "Aim for 7/10 in agreed carry and lateral windows. Keep each club sample distinct.",
-        "For the 5i test, compare good-contact and C/S rates by group; record relaxed/tense before each shot. No minimum sample quota beyond time/readiness; no need for identical outcomes."
-      ],
-      "process_commitment": "Choose. Commit. Swing freely. Observe with curiosity rather than judgment. Commitment does not guarantee the outcome.",
-      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota.",
-      "status": "completed",
-      "completed_on": "2026-12-16",
-      "summary": "YELLOW — closer to GREEN ('chartreuse'). CW51-S2 moved to Wed Dec 16. Displayed range mean carry/total: 7i 144.3/149.9, 6i 150.8/162.9, 4H 171.8/196.6 yd. Three randomized targets (4H 180, 6i 164, 7i 149 yd): carries 173.1/160.3/153.4 yd, path −0.7° to +1.2°, face −3.3° to +2.9°. Ian reported pushes/hooks and guiding to cope; he can adjust setup but the downswing feels automatic from the top. One 340-yd par 4 played twice: bogey then par, practice only. Planned matched 5i A/B comparison not evidenced; no commitment/contact tallies or actual duration. Next: restore commitment before takeaway, not mid-downswing; keep guiding as a coping observation, not the prescribed swing.",
-      "diary_path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md",
-      "actual_duration_minutes": null
-    },
-    {
-      "id": "2026-W51-S3",
-      "title": "Sat Dec 19 — Integrated indoor practice (moved from Sunday)",
-      "duration_minutes": 60,
-      "purpose": "Adapted integrated indoor session; outdoor short game deferred intact to CW52.",
-      "commitment_ids": [
-        "DR-02",
-        "DR-05",
-        "DR-06",
-        "DR-07",
-        "DR-08",
-        "AP-01",
-        "AP-02",
-        "AP-04",
-        "AP-07",
-        "MG-01",
-        "MG-03",
         "MG-04",
         "MG-05",
         "MG-06",
-        "CM-05",
-        "PD-03"
+        "PD-05"
       ],
+      "duration_minutes": 60,
       "blocks": [
         {
+          "name": "Arrival / warm-up",
           "minutes": 10,
-          "instructions": "Start with the approved two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set the intention 'Some shots will miss. Choose, commit, then give the next shot my attention' (30 sec). Warm up progressively with wedges, mid irons and longer clubs.",
-          "name": "Progressive warm-up"
+          "instructions": "Two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set intention (30 sec): choose, commit, swing freely; give next shot attention. Gradually progress from wedge to driver."
         },
         {
+          "name": "Single-shot decisions",
           "minutes": 10,
-          "instructions": "Alternate clubs and targets; use a full decision routine, no repeated perfect-shot chasing. Sunday within existing practice: select club/target, settle setup, exhale and commit before takeaway; step away if not ready. Let the swing happen from P4; afterward tag free/guided separately from contact/outcome.",
-          "name": "Randomized range"
+          "instructions": "Alternate tee and approach targets. Pick safe target, commit, swing freely; no correction after takeaway."
         },
         {
+          "name": "No-mulligan play",
           "minutes": 35,
-          "instructions": "Play six simulator holes without mulligans, time permitting. Choose tee club and conservative recovery according to landing area, hazards and expected shot pattern. After a miss, reset and address the next shot; note commitment quality.",
-          "name": "Simulated pressure transfer"
+          "instructions": "Play up to six simulator holes or comparable practice scenarios time permitting. No mulligans; safe recovery, observe state and trust. If outdoor official round, log separately."
         },
         {
+          "name": "Debrief",
           "minutes": 5,
-          "instructions": "Note state and reset behavior, committed vs steered swings, actual work and reflections. Simulator outcomes stay in the practice diary only. Record free/guided separately from contact and outcome; no quota.",
-          "name": "Debrief"
+          "instructions": "Record actual holes and learning; note free/guarded and solid/mishit separately, no requirement to end on a good score. Simulator scores diary-only."
         }
       ],
       "success_criteria": [
-        "Complete full pre-shot decision process and reset after each mistake; assess process independently of score.",
-        "Record actual holes and learning in practice diary; no official round/index update."
+        "Use consistent decision routine and reset after misses; record actual work.",
+        "No chase to finish on par; stop when time/readiness dictates."
       ],
-      "process_commitment": "Hit a bad shot, move on. High ambition; low attachment to individual outcomes. Sunday within existing practice: select club/target, settle setup, exhale and commit before takeaway; step away if not ready. Let the swing happen from P4; afterward tag free/guided separately from contact/outcome.",
-      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota.",
-      "status": "completed",
-      "completed_on": "2026-12-19",
-      "summary": "YELLOW (chartreuse) throughout, including after double bogey. Free swing: driver range mean 216.2 yd carry / 237.5 total at 96.8 mph club speed; 5/11 visible drives inside ±20 yd at landing and finish. 3W from mat (184.9 carry / 215.7 total), 7i 146.8 / 162.8, GW 9-to-3 89.1 / 97.0. Closed face-to-path across clubs; hook on hole 2, open-faced approach miss on hole 1. Three practice holes: bogey, double bogey, par; reported drives 248, 236, 264 yd (249.3 mean), final hole GIR/two-putt. Trusted the next hole after double bogey. GW warm-up helpful. Test address face/grip/alignment check without downswing manipulation; no official score/index update.",
-      "diary_path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md",
-      "actual_duration_minutes": null
-    },
-    {
-      "id": "2026-W51-S4",
-      "title": "Sun Dec 20 · Back 9 — Keep the freedom; improve face control",
-      "duration_minutes": 60,
-      "purpose": "Test whether a deliberate address check reduces left misses while preserving natural swing and speed; indoor-only.",
-      "commitment_ids": [
-        "DR-02",
-        "DR-05",
-        "DR-06",
-        "DR-07",
-        "DR-08",
-        "AP-01",
-        "AP-02",
-        "AP-04",
-        "AP-07",
-        "MG-01",
-        "MG-03",
-        "MG-04",
-        "MG-05",
-        "MG-06",
-        "CM-05",
-        "PD-03"
-      ],
-      "blocks": [
-        {
-          "name": "Warm-up",
-          "minutes": 10,
-          "instructions": "Two-minute arrival routine; seven GW 9-to-3 shots. Check grip, clubface and alignment at address."
-        },
-        {
-          "name": "Driver comparison",
-          "minutes": 15,
-          "instructions": "Five normal swings versus five with deliberate square-face setup check. Same target and natural tempo. Record carry, signed side carry, club speed, face-to-path; retain misses and tag free/guided."
-        },
-        {
-          "name": "Randomized approaches",
-          "minutes": 20,
-          "instructions": "Alternate 9i, 7i and 5i toward appropriate 125–175 yd targets. Choose club and target, check face, commit, swing freely; no corrective swing thought after takeaway."
-        },
-        {
-          "name": "Transfer",
-          "minutes": 15,
-          "instructions": "Play up to three simulator holes without mulligans. Prioritize playable tee shots, good approach decisions and constructive recovery; log results and state, practice only."
-        }
-      ],
-      "success_criteria": [
-        "Compare left misses, dispersion and club speed in the two driver groups; small experimental sample, not a pass/fail test.",
-        "Record actual counts and free/guided tags; assess process separately from outcome. No official round/index update."
-      ],
-      "process_commitment": "Once I've completed my setup, I trust my swing.",
+      "process_commitment": "Enjoy the golf; hit a bad shot, move on.",
       "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
     }
   ]

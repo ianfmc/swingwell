@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "note": "Dated practice and outdoor evidence retained. All indoor tournament play is specialized practice; tournament scores/metrics remain in diaries, excluded from official Performance and GHIN. Practice averages separate from actual readable carries; no stock-yardage change inferred.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -2574,11 +2574,570 @@
           "unit": ""
         }
       ]
+    },
+    "2026-12-20-full-swing-PW": {
+      "title": "Dec 20 — PW warm-up",
+      "date": "2026-12-20",
+      "source": "Ian's Dec 21–22 debrief and Full Swing photos IMG_1198–IMG_1205.jpeg",
+      "sample_note": "7 distinct readable rows (7, 6, 5, 4, 3, 2, 1); total count unconfirmed.",
+      "summary_note": "Warm-up; six of seven finished within ±5 yd laterally. Displayed averages separate from readable rows; left negative, right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 100.4,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 108.1,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 83.5,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 74.5,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.12,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 63.5,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 6866,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 17,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": -0.1,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": -1.6,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": 0.6,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 2.8,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -2.3,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 28.2,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 46.4,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          108,
+          104.3,
+          99,
+          97.8,
+          110.7,
+          95.8,
+          89
+        ],
+        "total": [
+          117.3,
+          108,
+          110.4,
+          108.6,
+          110.3,
+          102.8,
+          97.8
+        ],
+        "side_carry": [
+          -8.9,
+          1.7,
+          -3.4,
+          0,
+          1.8,
+          3.3,
+          2.2
+        ],
+        "side_total": [
+          -11.5,
+          -1,
+          -4,
+          -0.8,
+          -0.8,
+          3.6,
+          2.5
+        ],
+        "row_ids": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "coverage": "partial",
+        "label": "PW — readable carry history",
+        "order": "Displayed descending shot number; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-20-full-swing-8i": {
+      "title": "Dec 20 — 8i warm-up",
+      "date": "2026-12-20",
+      "source": "Ian's Dec 21–22 debrief and Full Swing photos IMG_1198–IMG_1205.jpeg",
+      "sample_note": "5 distinct readable rows (13, 12, 11, 10, 9); total count unconfirmed.",
+      "summary_note": "Warm-up; four of five finished within ±5 yd laterally. Carry ranged 118.9–156.3 yd; retain all shots. Displayed averages separate from readable rows; left negative, right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 140.6,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 145.3,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 104.8,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 80.4,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.3,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 92.4,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 7836,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 37.3,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": -2.3,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": -4.4,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": -0.7,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 0.9,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -1.6,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 23.9,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 48.3,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          149.1,
+          138.8,
+          156.3,
+          118.9,
+          139.7
+        ],
+        "total": [
+          143.8,
+          138.8,
+          173.9,
+          126.9,
+          142.9
+        ],
+        "side_carry": [
+          0.4,
+          2.4,
+          -10.2,
+          -2.8,
+          -1.5
+        ],
+        "side_total": [
+          -1.1,
+          -1.2,
+          -14.6,
+          -3,
+          -2.1
+        ],
+        "row_ids": [
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        "coverage": "partial",
+        "label": "8i — readable carry history",
+        "order": "Displayed descending shot number; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-20-full-swing-4H": {
+      "title": "Dec 20 — 4H warm-up",
+      "date": "2026-12-20",
+      "source": "Ian's Dec 21–22 debrief and Full Swing photos IMG_1198–IMG_1205.jpeg",
+      "sample_note": "5 distinct readable rows (18, 17, 16, 15, 14); total count unconfirmed.",
+      "summary_note": "Warm-up; four carries between 170.4 and 178.1 yd; one 118 yd low-flight shot (13.3 ft apex). All retained. Displayed averages separate from readable rows; left negative, right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 162.9,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 199.3,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 121.5,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 83.2,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.46,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 41.6,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 2108,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 60.7,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": -5,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": -8,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": -1.1,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 4.4,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -5.5,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 12.1,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 24.7,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          171.6,
+          178.1,
+          176.4,
+          118,
+          170.4
+        ],
+        "total": [
+          197.4,
+          208.9,
+          210.9,
+          173.4,
+          205.8
+        ],
+        "side_carry": [
+          2.4,
+          1.7,
+          -5.5,
+          -7.2,
+          -16.6
+        ],
+        "side_total": [
+          2.5,
+          1.8,
+          -7.4,
+          -14.1,
+          -22.6
+        ],
+        "row_ids": [
+          18,
+          17,
+          16,
+          15,
+          14
+        ],
+        "coverage": "partial",
+        "label": "4H — readable carry history",
+        "order": "Displayed descending shot number; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-20-full-swing-D": {
+      "title": "Dec 20 — D post-play driver experiment",
+      "date": "2026-12-20",
+      "source": "Ian's Dec 21–22 debrief and Full Swing photos IMG_1198–IMG_1205.jpeg",
+      "sample_note": "7 distinct readable rows (7, 6, 5, 4, 3, 2, 1); total count unconfirmed.",
+      "summary_note": "POST-play experiment, not warm-up or matched A/B test. Four of seven within ±20 yd at landing and finish. Side total −27.6 to +40.7; mean near center conceals spread. Shot 4 6763 rpm, 171.4 total; retain. Displayed averages separate from readable rows; left negative, right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 205.7,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 221.7,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 131.7,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 95.4,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.38,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 99,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 2937,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 99.6,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": -0.3,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": -0.7,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": 1.3,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 5.9,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -4.6,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 19.6,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 41.7,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          223.2,
+          202.4,
+          219.2,
+          166.4,
+          203.1,
+          219,
+          206.6
+        ],
+        "total": [
+          241.2,
+          218.7,
+          240.7,
+          171.4,
+          220,
+          237.6,
+          222
+        ],
+        "side_carry": [
+          -5.9,
+          24.9,
+          -15,
+          -14.1,
+          -24.2,
+          -4.6,
+          36.8
+        ],
+        "side_total": [
+          -7.3,
+          27.7,
+          -18,
+          -14.9,
+          -27.6,
+          -5.5,
+          40.7
+        ],
+        "row_ids": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "coverage": "partial",
+        "label": "D — readable carry history",
+        "order": "Displayed descending shot number; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-20-sim-transfer": {
+      "title": "Three simulated holes — no mulligans, practice only",
+      "date": "2026-12-20",
+      "source": "Ian's debrief",
+      "sample_note": "Three holes; one known par-3 GIR; 1/2 reported fairways; five putts in simulation. Putting mode not confirmed.",
+      "summary_note": "H1 225 yd drive fairway, fat 8i, chip and two putts, bogey. H2 par 3, 8i to 10 ft, one putt, birdie. H3 hooked drive, mid-iron recovery to fairway, approach to left greenside bunker, 56° escape onto green, two putts, double bogey. No mulligans.",
+      "metrics": [
+        {
+          "label": "Relative scores",
+          "value": "+1 / −1 / +2",
+          "unit": ""
+        },
+        {
+          "label": "Relative score total",
+          "value": 2,
+          "unit": "strokes over par"
+        },
+        {
+          "label": "Fairways",
+          "value": "1/2",
+          "unit": ""
+        },
+        {
+          "label": "GIR",
+          "value": "1/3",
+          "unit": ""
+        },
+        {
+          "label": "Putts (simulator)",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "label": "Mental state",
+          "value": "GREEN (bright green)",
+          "unit": ""
+        }
+      ]
     }
   },
   "commitments": {
     "AP-01": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -2603,6 +3162,10 @@
         {
           "date": "2026-12-19",
           "text": "7i mean carry 146.8 yd, 3W from mat 184.9 yd; hole 1 open-faced approach miss despite distance, hole 3 GIR. No stock yardage change."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "8i 140.6 yd carry; 4/5 readable finish within ±5 yd; 4H 162.9 mean carry including 118 yd low flight; four carries 170.4–178.1. Birdie on par 3 after 8i to 10 ft."
         }
       ],
       "observation_ids": [
@@ -2620,16 +3183,28 @@
         "2026-12-19-full-swing-GW",
         "2026-12-19-full-swing-7i",
         "2026-12-19-full-swing-3W",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-PW",
+        "2026-12-20-full-swing-8i",
+        "2026-12-20-full-swing-4H",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -2657,7 +3232,7 @@
       ]
     },
     "AP-02": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -2686,6 +3261,10 @@
         {
           "date": "2026-12-19",
           "text": "7i mean carry 146.8 yd, 3W from mat 184.9 yd; hole 1 open-faced approach miss despite distance, hole 3 GIR. No stock yardage change."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "8i 140.6 yd carry; 4/5 readable finish within ±5 yd; 4H 162.9 mean carry including 118 yd low flight; four carries 170.4–178.1. Birdie on par 3 after 8i to 10 ft."
         }
       ],
       "observation_ids": [
@@ -2699,16 +3278,28 @@
         "2026-12-19-full-swing-GW",
         "2026-12-19-full-swing-7i",
         "2026-12-19-full-swing-3W",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-PW",
+        "2026-12-20-full-swing-8i",
+        "2026-12-20-full-swing-4H",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -2833,7 +3424,7 @@
       ]
     },
     "AP-04": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -2858,6 +3449,10 @@
         {
           "date": "2026-12-19",
           "text": "7i mean carry 146.8 yd, 3W from mat 184.9 yd; hole 1 open-faced approach miss despite distance, hole 3 GIR. No stock yardage change."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "8i 140.6 yd carry; 4/5 readable finish within ±5 yd; 4H 162.9 mean carry including 118 yd low flight; four carries 170.4–178.1. Birdie on par 3 after 8i to 10 ft."
         }
       ],
       "observation_ids": [
@@ -2875,16 +3470,28 @@
         "2026-12-19-full-swing-GW",
         "2026-12-19-full-swing-7i",
         "2026-12-19-full-swing-3W",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-PW",
+        "2026-12-20-full-swing-8i",
+        "2026-12-20-full-swing-4H",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -2912,7 +3519,7 @@
       ]
     },
     "AP-07": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -2941,6 +3548,10 @@
         {
           "date": "2026-12-19",
           "text": "7i mean carry 146.8 yd, 3W from mat 184.9 yd; hole 1 open-faced approach miss despite distance, hole 3 GIR. No stock yardage change."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "8i 140.6 yd carry; 4/5 readable finish within ±5 yd; 4H 162.9 mean carry including 118 yd low flight; four carries 170.4–178.1. Birdie on par 3 after 8i to 10 ft."
         }
       ],
       "observation_ids": [
@@ -2951,7 +3562,11 @@
         "2026-12-19-full-swing-GW",
         "2026-12-19-full-swing-7i",
         "2026-12-19-full-swing-3W",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-PW",
+        "2026-12-20-full-swing-8i",
+        "2026-12-20-full-swing-4H",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
@@ -2961,10 +3576,18 @@
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3018,7 +3641,7 @@
       ]
     },
     "BS-01": {
-      "observation_date": "2026-12-12",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3035,14 +3658,31 @@
         {
           "date": "2026-12-12",
           "text": "PW showed relatively tight lateral grouping but variable carry. Intended swing lengths and acceptable contact count unconfirmed; no direct low-point measure."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Fat 8i on H1; same 8i to 10 ft on H2. Ian suspects indecision affects low point; not independently established."
         }
       ],
       "observation_ids": [
-        "2026-12-12-full-swing-PW"
+        "2026-12-12-full-swing-PW",
+        "2026-12-20-full-swing-PW",
+        "2026-12-20-full-swing-8i",
+        "2026-12-20-full-swing-4H",
+        "2026-12-20-sim-transfer"
       ],
-      "hypotheses": [],
-      "next_action": "CW51 Thursday: define acceptable contact before randomized iron work and record denominator; one low-point cue only in technical block.",
+      "hypotheses": [
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
+        }
+      ],
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
@@ -3062,7 +3702,7 @@
       ]
     },
     "BS-02": {
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3083,6 +3723,10 @@
         {
           "date": "2026-12-16",
           "text": "Reported guiding in response to pushes/hooks; randomized path span 1.9° vs face span 6.2°. No impact-location or contact count measured."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Fat 8i on H1; same 8i to 10 ft on H2. Ian suspects indecision affects low point; not independently established."
         }
       ],
       "observation_ids": [
@@ -3093,11 +3737,24 @@
         "2026-12-16-full-swing-7i",
         "2026-12-16-full-swing-6i",
         "2026-12-16-full-swing-4H",
-        "2026-12-16-random-approaches"
+        "2026-12-16-random-approaches",
+        "2026-12-20-full-swing-PW",
+        "2026-12-20-full-swing-8i",
+        "2026-12-20-full-swing-4H",
+        "2026-12-20-sim-transfer"
       ],
-      "hypotheses": [],
-      "next_action": "Next comparable practice: capture full counts, contact and signed lateral/carry outcomes; no stock-yardage change or extra quota.",
+      "hypotheses": [
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
+        }
+      ],
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
@@ -3147,7 +3804,7 @@
       ]
     },
     "MG-01": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3180,21 +3837,34 @@
         {
           "date": "2026-12-19",
           "text": "Chartreuse throughout; freely swung, remained chartreuse after double bogey, said “I can’t leave on that” and trusted himself on final hole (264 yd drive/GIR/two-putt par). Motivation to play another hole was self-reported; no claim of a measured commitment rate."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round",
         "2026-12-16-random-approaches",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3226,7 +3896,7 @@
       ]
     },
     "MG-03": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3255,21 +3925,34 @@
         {
           "date": "2026-12-19",
           "text": "Chartreuse throughout; freely swung, remained chartreuse after double bogey, said “I can’t leave on that” and trusted himself on final hole (264 yd drive/GIR/two-putt par). Motivation to play another hole was self-reported; no claim of a measured commitment rate."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round",
         "2026-12-16-random-approaches",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3297,7 +3980,7 @@
       ]
     },
     "MG-04": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3326,11 +4009,16 @@
         {
           "date": "2026-12-19",
           "text": "Chartreuse throughout; freely swung, remained chartreuse after double bogey, said “I can’t leave on that” and trusted himself on final hole (264 yd drive/GIR/two-putt par). Motivation to play another hole was self-reported; no claim of a measured commitment rate."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
         }
       ],
       "observation_ids": [
         "2026-12-16-random-approaches",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
@@ -3356,10 +4044,18 @@
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3387,7 +4083,7 @@
       ]
     },
     "MG-05": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3416,21 +4112,34 @@
         {
           "date": "2026-12-19",
           "text": "Chartreuse throughout; freely swung, remained chartreuse after double bogey, said “I can’t leave on that” and trusted himself on final hole (264 yd drive/GIR/two-putt par). Motivation to play another hole was self-reported; no claim of a measured commitment rate."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round",
         "2026-12-16-random-approaches",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-sim-transfer"
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes.",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3462,7 +4171,7 @@
       ]
     },
     "PD-05": {
-      "observation_date": "2026-12-15",
+      "observation_date": "2026-12-20",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3475,12 +4184,22 @@
         {
           "date": "2026-12-15",
           "text": "Two new diary entries reconcile Dec 12 technical practice and Dec 13 specialized practice; Sunday scorecard retained separately."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Three holes without mulligans followed by seven readable driver experiment shots; no independently timed blocks or matched A/B record."
         }
       ],
-      "observation_ids": [],
+      "observation_ids": [
+        "2026-12-20-sim-transfer"
+      ],
       "hypotheses": [],
-      "next_action": "Record actual work and practice-only evidence. All indoor tournaments are specialized practice, never an outdoor result.",
+      "next_action": "Capture diary and plan completion each session; consolidate analysis at weekly review if cadence confirmed.",
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
@@ -3620,10 +4339,18 @@
         {
           "date": "2026-12-02",
           "text": "Ian reported no holes requiring two chips during the 12-hole Indian Wells Players round. The scorecard records one water penalty, 3 GIR and 23 putts; no chip-by-chip sample was kept."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Simulated 56° bunker escape onto green, followed by two putts. Not outdoor sand evidence."
         }
       ],
       "hypotheses": [],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "Complete weekly review",
           "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W48.md"
@@ -3638,10 +4365,11 @@
         }
       ],
       "observation_ids": [
-        "2026-12-02-IWGR-round"
+        "2026-12-02-IWGR-round",
+        "2026-12-20-sim-transfer"
       ],
-      "observation_date": "2026-12-02",
-      "next_action": "Use only the next already-planned short-game opportunity to record reps, lie and individual finish distances; do not create catch-up work."
+      "observation_date": "2026-12-20",
+      "next_action": "Preserved outdoor CW52 practice: measure actual escapes and leaves."
     },
     "PU-04": {
       "facts": [
@@ -3722,12 +4450,20 @@
         {
           "date": "2026-12-19",
           "text": "Driver range 216.2 carry / 237.5 total, 96.8 mph mean; 5/11 visible inside ±20 yd at both landing and finish. Reported simulator drives 248/236/264 yd; hole 2 hook into rough."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
         }
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
       "observation_ids": [
@@ -3735,9 +4471,15 @@
         "2026-12-15-full-swing-D-dial",
         "2026-12-15-full-swing-D-corridor",
         "2026-12-19-full-swing-D",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-D",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3755,8 +4497,8 @@
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes."
+      "observation_date": "2026-12-20",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-05": {
       "facts": [
@@ -3771,12 +4513,20 @@
         {
           "date": "2026-12-19",
           "text": "Driver range 216.2 carry / 237.5 total, 96.8 mph mean; 5/11 visible inside ±20 yd at both landing and finish. Reported simulator drives 248/236/264 yd; hole 2 hook into rough."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
         }
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
       "observation_ids": [
@@ -3784,9 +4534,15 @@
         "2026-12-15-full-swing-D-dial",
         "2026-12-15-full-swing-D-corridor",
         "2026-12-19-full-swing-D",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-D",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3800,8 +4556,8 @@
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes."
+      "observation_date": "2026-12-20",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-06": {
       "facts": [
@@ -3816,12 +4572,20 @@
         {
           "date": "2026-12-19",
           "text": "Driver range 216.2 carry / 237.5 total, 96.8 mph mean; 5/11 visible inside ±20 yd at both landing and finish. Reported simulator drives 248/236/264 yd; hole 2 hook into rough."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
         }
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
       "observation_ids": [
@@ -3829,9 +4593,15 @@
         "2026-12-15-full-swing-D-dial",
         "2026-12-15-full-swing-D-corridor",
         "2026-12-19-full-swing-D",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-D",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3845,8 +4615,8 @@
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes."
+      "observation_date": "2026-12-20",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-07": {
       "facts": [
@@ -3861,6 +4631,10 @@
         {
           "date": "2026-12-19",
           "text": "Driver range 216.2 carry / 237.5 total, 96.8 mph mean; 5/11 visible inside ±20 yd at both landing and finish. Reported simulator drives 248/236/264 yd; hole 2 hook into rough."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
         }
       ],
       "hypotheses": [
@@ -3871,13 +4645,23 @@
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
       "observation_ids": [
         "2026-12-19-full-swing-D",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-D",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3891,8 +4675,8 @@
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes."
+      "observation_date": "2026-12-20",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-08": {
       "facts": [
@@ -3903,19 +4687,33 @@
         {
           "date": "2026-12-19",
           "text": "Driver range 216.2 carry / 237.5 total, 96.8 mph mean; 5/11 visible inside ±20 yd at both landing and finish. Reported simulator drives 248/236/264 yd; hole 2 hook into rough."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
         }
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
       "observation_ids": [
         "2026-12-19-full-swing-D",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-full-swing-D",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3925,8 +4723,8 @@
           "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes."
+      "observation_date": "2026-12-20",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "CM-05": {
       "facts": [
@@ -3937,13 +4735,22 @@
         {
           "date": "2026-12-19",
           "text": "Hole 2 hooked into rough; chipped back to fairway before double bogey. Final hole par."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "After hooked drive, easy mid-iron back to fairway, then bunker, 56° escape and two-putt; conservative recovery despite double bogey."
         }
       ],
       "hypotheses": [],
       "observation_ids": [
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3953,8 +4760,8 @@
           "path": "../Diary Entries/2026/2026-12/20261213 - SWINGWELL Indoor Tournament Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Continue conservative recovery and next-shot reset in simulation."
+      "observation_date": "2026-12-20",
+      "next_action": "No-mulligan play: select safe recovery, commit, reset."
     },
     "MG-06": {
       "facts": [
@@ -3969,19 +4776,32 @@
         {
           "date": "2026-12-19",
           "text": "Chartreuse throughout; freely swung, remained chartreuse after double bogey, said “I can’t leave on that” and trusted himself on final hole (264 yd drive/GIR/two-putt par). Motivation to play another hole was self-reported; no claim of a measured commitment rate."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
         }
       ],
       "hypotheses": [
         {
           "date": "2026-12-19",
           "text": "A square-face setup check before takeaway may reduce left misses without sacrificing free swing; test, do not infer causation or prescribe downswing changes."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
       "observation_ids": [
         "2026-12-16-random-approaches",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -3995,8 +4815,8 @@
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Sunday: compare ordinary and deliberate setup-check swings; keep natural tempo, no downswing thoughts; record actual outcomes."
+      "observation_date": "2026-12-20",
+      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "MG-08": {
       "facts": [
@@ -4029,6 +4849,10 @@
         {
           "date": "2026-12-19",
           "text": "Range evidence and three-hole debrief recorded; indoor play is practice only."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Three holes without mulligans followed by seven readable driver experiment shots; no independently timed blocks or matched A/B record."
         }
       ],
       "hypotheses": [],
@@ -4039,9 +4863,14 @@
         "2026-12-16-full-swing-6i",
         "2026-12-16-full-swing-4H",
         "2026-12-16-random-approaches",
-        "2026-12-19-sim-transfer"
+        "2026-12-19-sim-transfer",
+        "2026-12-20-sim-transfer"
       ],
       "references": [
+        {
+          "label": "December 20 diary — trust and post-play experiment",
+          "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 19 diary — free swing and face control",
           "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
@@ -4055,8 +4884,8 @@
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-19",
-      "next_action": "Log Sunday actual results and preserve CW52 outdoor short-game practice."
+      "observation_date": "2026-12-20",
+      "next_action": "Capture diary and plan completion each session; consolidate analysis at weekly review if cadence confirmed."
     },
     "CM-03": {
       "facts": [
@@ -4079,59 +4908,65 @@
     }
   },
   "latest_session": {
-    "date": "2026-12-19",
-    "title": "Free swing — driver distance and face control",
-    "summary": "YELLOW (chartreuse) throughout, including after double bogey. Free swing: driver range mean 216.2 yd carry / 237.5 total at 96.8 mph club speed; 5/11 visible drives inside ±20 yd at landing and finish. 3W from mat (184.9 carry / 215.7 total), 7i 146.8 / 162.8, GW 9-to-3 89.1 / 97.0. Closed face-to-path across clubs; hook on hole 2, open-faced approach miss on hole 1. Three practice holes: bogey, double bogey, par; reported drives 248, 236, 264 yd (249.3 mean), final hole GIR/two-putt. Trusted the next hole after double bogey. GW warm-up helpful. Test address face/grip/alignment check without downswing manipulation; no official score/index update.",
+    "date": "2026-12-20",
+    "title": "Bright green — trust and post-play driver experiment",
+    "summary": "BRIGHT GREEN. Setup felt solid; swing trust uncertain. PW, 8i, 4H warm-up means carry 100.4/140.6/162.9 yd; 8i 4/5 readable finish within ±5 yd. Three no-mulligan simulator holes: bogey (225 yd fairway drive, fat 8i), birdie (8i to 10 ft, one putt), double bogey (hooked drive, conservative mid-iron recovery, left greenside bunker, 56° escape, two putts). Driver experiment AFTER play: 205.7 carry / 221.7 total, 95.4 mph club speed, face-to-path −4.6° vs Saturday −8.7°; 4/7 within ±20 yd at landing and finish, two-sided misses. Not a controlled comparison. Ian hypothesizes hesitation contributes to fat strikes/hooks and 'T-Rex' arm action; record free/guarded separately from outcome. No official score/index update.",
     "commitment_ids": [
+      "BS-01",
+      "BS-02",
+      "AP-01",
+      "AP-02",
+      "AP-04",
+      "AP-07",
       "DR-02",
       "DR-05",
       "DR-06",
       "DR-07",
       "DR-08",
-      "AP-01",
-      "AP-02",
-      "AP-04",
-      "AP-07",
+      "CM-05",
       "MG-01",
       "MG-03",
       "MG-04",
       "MG-05",
       "MG-06",
-      "CM-05",
-      "PD-03"
+      "SG-01",
+      "PD-03",
+      "PD-05"
     ],
     "observation_ids": [
-      "2026-12-19-full-swing-GW",
-      "2026-12-19-full-swing-7i",
-      "2026-12-19-full-swing-3W",
-      "2026-12-19-full-swing-D",
-      "2026-12-19-sim-transfer"
+      "2026-12-20-full-swing-PW",
+      "2026-12-20-full-swing-8i",
+      "2026-12-20-full-swing-4H",
+      "2026-12-20-full-swing-D",
+      "2026-12-20-sim-transfer"
     ],
     "reference": {
-      "label": "December 19 diary — free swing and face control",
-      "path": "../Diary Entries/2026/2026-12/20261219 - SWINGWELL Golf Diary Entry.md"
+      "label": "December 20 diary — trust and post-play experiment",
+      "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
     }
   },
   "weekly_review": {
-    "date": "2026-12-15",
-    "week_start": "2026-12-07",
-    "week_end": "2026-12-13",
-    "title": "CW50 — Hit a bad shot, moved on",
-    "reflection": "Light week following Germany travel; Saturday technical practice and Sunday warm-up/specialized competitive practice. Despite YELLOW state and fatigue, Ian reported lower expectations and constructive response to mistakes. Mental-game behavior can progress while mental state remains YELLOW.",
+    "date": "2026-12-22",
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "title": "CW51 — Bright green, trust the swing",
+    "reflection": "Four sessions completed despite moving dates and facility constraints. Distance and recovery are strengths; reliable contact and playable dispersion remain opportunities. Enjoyment and composure can coexist with guarded execution. No causal diagnosis from the data.",
     "facts": [
-      "Dec 12 PW, 4H, driver Full Swing range; driver average 208.3 yd carry, 233.6 yd total, 95.4 mph club speed; one shot 257.3 yd total. Broad dispersion. 4H reported mean carry 176.4 yd. No new stock yardages inferred.",
-      "Dec 13 progressive four-club warm-up (GW, 7i, 3W, driver): smaller driver dispersion plot and compact 7i lateral grouping, exact sample counts and distance type unconfirmed.",
-      "Ian reported fatigue, tension/steering and lower expectations. “Hit a bad shot, moved on.” The tournament scorecard is available in the specialized-practice diary only.",
-      "No outdoor short-game practice this week. No official performance or GHIN updates."
+      "All four adapted W51 sessions completed: Dec 15, 16, 19, 20; outdoor short game deferred intact, not counted as completed.",
+      "Dec 15 driver mean 93.9 mph in both groups; inferred scored landing corridor 7/12, finish 6/12; repeated 170 yd 5i good strikes 5/6. Dec 16 chartreuse, guidance reported; 7i/6i/4H calibration and bogey/par on same par 4.",
+      "Dec 19 driver mean 216.2 carry / 237.5 total at 96.8 mph, three sim drives 248/236/264 yd; trusted final hole after double bogey, par. Chartreuse.",
+      "Dec 20 bright GREEN, 8i fat then 10 ft birdie; conservative recovery after hook. Post-play driver closure reduced from −8.7° to −4.6° across days, but both-side misses and lower total distance; no controlled A/B evidence.",
+      "No official outdoor rounds or handicap changes; ratio 52:17. No new stock yardages."
     ],
     "hypotheses": [
-      "Warm-up and lower expectations may support readiness and constructive recovery, but do not establish causation.",
-      "Test whether commitment rate and playable driver dispersion improve with a progressive warm-up and full pre-shot routine."
+      "Emotional readiness and execution trust are distinct. A fat strike or hook alone is not evidence of hesitation; log free/guarded independently before reviewing contact and dispersion.",
+      "A deliberate setup may help face control without steering. Test within session under comparable conditions; no mechanics after takeaway, share persistent patterns with coach.",
+      "No-mulligan play exposes decision quality and recovery behavior; preserve outdoor short-game work for outdoor validity."
     ],
-    "decision": "CW51: Choose. Commit. Swing freely. Tuesday driver trust, Thursday long approaches, Saturday outdoor short game, Sunday integrated practice. Experimental 80% commitment target; secondary 75% corridor target. Keep Harada 1.3 priorities and 13.0 objective unchanged. No catch-up work.",
+    "decision": "CW52: Trust after setup. Four flexible sessions; Christmas Day free; preserve outdoor short game exactly. Planned dates are proposals within usual capacity, no catch-up quota. Strategic Harada priorities unchanged.",
     "reference": {
-      "label": "Complete CW50 review",
-      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md"
+      "label": "Complete CW51 review",
+      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W51.md"
     }
   }
 }
