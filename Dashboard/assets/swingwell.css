@@ -648,6 +648,19 @@ th {
   font-size: 12px;
 }
 
+.planning-chart svg { width: 100%; max-width: 660px; min-width: 0; margin: auto; }
+.planning-chart .milestone-grid { stroke: var(--line); stroke-dasharray: 3 4; }
+.planning-chart .milestone-path { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 5 4; fill: none; }
+.planning-chart .milestone-verified { fill: var(--accent); }
+.planning-chart .milestone-planned { fill: var(--surface); stroke-width: 1.8; }
+.planning-chart .milestone-value { font-weight: 700; font-size: 13px; }
+.planning-chart .milestone-axis { fill: var(--muted); font-size: 11px; }
+.cadence-heading { margin-top: 22px; }
+.round-frequency-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(108px, 1fr)); gap: 8px; }
+.round-frequency-month { padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); min-width: 0; }
+.round-frequency-month strong { display: block; font-size: 1.2rem; color: var(--accent); }
+.round-frequency-month p { font-size: 0.8rem; margin: 3px 0 0; color: var(--muted); }
+
 @media (max-width: 860px) {
   main {
     grid-template-columns: 1fr;

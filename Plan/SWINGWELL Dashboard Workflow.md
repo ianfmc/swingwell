@@ -2,6 +2,16 @@
 
 Goal: handicap index 13.0 by June 30, 2027, starting from 19.9. Success is strokes saved. Routine planning should take place in ChatGPT; the dashboard only displays the result.
 
+## Standing weekly planning policy — approved December 22, 2026
+
+The canonical 8 × 8 Harada commitments remain unchanged. The operating cadence lives under Practice Discipline: PD-01 (realistic Flight Plan), PD-04 (balance technical practice and on-course transfer), PD-07 (Sunday Plan), and PD-08 (monthly alignment). The machine-readable policy and approved index references are in `Dashboard/data/planning-policy.json`.
+
+- Protect one outdoor short-game practice every week. If time is limited, consolidate or drop another practice first; respect family, travel, weather and readiness. No catch-up quota.
+- From January 2027, aim for four full outdoor 18-hole rounds per month (three planning minimum, five stretch) and about 12 deliberate practice sessions. Normally one round replaces one practice in the four-activity weekly capacity. Partial rounds and simulator play are valuable but do not fulfill the full-round target. Do not add round schedules or scorecards as Flight Plan practice cards.
+- Saturday Review: use the latest round evidence to identify transferable skills, note enjoyment and committed execution, and identify what to preserve or refine. Update Performance for actual evidence, not imagined results. Sunday Plan: check the month's round opportunities and protect the short-game session; allocate remaining practice to the highest-value priorities and capacity. Monthly Matrix Update: assess round frequency, practice mix and verified index, then adjust the cadence if warranted. Review the target rather than making up a missed quota.
+- Performance displays observed index history separately from the planning reference path: verified 17.2 on December 3, then January 16.5, February 15.8, March 15.1, April 14.4, May 13.7, June 13.0. The future points are planning references, not predictions, GHIN observations or on-course obligations. Record actual outdoor full rounds using the existing post-round workflow; derive monthly counts from `round-metrics.json` without a second manual log.
+- For family or travel weeks, choose fewer high-quality activities rather than forcing volume. Rounds are for enjoyment, learning and committed decisions, not daily tests of the index objective. Do not allow a planning milestone to become a swing thought.
+
 ## Approved strategy and provisional execution
 
 The supplied Harada v1.0 commitment wording remains authoritative. `Dashboard/data/harada.json` is now version 1.3 with Ian’s approved priorities and MG-02 arrival routine; the original `Plan/SWINGWELL-Harada-v1.0.md` remains unchanged. [The v1.1 priority decision](SWINGWELL-Harada-v1.1.md) records the initial assignments; [the v1.2 addition](SWINGWELL-Harada-v1.2.md) records MG-02 and its two-minute routine. [The v1.3 decision](SWINGWELL-Harada-v1.3.md) adds explicit pillar focus levels and separates selection from attention. All eight pillars, 64 commitment IDs and exact commitment wording are retained. The UI maps the supplied array order to row-major positions 0–8, excluding center 4; it does not alter canonical data. Optional explicit `position` values can override presentation order in a future approved version.

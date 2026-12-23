@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SWINGWELL Dashboard</title>
-  <link rel="stylesheet" href="assets/swingwell.css">
+  <link rel="stylesheet" href="assets/swingwell.css?v=20261222">
 </head>
 <body class="swingwell-app">
   <a class="skip-link" href="#app-content">Skip to content</a>
@@ -53,7 +53,7 @@
         <section id="commitment-detail" class="commitment-detail" aria-live="polite" hidden></section>
       </div>
       <div id="flight-plan" class="app-view" aria-labelledby="flight-title" hidden>
-        <section><p class="eyebrow">Take it to the range</p><h2 id="flight-title" tabindex="-1">Weekly flight plan</h2><div id="plan-heading"></div><div id="session-list" class="session-grid"></div></section>
+        <section><p class="eyebrow">Take it to the range</p><h2 id="flight-title" tabindex="-1">Weekly flight plan</h2><div id="plan-heading"></div><aside id="standing-planning-cadence" class="coverage-note" hidden></aside><div id="session-list" class="session-grid"></div></section>
       </div>
       <div id="performance" class="app-view" aria-labelledby="performance-title" hidden>
         <section><p class="eyebrow">Evidence, over time</p><h2 id="performance-title" tabindex="-1">Performance</h2><div id="verified-performance" class="verified-performance"></div><article id="latest-evidence" class="latest-evidence" hidden></article><article id="performance-weekly-review" class="latest-evidence" hidden></article><div id="performance-coverage" class="coverage-note" role="status"><p>Checking the dates covered by recorded performance…</p></div><a class="archive-link" href="diary.html">Search the diary archive</a></section>
@@ -72,6 +72,15 @@
           <p class="count">Loading index history…</p>
         </div>
         <p class="data-note">Dated observations only. The chart includes the verified Harada observation alongside the existing index history. Intermediate changes are unknown; checkpoints are evenly spaced, not a continuous time scale.</p>
+      </section>
+
+      <section id="planning-milestones">
+        <div class="section-heading"><div><p class="eyebrow">Flight path to 13.0</p><h2>Proposed Planning Milestones</h2></div></div>
+        <div class="mermaid-chart planning-chart" id="milestones-chart" aria-label="Handicap index planning milestones through June 2027"><p class="count">Loading planning milestones…</p></div>
+        <p class="data-note">The filled point is the verified December 3, 2026 index. The dashed line and hollow points are approved planning reference points, not forecasts or measured results. Actual improvement is rarely linear; review monthly, never carry a target onto the tee.</p>
+        <div class="section-heading cadence-heading"><div><h3>Round frequency · January–June 2027</h3><p id="cadence-target" class="chart-subtitle">Loading round-frequency targets…</p></div></div>
+        <div id="monthly-round-frequency" class="round-frequency-grid" aria-live="polite"><p class="count">Loading recorded outdoor rounds…</p></div>
+        <p class="data-note">Recorded full outdoor 18-hole rounds only, from the canonical round-metrics file; not a count of GHIN postings. Partial rounds and indoor/simulator play do not count toward this target. Missing records remain unverified. No catch-up quota.</p>
       </section>
 
       <section id="round-trends" class="comparison-section">
@@ -311,7 +320,7 @@
 
   <script src="assets/performance-data.js"></script>
   <script>
-    fetch('data/round-metrics.json?v=20261203')
+    fetch('data/round-metrics.json?v=20261222')
       .then((response) => response.json())
       .then((metrics) => {
         if (metrics?.penalties) {
@@ -530,6 +539,7 @@
       add('Simulator practice and indoor tournaments are specialized practice activities, never outdoor rounds. Tournament scores remain in the diary only. Missing statistics remain unrecorded.');
     });
   </script>
+  <script src="assets/planning.js?v=20261222" defer></script>
   <script src="assets/harada.js?v=20261129" defer></script>
 </body>
 </html>

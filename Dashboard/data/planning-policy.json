@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "approved_on": "2026-12-22",
+  "timezone": "America/Los_Angeles",
+  "harada_commitment_ids": ["PD-01", "PD-04", "PD-07", "PD-08"],
+  "monthly_cadence": {
+    "effective_date": "2027-01-01",
+    "review_through": "2027-06-30",
+    "outdoor_18_hole_round_target": 4,
+    "outdoor_18_hole_round_minimum": 3,
+    "outdoor_18_hole_round_stretch": 5,
+    "deliberate_practice_target": 12,
+    "weekly_outdoor_short_game_target": 1
+  },
+  "index_planning_milestones": [
+    {"month": "2026-12", "index": 17.2, "kind": "verified", "observation_date": "2026-12-03"},
+    {"month": "2027-01", "index": 16.5, "kind": "planning"},
+    {"month": "2027-02", "index": 15.8, "kind": "planning"},
+    {"month": "2027-03", "index": 15.1, "kind": "planning"},
+    {"month": "2027-04", "index": 14.4, "kind": "planning"},
+    {"month": "2027-05", "index": 13.7, "kind": "planning"},
+    {"month": "2027-06", "index": 13.0, "kind": "planning"}
+  ]
+}
