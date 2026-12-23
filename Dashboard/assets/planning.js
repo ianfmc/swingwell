@@ -51,7 +51,7 @@
     const currentMonth = `${today.find(part => part.type === 'year').value}-${today.find(part => part.type === 'month').value}`;
     const months = policy.index_planning_milestones.map(p => p.month).filter(month => month >= start && month <= end);
     const guidance = $('#standing-planning-cadence');
-    guidance.replaceChildren(html('h3', 'Standing planning commitments'), html('p', `Protect one outdoor short-game session per week. From January 2027, plan about ${c.outdoor_18_hole_round_target} outdoor rounds and ${c.deliberate_practice_target} deliberate practice sessions per month. A round usually replaces one practice session; review the balance each Sunday. Adapt for family, travel, readiness and weather. Play for enjoyment and skill transfer, not to prove a handicap target.`));
+    guidance.replaceChildren(html('h3', 'Standing planning commitments'), html('p', `Protect one outdoor short-game session per week. From January 2027, plan about ${c.outdoor_18_hole_round_target} full outdoor 18-hole rounds and ${c.deliberate_practice_target} deliberate practice sessions per month. A round usually replaces one practice session; review the balance each Sunday. Adapt for family, travel, readiness and weather. Play for enjoyment and skill transfer, not to prove a handicap target.`));
     guidance.hidden = false;
     $('#cadence-target').textContent = `${c.outdoor_18_hole_round_target} rounds/month target · ${c.outdoor_18_hole_round_minimum} planning minimum · ${c.outdoor_18_hole_round_stretch} stretch · ${c.deliberate_practice_target} practice sessions/month`;
     const grid = $('#monthly-round-frequency'); grid.replaceChildren();

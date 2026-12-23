@@ -211,7 +211,7 @@
     ['#harada-weekly-review', '#performance-weekly-review'].forEach(selector => {
       const box = $(selector); if (!box) return;
       box.hidden = false;
-      box.replaceChildren(el('p', 'Weekly review · ' + dateLabel(r.date), 'eyebrow'), el('h3', r.title), el('p', r.reflection), el('h4', 'Recorded evidence'), list(r.facts), el('h4', 'Hypotheses to test'), list(r.hypotheses), el('h4', 'Confirmed next week'), el('p', r.decision));
+      box.replaceChildren(el('p', 'Weekly review · ' + dateLabel(r.date), 'eyebrow'), el('h3', r.title), el('p', r.reflection), el('h4', 'Recorded evidence'), list(r.facts), el('h4', 'Planning recommendation at review'), el('p', r.decision), el('p', 'The Flight Plan view contains the current approved schedule and any subsequent adaptations.', 'helper'));
       if (r.reference?.path?.startsWith('../Monthly Summaries/') && !r.reference.path.includes('/../')) {
         const link = el('a', r.reference.label, 'archive-link'); link.href = r.reference.path; box.append(link);
       }
