@@ -295,7 +295,8 @@
         },
         {
           "id": "MG-04",
-          "text": "Trust my swing without introducing last-second mechanical corrections."
+          "text": "Trust my swing without introducing last-second mechanical corrections.",
+          "priority": "active"
         },
         {
           "id": "MG-05",
@@ -304,7 +305,8 @@
         },
         {
           "id": "MG-06",
-          "text": "Maintain perspective and composure under pressure, uncertainty or unexpected outcomes."
+          "text": "Maintain perspective and composure under pressure, uncertainty or unexpected outcomes.",
+          "priority": "development"
         },
         {
           "id": "MG-07",
@@ -313,7 +315,8 @@
         },
         {
           "id": "MG-08",
-          "text": "Reflect on each round with curiosity and gratitude, identifying lessons without self-criticism."
+          "text": "Reflect on each round with curiosity and gratitude, identifying lessons without self-criticism.",
+          "priority": "maintenance"
         }
       ],
       "performance_guidance": "Mindfulness/meditation (Calm or other approach) as regular practice, not a fifth range session. Post-round gratitude → curiosity → learning. Do not demand perfect happiness or suppress normal emotions; practice responding constructively.",
@@ -326,35 +329,43 @@
       "commitments": [
         {
           "id": "PD-01",
-          "text": "Maintain a realistic four-session weekly Flight Plan, adapting to available time and conditions."
+          "text": "Maintain a realistic four-session weekly Flight Plan, adapting to available time and conditions.",
+          "priority": "maintenance"
         },
         {
           "id": "PD-02",
-          "text": "Begin each practice session with a clear purpose and process-based intention."
+          "text": "Begin each practice session with a clear purpose and process-based intention.",
+          "priority": "maintenance"
         },
         {
           "id": "PD-03",
-          "text": "Use measurable success criteria to distinguish improvement from repetition."
+          "text": "Use measurable success criteria to distinguish improvement from repetition.",
+          "priority": "development"
         },
         {
           "id": "PD-04",
-          "text": "Balance technical development, randomized practice and on-course transfer."
+          "text": "Balance technical development, randomized practice and on-course transfer.",
+          "priority": "development"
         },
         {
           "id": "PD-05",
-          "text": "Record every completed practice session and round in the SWINGWELL diary, with detail proportional to the evidence and learning value."
+          "text": "Record every completed practice session and round in the SWINGWELL diary, with detail proportional to the evidence and learning value.",
+          "priority": "maintenance"
         },
         {
           "id": "PD-06",
-          "text": "Complete the Saturday Review to identify progress, inconsistencies and emerging priorities."
+          "text": "Complete the Saturday Review to identify progress, inconsistencies and emerging priorities.",
+          "priority": "maintenance"
         },
         {
           "id": "PD-07",
-          "text": "Complete the Sunday Plan to translate findings into the next four-session Flight Plan."
+          "text": "Complete the Sunday Plan to translate findings into the next four-session Flight Plan.",
+          "priority": "maintenance"
         },
         {
           "id": "PD-08",
-          "text": "Complete the Monthly Matrix Update to keep commitments and priorities aligned with the handicap objective."
+          "text": "Complete the Monthly Matrix Update to keep commitments and priorities aligned with the handicap objective.",
+          "priority": "development"
         }
       ],
       "performance_guidance": "Four sessions are a planning baseline, not a quota. Record every completed practice and round, in brief when appropriate; no backlog or guilt. Saturday learn, Sunday prepare, monthly align.",
@@ -389,12 +400,12 @@
   },
   "review_ref": "../Plan/SWINGWELL-Harada-v1.3.md",
   "priority_review": {
-    "approved_on": "2026-11-22",
-    "focus_week_start": "2026-11-23",
-    "focus_week_end": "2026-11-29",
-    "review_on": "2026-11-28",
-    "theme": "Reliable approaches with a committed swing.",
-    "note": "Initial priorities approved by Ian. Review at the next Saturday Review; colors do not automatically expire or grade performance. The practice and review ceremonies remain standing operating commitments. MG-02 Development and a two-minute pre-practice/pre-round arrival routine were subsequently approved by Ian on November 22, 2026; the four active commitments are unchanged."
+    "approved_on": "2026-12-24",
+    "focus_week_start": "2026-12-21",
+    "focus_week_end": "2026-12-27",
+    "review_on": "2026-12-26",
+    "theme": "Trust after setup; sustain established practice habits and develop measurable experiments and on-course transfer.",
+    "note": "Individual commitment priorities revised and approved by Ian on December 24, 2026. MG-04 Active; MG-06 Development; MG-08 Maintenance. PD-01, PD-02, PD-05, PD-06 and PD-07 Maintenance; PD-03, PD-04 and PD-08 Development. Retain all previously assigned priorities and pillar-level focus levels. Review individual and pillar priorities at each Saturday Review; colors describe attention and established habits, not mastery, measured performance or automatic completion. The initial November 22 priorities and MG-02 approved routine remain in effect where unchanged."
   },
   "pillar_focus_review": {
     "approved_on": "2026-11-22",
@@ -405,8 +416,8 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "theme": "Trust after setup.",
-    "practice_sessions": 4,
-    "note": "CW52 plan proposed with flexible dates. Four CW51 sessions completed; outdoor short game deferred intact to CW52. Bright GREEN state and execution trust distinct. Setup-only experiment; no strategic priority changes.",
+    "practice_sessions": 3,
+    "note": "CW52 confirmed on December 22 with three flexible practice sessions. Four CW51 sessions completed; outdoor short game deferred intact to CW52. Bright GREEN state and execution trust distinct. Setup-only experiment; measurable success criteria approved December 24. Individual Mental Game and Practice Discipline priorities revised December 24; pillar focus and strategic goal unchanged.",
     "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W51.md"
   }
 }
