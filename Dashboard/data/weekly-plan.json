@@ -12,7 +12,7 @@
     {
       "id": "2026-W52-S2",
       "title": "Wed Dec 23 · flexible — Ball striking and trust",
-      "purpose": "Hypothesis: Completing conscious adjustments before initiating the swing improves face control without sacrificing clubhead speed; test transfer from driver to 150–180 yd approaches.",
+      "purpose": "Hypothesis: Completing conscious adjustments at address and trusting the swing thereafter improves contact and dispersion without sacrificing clubhead speed. Test transfer from driver to varied 150–180 yd approaches.",
       "commitment_ids": [
         "DR-02",
         "DR-05",
@@ -47,27 +47,33 @@
         {
           "name": "Driver: trust after setup",
           "minutes": 15,
-          "instructions": "Complete the routine and make all face/grip/alignment checks before takeaway. Use a realistic target and ±20 yd corridor; tag free/guarded before viewing contact and record carry, lateral outcome, club speed and face-to-path. No distance chasing."
+          "instructions": "Experiment: aim for 10 measured drives as time allows. Complete face/grip/alignment checks before takeaway; pick a target line and swing freely. Immediately tag each shot free or guarded before reviewing simulator data; independently tag solid or mishit based on contact (fat, thin or other clear mishit is not solid). Record lateral landing/side carry relative to target, carry, clubhead speed and face-to-path if available. Keep all measured shots, including misses. No distance chasing."
         },
         {
           "name": "Randomized approaches",
           "minutes": 20,
-          "instructions": "Vary targets with 7i, 6i and 4H; emphasize realistic 150–180 yd carry demands and use the appropriate club. Tag free/guarded and solid/mishit independently; preserve misses."
+          "instructions": "Experiment: aim for 10–12 measured approaches as time allows, varying targets within a realistic 150–180 yd carry range and choosing the appropriate 7i, 6i or 4H. Identify the intended carry and target line before each shot. Immediately record free/guarded and solid/mishit independently, then actual carry and lateral landing relative to target. Preserve all misses."
         },
         {
           "name": "Transfer: alternate driver and approach",
           "minutes": 12,
-          "instructions": "One shot at a time, change targets and clubs; choose, commit, swing freely. Step away if not ready. No technical correction after takeaway."
+          "instructions": "One shot at a time; alternate driver and approach targets as time allows. Choose, commit, swing freely. Step away when not ready; no technical correction after takeaway. Apply the same independent tags and applicable measurements; include these measured shots in the driver and approach denominators. Warm-up shots are excluded."
         },
         {
           "name": "Debrief and evidence",
           "minutes": 3,
-          "instructions": "Capture actual shot counts, corridor rate, carry/lateral outcomes, contact, club speed and face-to-path where available. Compare free vs guarded descriptively; do not infer causality."
+          "instructions": "Evidence and reflection: report actual attempts and valid denominators for each criterion, means and hit counts (not just percentages). For measured shots, tally free+solid, free+mishit, guarded+solid, guarded+mishit; compare solid-contact rates by trust group (report sample sizes; separate by shot type where practical). Note missing data, mental state, and what to carry into the December 30 round. Say whether the observations support, challenge or are inconclusive regarding the hypothesis; no causal conclusion from a single uncontrolled session."
         }
       ],
       "success_criteria": [
-        "Complete the pre-shot routine; no mid-swing adjustments or distance chasing. Record actual denominators; 75% playable driver corridor is a secondary reference, not a demand.",
-        "Track acceptable approach contacts and carry/lateral windows; compare free vs guarded and solid vs mishit separately."
+        "Driver dispersion: ≥75% of measured drives land within ±20 yd laterally of the intended target line (side carry); record count/eligible measured drives.",
+        "Driver clubhead speed: average ≥95 mph over measured drives with valid speed data; report mean and n. No speed chasing.",
+        "Approach contact: ≥80% of measured approaches are solid strikes; record solid/total.",
+        "Approach carry: ≥70% of measured approaches within ±10 yd of the intended carry; record hits/valid measured approaches.",
+        "Approach lateral dispersion: ≥70% of measured approaches land within ±10 yd of the intended target line; record hits/valid measured approaches.",
+        "Swing trust: ≥80% of measured driver and approach swings independently self-assessed as free rather than guarded; record free/total.",
+        "Pre-shot routine: 100% adherence for measured shots; count completed routines/total attempts, with all conscious adjustments made at address.",
+        "Treat these seven criteria as experimental reference points, not obligations; record shortfalls and missing measurements honestly. A committed miss is useful evidence."
       ],
       "process_commitment": "Choose, commit, swing freely; a committed miss is useful evidence.",
       "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
