@@ -3,10 +3,10 @@
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
   "timezone": "America/Los_Angeles",
-  "status": "proposed_pending_sunday_review",
+  "status": "confirmed",
   "matrix_version": "1.3",
   "prepared_on": "2026-12-26",
-  "note": "Provisional reduced-capacity plan: Monday protected short game; Tuesday optional primer; Wednesday outdoor round assumed still scheduled (not a practice card). No additional practice is scheduled this week; no catch-up quota.",
+  "note": "Confirmed reduced-capacity plan: Monday protected short game; Tuesday optional primer; Wednesday outdoor round assumed still scheduled (not a practice card). No additional practice is scheduled this week; no catch-up quota.",
   "sessions": [
     {
       "id": "2026-W53-S1",
@@ -113,5 +113,6 @@
       "process_commitment": "Choose, commit, swing freely; finish feeling ready to play.",
       "stop_rule": "Optional. Skip or stop if family/time/readiness demands. No mechanical changes before round."
     }
-  ]
+  ],
+  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W52.md"
 }
