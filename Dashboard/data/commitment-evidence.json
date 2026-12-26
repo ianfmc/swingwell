@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "note": "Dated practice and outdoor evidence retained. All indoor tournament play is specialized practice; tournament scores/metrics remain in diaries, excluded from official Performance and GHIN. Practice averages separate from actual readable carries; no stock-yardage change inferred.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -3133,11 +3133,89 @@
           "unit": ""
         }
       ]
+    },
+    "2026-12-23-GW": {
+      "title": "Dec 23 — gap wedge, 100-yard target",
+      "date": "2026-12-23",
+      "source": "Ian's December 26 golf practice debrief",
+      "sample_note": "15 attempts; circle radius/diameter not specified. No shot-level series.",
+      "summary_note": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data.",
+      "metrics": [
+        {
+          "label": "Target",
+          "value": 100,
+          "unit": "yd"
+        },
+        {
+          "label": "Within reported circle",
+          "value": "14/15",
+          "unit": ""
+        },
+        {
+          "label": "Within circle",
+          "value": 93.3,
+          "unit": "%"
+        },
+        {
+          "label": "Outlier carry",
+          "value": 115,
+          "unit": "yd"
+        },
+        {
+          "label": "Outlier lateral deviation",
+          "value": "7 left",
+          "unit": "yd"
+        }
+      ]
+    },
+    "2026-12-23-Hay": {
+      "title": "Dec 23 — The Hay, simulator practice",
+      "date": "2026-12-23",
+      "source": "Ian's December 26 golf practice debrief",
+      "sample_note": "Nine simulated par-3 holes; putting mode unknown; not official outdoor performance.",
+      "summary_note": "The Hay, nine simulated par-3 holes: 28 (+1), 1 birdie, 6 pars, 2 bogeys; 4/9 GIR, 0/9 three-putts. Putting mode unknown; practice only. BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable.",
+      "metrics": [
+        {
+          "label": "Score",
+          "value": 28,
+          "unit": "strokes"
+        },
+        {
+          "label": "Relative score",
+          "value": 1,
+          "unit": "over par"
+        },
+        {
+          "label": "Birdies / pars / bogeys",
+          "value": "1 / 6 / 2",
+          "unit": ""
+        },
+        {
+          "label": "GIR (simulator)",
+          "value": "4/9",
+          "unit": ""
+        },
+        {
+          "label": "Three-putts (simulator)",
+          "value": "0/9",
+          "unit": ""
+        },
+        {
+          "label": "Golf readiness",
+          "value": "BRIGHT GREEN",
+          "unit": ""
+        },
+        {
+          "label": "Swing trust",
+          "value": "High (self-report)",
+          "unit": ""
+        }
+      ]
     }
   },
   "commitments": {
     "AP-01": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3166,6 +3244,10 @@
         {
           "date": "2026-12-20",
           "text": "8i 140.6 yd carry; 4/5 readable finish within ±5 yd; 4H 162.9 mean carry including 118 yd low flight; four carries 170.4–178.1. Birdie on par 3 after 8i to 10 ft."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data."
         }
       ],
       "observation_ids": [
@@ -3187,7 +3269,8 @@
         "2026-12-20-full-swing-PW",
         "2026-12-20-full-swing-8i",
         "2026-12-20-full-swing-4H",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-23-GW"
       ],
       "hypotheses": [
         {
@@ -3201,6 +3284,10 @@
       ],
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 20 diary — trust and post-play experiment",
           "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
@@ -3355,7 +3442,7 @@
       ]
     },
     "AP-03": {
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3376,6 +3463,10 @@
         {
           "date": "2026-12-16",
           "text": "Distinct readable carries: 6 7i rows, 7 6i, 7 4H; all visible shots retained, duplicate 7i screenshots counted once."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data."
         }
       ],
       "observation_ids": [
@@ -3391,7 +3482,8 @@
         "2026-12-16-full-swing-7i",
         "2026-12-16-full-swing-6i",
         "2026-12-16-full-swing-4H",
-        "2026-12-16-random-approaches"
+        "2026-12-16-random-approaches",
+        "2026-12-23-GW"
       ],
       "hypotheses": [
         {
@@ -3401,6 +3493,10 @@
       ],
       "next_action": "Next comparable practice: capture full counts, contact and signed lateral/carry outcomes; no stock-yardage change or extra quota.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
@@ -3424,7 +3520,7 @@
       ]
     },
     "AP-04": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3453,6 +3549,10 @@
         {
           "date": "2026-12-20",
           "text": "8i 140.6 yd carry; 4/5 readable finish within ±5 yd; 4H 162.9 mean carry including 118 yd low flight; four carries 170.4–178.1. Birdie on par 3 after 8i to 10 ft."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data."
         }
       ],
       "observation_ids": [
@@ -3474,7 +3574,8 @@
         "2026-12-20-full-swing-PW",
         "2026-12-20-full-swing-8i",
         "2026-12-20-full-swing-4H",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-23-GW"
       ],
       "hypotheses": [
         {
@@ -3488,6 +3589,10 @@
       ],
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 20 diary — trust and post-play experiment",
           "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
@@ -3615,7 +3720,7 @@
       ]
     },
     "AP-08": {
-      "observation_date": "2026-11-28",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3624,12 +3729,22 @@
         {
           "date": "2026-11-28",
           "text": "Simulator transfer GIR 1/3 and six reported putts across holes 7–9. Putting settings unrecorded; kept separate from outdoor GIR."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "The Hay, nine simulated par-3 holes: 28 (+1), 1 birdie, 6 pars, 2 bogeys; 4/9 GIR, 0/9 three-putts. Putting mode unknown; practice only."
         }
       ],
-      "observation_ids": [],
+      "observation_ids": [
+        "2026-12-23-Hay"
+      ],
       "hypotheses": [],
       "next_action": "Keep simulator transfer results separate from outdoor GIR; record approach starting distances in future samples.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "November 22 diary — Full Swing calibration, two simulated holes and reflection",
           "path": "../Diary Entries/2026/2026-11/SWINGWELL-Golf-Diary-2026-11-22.md"
@@ -3804,7 +3919,7 @@
       ]
     },
     "MG-01": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3841,13 +3956,18 @@
         {
           "date": "2026-12-20",
           "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round",
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-23-Hay"
       ],
       "hypotheses": [
         {
@@ -3861,6 +3981,10 @@
       ],
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 20 diary — trust and post-play experiment",
           "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
@@ -3896,7 +4020,7 @@
       ]
     },
     "MG-03": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3929,13 +4053,18 @@
         {
           "date": "2026-12-20",
           "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round",
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-23-Hay"
       ],
       "hypotheses": [
         {
@@ -3949,6 +4078,10 @@
       ],
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 20 diary — trust and post-play experiment",
           "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
@@ -3980,7 +4113,7 @@
       ]
     },
     "MG-04": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4013,12 +4146,17 @@
         {
           "date": "2026-12-20",
           "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable."
         }
       ],
       "observation_ids": [
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-23-Hay"
       ],
       "hypotheses": [
         {
@@ -4050,8 +4188,12 @@
           "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
+      "next_action": "CW53: retain trust after setup; optional confidence primer, tag free/guarded before reviewing metrics and contact independently. No new mechanics.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 20 diary — trust and post-play experiment",
           "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
@@ -4171,7 +4313,7 @@
       ]
     },
     "PD-05": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-23",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4188,14 +4330,24 @@
         {
           "date": "2026-12-20",
           "text": "Three holes without mulligans followed by seven readable driver experiment shots; no independently timed blocks or matched A/B record."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "One adapted session recorded: wedge precision and nine simulated par-3 holes."
         }
       ],
       "observation_ids": [
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-23-GW",
+        "2026-12-23-Hay"
       ],
       "hypotheses": [],
       "next_action": "Capture diary and plan completion each session; consolidate analysis at weekly review if cadence confirmed.",
       "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
         {
           "label": "December 20 diary — trust and post-play experiment",
           "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
@@ -4905,68 +5057,71 @@
         }
       ],
       "observation_date": "2026-12-16"
+    },
+    "PU-08": {
+      "observation_date": "2026-12-23",
+      "facts": [
+        {
+          "date": "2026-12-23",
+          "text": "The Hay, nine simulated par-3 holes: 28 (+1), 1 birdie, 6 pars, 2 bogeys; 4/9 GIR, 0/9 three-putts. Putting mode unknown; practice only."
+        }
+      ],
+      "observation_ids": [
+        "2026-12-23-Hay"
+      ],
+      "references": [
+        {
+          "label": "December 23 practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        }
+      ]
     }
   },
   "latest_session": {
-    "date": "2026-12-20",
-    "title": "Bright green — trust and post-play driver experiment",
-    "summary": "BRIGHT GREEN. Setup felt solid; swing trust uncertain. PW, 8i, 4H warm-up means carry 100.4/140.6/162.9 yd; 8i 4/5 readable finish within ±5 yd. Three no-mulligan simulator holes: bogey (225 yd fairway drive, fat 8i), birdie (8i to 10 ft, one putt), double bogey (hooked drive, conservative mid-iron recovery, left greenside bunker, 56° escape, two putts). Driver experiment AFTER play: 205.7 carry / 221.7 total, 95.4 mph club speed, face-to-path −4.6° vs Saturday −8.7°; 4/7 within ±20 yd at landing and finish, two-sided misses. Not a controlled comparison. Ian hypothesizes hesitation contributes to fat strikes/hooks and 'T-Rex' arm action; record free/guarded separately from outcome. No official score/index update.",
+    "date": "2026-12-23",
+    "title": "Bright green — gap wedge precision and The Hay",
+    "summary": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data. The Hay, nine simulated par-3 holes: 28 (+1), 1 birdie, 6 pars, 2 bogeys; 4/9 GIR, 0/9 three-putts. Putting mode unknown; practice only. BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable. Original long-approach/driver experiment not evaluated. No official outdoor/index statistics changed.",
     "commitment_ids": [
-      "BS-01",
-      "BS-02",
       "AP-01",
-      "AP-02",
+      "AP-03",
       "AP-04",
-      "AP-07",
-      "DR-02",
-      "DR-05",
-      "DR-06",
-      "DR-07",
-      "DR-08",
-      "CM-05",
+      "AP-08",
+      "PU-08",
       "MG-01",
       "MG-03",
       "MG-04",
-      "MG-05",
-      "MG-06",
-      "SG-01",
-      "PD-03",
       "PD-05"
     ],
     "observation_ids": [
-      "2026-12-20-full-swing-PW",
-      "2026-12-20-full-swing-8i",
-      "2026-12-20-full-swing-4H",
-      "2026-12-20-full-swing-D",
-      "2026-12-20-sim-transfer"
+      "2026-12-23-GW",
+      "2026-12-23-Hay"
     ],
     "reference": {
-      "label": "December 20 diary — trust and post-play experiment",
-      "path": "../Diary Entries/2026/2026-12/20261220 - SWINGWELL Golf Diary Entry.md"
+      "label": "December 23 practice diary",
+      "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
     }
   },
   "weekly_review": {
-    "date": "2026-12-22",
-    "week_start": "2026-12-14",
-    "week_end": "2026-12-20",
-    "title": "CW51 — Bright green, trust the swing",
-    "reflection": "Four sessions completed despite moving dates and facility constraints. Distance and recovery are strengths; reliable contact and playable dispersion remain opportunities. Enjoyment and composure can coexist with guarded execution. No causal diagnosis from the data.",
+    "date": "2026-12-26",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
+    "title": "CW52 — Wedge precision and high trust",
+    "reflection": "The shorter week yielded useful evidence. Original driver and long-approach experiment is inconclusive; this was adapted practice, not a failure to meet a quota.",
     "facts": [
-      "All four adapted W51 sessions completed: Dec 15, 16, 19, 20; outdoor short game deferred intact, not counted as completed.",
-      "Dec 15 driver mean 93.9 mph in both groups; inferred scored landing corridor 7/12, finish 6/12; repeated 170 yd 5i good strikes 5/6. Dec 16 chartreuse, guidance reported; 7i/6i/4H calibration and bogey/par on same par 4.",
-      "Dec 19 driver mean 216.2 carry / 237.5 total at 96.8 mph, three sim drives 248/236/264 yd; trusted final hole after double bogey, par. Chartreuse.",
-      "Dec 20 bright GREEN, 8i fat then 10 ft birdie; conservative recovery after hook. Post-play driver closure reduced from −8.7° to −4.6° across days, but both-side misses and lower total distance; no controlled A/B evidence.",
-      "No official outdoor rounds or handicap changes; ratio 52:17. No new stock yardages."
+      "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data.",
+      "The Hay, nine simulated par-3 holes: 28 (+1), 1 birdie, 6 pars, 2 bogeys; 4/9 GIR, 0/9 three-putts. Putting mode unknown; practice only.",
+      "BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable.",
+      "CW52: one of three planned practice sessions completed in adapted form; two stood down. Driver and long-approach thresholds not assessed; no measured free/guarded × contact comparison.",
+      "Archive practice/outdoor-round count 53:17; last verified index 17.2 on Dec 3. No new outdoor round or official performance data."
     ],
     "hypotheses": [
-      "Emotional readiness and execution trust are distinct. A fat strike or hook alone is not evidence of hesitation; log free/guarded independently before reviewing contact and dispersion.",
-      "A deliberate setup may help face control without steering. Test within session under comparable conditions; no mechanics after takeaway, share persistent patterns with coach.",
-      "No-mulligan play exposes decision quality and recovery behavior; preserve outdoor short-game work for outdoor validity."
+      "High trust and wedge proximity coexisted; no matched comparison or independent labels. Test transfer, not causation.",
+      "Protect outdoor short game; retain familiar routine before the round."
     ],
-    "decision": "CW52: Trust after setup. Four flexible sessions; Christmas Day free; preserve outdoor short game exactly. Planned dates are proposals within usual capacity, no catch-up quota. Strategic Harada priorities unchanged.",
+    "decision": "CW53: Monday protected outdoor short game, optional Tuesday confidence primer, Wednesday planned outdoor round (not a practice card). Reduced capacity; no catch-up. Priorities unchanged.",
     "reference": {
-      "label": "Complete CW51 review",
-      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W51.md"
+      "label": "Complete CW52 review",
+      "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W52.md"
     }
   }
 }
