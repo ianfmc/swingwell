@@ -112,13 +112,11 @@
     }
   ],
   "current": {
-    "date": "2026-11-23",
-    "label": "11/23",
-    "index": 17.4,
-    "verified": false,
-    "source": "Ian confirmed the 17.4 handicap index date as November 23, 2026, in the November 28 conversation. This predates the November 24 Escena round.",
-    "date_basis": "user_confirmed_revision_date",
-    "effective_date": "2026-11-23"
+    "date": "2026-12-03",
+    "label": "12/03",
+    "index": 17.2,
+    "verified": true,
+    "source": "GHIN handicap history screenshot supplied by Ian on 2026-12-03 (Screenshot 2026-12-03 at 11.14.02.webp)"
   },
   "target": {
     "date": "2026-12-31",

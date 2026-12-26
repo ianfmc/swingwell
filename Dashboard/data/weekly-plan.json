@@ -1,91 +1,21 @@
 {
   "schema_version": "1.0",
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-27",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
   "timezone": "America/Los_Angeles",
   "status": "confirmed",
   "matrix_version": "1.3",
-  "prepared_on": "2026-12-22",
-  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W51.md",
-  "note": "Theme: Access the swing rather than manufacture it. Approved December 22: three flexible 60-minute sessions; Tuesday stands down for family time. Driver work is absorbed into Wednesday. Saturday outdoor short game is protected; Sunday is a no-mulligan rehearsal for the December 30 round. No catch-up quota or new swing mechanics. Keep free/guarded independent of solid/mishit. Looking ahead: rest December 28; optional 25–30-minute light confidence practice December 29 (familiar clubs, a few free drives; no technical work).",
+  "prepared_on": "2026-12-26",
+  "note": "Confirmed reduced-capacity plan: Monday protected short game; Tuesday optional primer; Wednesday outdoor round assumed still scheduled (not a practice card). No additional practice is scheduled this week; no catch-up quota.",
   "sessions": [
     {
-      "id": "2026-W52-S2",
-      "title": "Wed Dec 23 · flexible — Ball striking and trust",
-      "purpose": "Hypothesis: Completing conscious adjustments at address and trusting the swing thereafter improves contact and dispersion without sacrificing clubhead speed. Test transfer from driver to varied 150–180 yd approaches.",
-      "commitment_ids": [
-        "DR-02",
-        "DR-05",
-        "DR-06",
-        "DR-07",
-        "MG-01",
-        "MG-02",
-        "MG-03",
-        "MG-04",
-        "PD-03",
-        "BS-01",
-        "BS-02",
-        "BS-07",
-        "AP-01",
-        "AP-02",
-        "AP-03",
-        "AP-04",
-        "AP-07"
-      ],
-      "duration_minutes": 60,
-      "blocks": [
-        {
-          "name": "Arrival",
-          "minutes": 2,
-          "instructions": "Two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set intention (30 sec): choose, commit, swing freely; give next shot attention."
-        },
-        {
-          "name": "Progressive warm-up",
-          "minutes": 8,
-          "instructions": "PW and 8i; easy 9-to-3 shots if helpful. Use only a coach-approved setup cue."
-        },
-        {
-          "name": "Driver: trust after setup",
-          "minutes": 15,
-          "instructions": "Experiment: aim for 10 measured drives as time allows. Complete face/grip/alignment checks before takeaway; pick a target line and swing freely. Immediately tag each shot free or guarded before reviewing simulator data; independently tag solid or mishit based on contact (fat, thin or other clear mishit is not solid). Record lateral landing/side carry relative to target, carry, clubhead speed and face-to-path if available. Keep all measured shots, including misses. No distance chasing."
-        },
-        {
-          "name": "Randomized approaches",
-          "minutes": 20,
-          "instructions": "Experiment: aim for 10–12 measured approaches as time allows, varying targets within a realistic 150–180 yd carry range and choosing the appropriate 7i, 6i or 4H. Identify the intended carry and target line before each shot. Immediately record free/guarded and solid/mishit independently, then actual carry and lateral landing relative to target. Preserve all misses."
-        },
-        {
-          "name": "Transfer: alternate driver and approach",
-          "minutes": 12,
-          "instructions": "One shot at a time; alternate driver and approach targets as time allows. Choose, commit, swing freely. Step away when not ready; no technical correction after takeaway. Apply the same independent tags and applicable measurements; include these measured shots in the driver and approach denominators. Warm-up shots are excluded."
-        },
-        {
-          "name": "Debrief and evidence",
-          "minutes": 3,
-          "instructions": "Evidence and reflection: report actual attempts and valid denominators for each criterion, means and hit counts (not just percentages). For measured shots, tally free+solid, free+mishit, guarded+solid, guarded+mishit; compare solid-contact rates by trust group (report sample sizes; separate by shot type where practical). Note missing data, mental state, and what to carry into the December 30 round. Say whether the observations support, challenge or are inconclusive regarding the hypothesis; no causal conclusion from a single uncontrolled session."
-        }
-      ],
-      "success_criteria": [
-        "Driver dispersion: ≥75% of measured drives land within ±20 yd laterally of the intended target line (side carry); record count/eligible measured drives.",
-        "Driver clubhead speed: average ≥95 mph over measured drives with valid speed data; report mean and n. No speed chasing.",
-        "Approach contact: ≥80% of measured approaches are solid strikes; record solid/total.",
-        "Approach carry: ≥70% of measured approaches within ±10 yd of the intended carry; record hits/valid measured approaches.",
-        "Approach lateral dispersion: ≥70% of measured approaches land within ±10 yd of the intended target line; record hits/valid measured approaches.",
-        "Swing trust: ≥80% of measured driver and approach swings independently self-assessed as free rather than guarded; record free/total.",
-        "Pre-shot routine: 100% adherence for measured shots; count completed routines/total attempts, with all conscious adjustments made at address.",
-        "Treat these seven criteria as experimental reference points, not obligations; record shortfalls and missing measurements honestly. A committed miss is useful evidence."
-      ],
-      "process_commitment": "Choose, commit, swing freely; a committed miss is useful evidence.",
-      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
-    },
-    {
-      "id": "2026-W52-S3",
-      "title": "Sat Dec 26 · flexible — Protected outdoor short game",
-      "purpose": "Hypothesis: Randomizing lies, distances and landing areas improves first-attempt proximity. Validate outdoor recovery and sloped-green lag putting; simulator sand/putting is not an outdoor baseline.",
+      "id": "2026-W53-S1",
+      "title": "Mon Dec 28 · Protected outdoor short game",
+      "purpose": "Hypothesis: selecting a landing spot and reading slope before each first attempt will help produce playable leaves across varying lies and slopes. Establish a fresh outdoor baseline before travel.",
       "commitment_ids": [
         "SG-01",
-        "SG-02",
         "SG-03",
+        "SG-04",
         "SG-06",
         "SG-07",
         "SG-08",
@@ -93,96 +23,96 @@
         "PU-06",
         "PU-07",
         "PU-08",
-        "MG-02"
+        "MG-02",
+        "PD-03"
       ],
-      "duration_minutes": 60,
+      "duration_minutes": 50,
       "blocks": [
         {
           "name": "Arrival",
           "minutes": 2,
-          "instructions": "Two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set intention (30 sec): choose, commit, swing freely; give next shot attention."
+          "instructions": "30 sec notice state, 60 sec breathing naturally, 30 sec intention: choose, commit, swing freely."
         },
         {
-          "name": "Randomized up-and-down attempts",
-          "minutes": 15,
-          "instructions": "Aim for ten attempts from around 15 yd, varying lies, target and landing area; finish each when time allows. Record actual attempts, first leave, up-and-downs and two-chip outcomes."
-        },
-        {
-          "name": "Obstacle pitches",
-          "minutes": 10,
-          "instructions": "Aim for ten 30-yd pitches over a safe obstacle, varying lie or landing area; record proximity and actual attempts."
+          "name": "Randomized chips",
+          "minutes": 13,
+          "instructions": "10 first-attempt chips from about 15 yd (mixed lies/landing areas); finish each with one ball. Record leave distance, up-and-downs, any two-chip outcomes; all attempts count."
         },
         {
           "name": "Bunker escapes",
           "minutes": 10,
-          "instructions": "Aim for ten safe escapes. Record escapes onto green, leave and failed attempts separately."
+          "instructions": "10 shots from safe greenside bunker lies, varying landing targets. Record escapes onto green and failed attempts; no repeats discarded."
         },
         {
-          "name": "Sloped-green lag putting",
+          "name": "Sloped lag putting",
           "minutes": 20,
-          "instructions": "18 lags from around 60 ft on varied slopes; note first-putt leave within 6 and 10 ft (overlapping thresholds); finish as time allows and measure three-putts if observed."
+          "instructions": "12 first putts from around 40–60 ft, with uphill/downhill/across-slope variations. Finish each hole where possible. Record first-putt leave ≤6 ft and actual three-putts among completed holes."
         },
         {
-          "name": "Debrief and evidence",
-          "minutes": 3,
-          "instructions": "Record actual attempts, up-and-down rate, bunker escape rate, lag distances, conditions, mental state and any work not completed."
+          "name": "Evidence and reflection",
+          "minutes": 5,
+          "instructions": "Report actual counts/denominators, conditions, mental state, up-and-downs, escape and leave success, three-putts among finished holes. Identify one shot choice or pace cue useful Wednesday; no causal conclusions from one session."
         }
       ],
       "success_criteria": [
-        "No two-chip practice holes as a reference; record actual up-and-down rate and aim for 9/10 bunker escapes safely onto the green.",
-        "Measure lag leave and finish rate; aim for zero three-putts when finishing holes. Quality over quotas."
+        "At least 8/10 chips leave a puttable ball on the green; record up-and-downs/finished attempts as baseline.",
+        "Aim for 9/10 bunker escapes onto green; report count/actual attempts.",
+        "At least 8/12 lags within 6 ft; report hits/actual first putts. Aim for zero three-putts among completed holes; record denominator."
       ],
-      "process_commitment": "Focus on landing spot, pace and constructive reset; never demand a perfect result.",
-      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+      "process_commitment": "Read the lie and slope, choose landing spot or pace, then commit.",
+      "stop_rule": "Shorten or stop if time or readiness demands. No catch-up."
     },
     {
-      "id": "2026-W52-S4",
-      "title": "Sun Dec 27 · flexible — Competitive rehearsal (simulator)",
-      "purpose": "Hypothesis: Commitment to the selected shot without attachment to its outcome reduces steering and improves recovery after poor execution. Rehearse playing golf, not manufacturing a swing.",
+      "id": "2026-W53-S2",
+      "title": "Tue Dec 29 · Optional pre-round confidence primer",
+      "purpose": "Hypothesis: familiar targets and conscious setup before takeaway allow free swings at natural tempo before Wednesday's outdoor round.",
       "commitment_ids": [
+        "AP-01",
+        "AP-03",
+        "AP-04",
+        "DR-05",
         "DR-07",
-        "DR-08",
-        "AP-07",
-        "CM-01",
-        "CM-05",
-        "CM-07",
         "MG-01",
-        "MG-02",
         "MG-03",
         "MG-04",
-        "MG-05",
-        "MG-06",
-        "PD-05"
+        "PD-03"
       ],
-      "duration_minutes": 60,
+      "duration_minutes": 30,
       "blocks": [
         {
           "name": "Arrival",
           "minutes": 2,
-          "instructions": "Two-minute arrival routine: notice state/tension (30 sec), breathe naturally (60 sec), set intention (30 sec): choose, commit, swing freely; give next shot attention."
+          "instructions": "30 sec notice state, 60 sec breathing naturally, 30 sec intention: choose, commit, swing freely."
         },
         {
-          "name": "Progressive warm-up",
-          "minutes": 10,
-          "instructions": "Gradually progress from wedge to driver; familiar clubs, free tempo."
-        },
-        {
-          "name": "No-mulligan simulated play",
-          "minutes": 43,
-          "instructions": "Play as many complete simulated holes as time and readiness allow: one ball, no mulligans. Choose safe targets; commit fully; recover intelligently. Notice state and trust; tag free/guarded and solid/mishit independently. Treat scores only as specialized practice."
-        },
-        {
-          "name": "Debrief",
+          "name": "Easy warm-up",
           "minutes": 5,
-          "instructions": "Record actual holes, mental state, committed-shot percentage (with numerator/denominator), penalties and recovery decisions in the practice diary. Note one learning for the December 30 round."
+          "instructions": "Easy wedge swings; warm-up unmeasured. No new mechanics."
+        },
+        {
+          "name": "100-yard gap wedge",
+          "minutes": 8,
+          "instructions": "10 measured shots to 100 yd; use explicitly a 5-yd radius around intended landing point if simulator reports radial carry proximity. If unavailable, record carry error and lateral deviation separately without reconstructing proximity. Tag free/guarded immediately before looking at data; independently solid/mishit (fat/thin or clear mishit = not solid)."
+        },
+        {
+          "name": "Familiar approaches and driver",
+          "minutes": 11,
+          "instructions": "6 familiar mid-iron approaches at selected carry targets and 5 natural-tempo drives, one selected target line per shot. Record carry, side carry, club speed for driver when available; use same independent tags. Keep measured misses."
+        },
+        {
+          "name": "Evidence and reflection",
+          "minutes": 4,
+          "instructions": "Record actual measured n, count/denominator for each outcome, free/guarded × solid/mishit tallies (keep driver/approach separate where practical), missing readings and mental state. Compare results to targets without causal claims; choose one process intention for Wednesday."
         }
       ],
       "success_criteria": [
-        "Use a consistent decision routine and constructive reset after misses; be proud of the process regardless of outcome.",
-        "No chase to finish on par; stop when time/readiness dictates. Simulator scores remain practice-diary evidence only."
+        "Gap wedge: at least 7/10 within a 5-yd radius where measured; report count/valid attempts; no direct comparison to prior ambiguous circle.",
+        "At least 80% of measured swings free and at least 80% solid; count/actual measured swings separately.",
+        "Complete the pre-shot decision routine on all measured attempts; record count/actual. Natural speed, no speed chase."
       ],
-      "process_commitment": "Choose, commit, swing freely. Enjoy the golf; hit a bad shot, move on.",
-      "stop_rule": "If residual fatigue or tension makes quality deteriorate, shorten the session, switch to easy practice or stop; no catch-up quota."
+      "process_commitment": "Choose, commit, swing freely; finish feeling ready to play.",
+      "stop_rule": "Optional. Skip or stop if family/time/readiness demands. No mechanical changes before round."
     }
-  ]
+  ],
+  "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W52.md"
 }
