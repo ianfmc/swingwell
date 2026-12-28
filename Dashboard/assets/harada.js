@@ -39,8 +39,13 @@
   }
   function route(focus = false) {
     const hash = location.hash.slice(1);
-    if (['overview', 'latest', 'round-splits', 'trend', 'combined-trend', 'priorities'].includes(hash)) {
-      showView('performance'); $(`#${hash}`).scrollIntoView();
+    if (['latest-practice', 'latest-evidence', 'practice-archive', 'priorities'].includes(hash)) {
+      showView('flight-plan');
+      const target = hash === 'latest-evidence' ? 'latest-practice' : hash;
+      if (target === 'priorities' || target === 'practice-archive') $('#practice-archive').open = true;
+      $(`#${target}`)?.scrollIntoView();
+    } else if (['overview', 'latest', 'round-splits', 'trend', 'combined-trend'].includes(hash)) {
+      showView('performance'); $(`#${hash}`)?.scrollIntoView();
     } else showView(hash || 'harada', focus);
   }
   window.addEventListener('hashchange', () => route(true));
@@ -218,7 +223,7 @@
   function renderWeeklyReview() {
     const r = evidence?.weekly_review;
     if (!r) return;
-    ['#harada-weekly-review', '#performance-weekly-review'].forEach(selector => {
+    ['#harada-weekly-review'].forEach(selector => {
       const box = $(selector); if (!box) return;
       box.hidden = false;
       box.replaceChildren(el('p', 'Weekly review · ' + dateLabel(r.date), 'eyebrow'), el('h3', r.title), el('p', r.reflection), el('h4', 'Recorded evidence'), list(r.facts), el('h4', 'Planning recommendation at review'), el('p', r.decision), el('p', 'The Flight Plan view contains the current approved schedule and any subsequent adaptations.', 'helper'));
@@ -227,9 +232,9 @@
       }
     });
   }
-  function renderLatestEvidence() {
-    const box = $('#latest-evidence'), session = evidence?.latest_session;
-    if (!session) return;
+  function renderLatestPractice() {
+    const box = $('#latest-practice'), session = evidence?.latest_session;
+    if (!box || !session) return;
     box.hidden = false;
     box.replaceChildren(el('h3', `Latest recorded practice · ${dateLabel(session.date)}`), el('h4', session.title), el('p', session.summary));
     (session.commitment_ids || []).filter(id=>commitments.has(id)).forEach(id => box.append(button(`${id} · View evidence`, () => { location.hash='harada'; showView('harada'); selectCommitment(id); }, 'session-link')));
@@ -346,7 +351,7 @@
       read('data/index-history.json').then(renderGoal).catch(()=>renderGoal(null));
       selectPillar(matrix.pillars.find(p=>p.id==='AP')?.id || matrix.pillars[0].id);
       const results=await Promise.allSettled([read('data/commitment-evidence.json'),read('data/weekly-plan.json')]);
-      if(results[0].status==='fulfilled' && results[0].value.matrix_version===matrix.version) { evidence=results[0].value; renderLatestEvidence(); renderWeeklyReview(); }
+      if(results[0].status==='fulfilled' && results[0].value.matrix_version===matrix.version) { evidence=results[0].value; renderLatestPractice(); renderWeeklyReview(); }
       else $('#pillar-detail').append(el('p','Commitment evidence is unavailable or uses a different matrix version.','helper'));
       try {
         if(results[1].status!=='fulfilled') throw new Error('Plan unavailable');
