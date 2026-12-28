@@ -197,12 +197,22 @@
     const section = el('section', undefined, 'evidence-observation');
     section.append(el('h4', observation.title), el('p', `${dateLabel(observation.date)} · ${observation.source}`, 'helper'), el('p', observation.sample_note), el('p', observation.summary_note, 'helper'));
     const table = el('table', undefined, 'evidence-table');
-    table.append(el('caption', 'Simulator shot-history averages · not recalculated from the readable subset'));
+    table.append(el('caption', observation.metric_type === 'practice' ? 'Recorded practice outcomes' : observation.shots ? 'Simulator shot-history averages · not recalculated from the readable subset' : 'Recorded outcomes'));
     const head = el('thead'), row = el('tr');
-    ['Metric', 'Reported average'].forEach(label => { const th=el('th', label); th.scope='col'; row.append(th); }); head.append(row); table.append(head);
+    ['Metric', observation.shots ? 'Reported average' : 'Result'].forEach(label => { const th=el('th', label); th.scope='col'; row.append(th); }); head.append(row); table.append(head);
     const body = el('tbody');
     (observation.metrics || []).forEach(m => { const tr=el('tr'), th=el('th', m.label); th.scope='row'; tr.append(th,el('td', `${m.value ?? 'Not recorded'} ${m.unit || ''}`)); body.append(tr); }); table.append(body); section.append(table);
     if (observation.shots) renderShots(section, observation.shots);
+    if (observation.rates?.length) {
+      const chart = el('section', undefined, 'practice-rate-chart');
+      chart.append(el('h4', 'Measured success rates'));
+      observation.rates.forEach(r => {
+        if (!Number.isFinite(r.numerator) || !Number.isFinite(r.denominator) || r.denominator <= 0 || r.numerator < 0 || r.numerator > r.denominator) return;
+        const label = el('p', `${r.label}: ${r.numerator}/${r.denominator} (${(100*r.numerator/r.denominator).toFixed(1)}%)`);
+        const bar = el('progress'); bar.max = r.denominator; bar.value = r.numerator; bar.setAttribute('aria-label', label.textContent); bar.style.width = '100%';
+        chart.append(label, bar);
+      }); section.append(chart);
+    }
     pane.append(section);
   }
   function renderWeeklyReview() {
@@ -227,7 +237,7 @@
       const observation = evidence.observations?.[id];
       if (!observation) return;
       const details = el('details', undefined, 'latest-practice-observation');
-      details.append(el('summary', observation.title + ' · averages and carry chart'));
+      details.append(el('summary', observation.title + (observation.shots ? ' · averages and carry chart' : observation.rates?.length ? ' · results and success rates' : ' · results')));
       renderObservation(details, observation);
       box.append(details);
     });
