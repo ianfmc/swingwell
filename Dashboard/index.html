@@ -328,7 +328,7 @@
         }
       });
 
-    fetch('data/practice-round-metrics.json?v=20261215')
+    fetch('data/practice-round-metrics.json?v=20261228')
       .then((response) => response.json())
       .then((metrics) => {
         document.querySelector('#practice-round-ratio').textContent = metrics.ratio.toFixed(1);
@@ -540,6 +540,6 @@
     });
   </script>
   <script src="assets/planning.js?v=20261222b" defer></script>
-  <script src="assets/harada.js?v=20261222" defer></script>
+  <script src="assets/harada.js?v=20261228" defer></script>
 </body>
 </html>
