@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "note": "Dated practice and outdoor evidence retained. All indoor tournament play is specialized practice; tournament scores/metrics remain in diaries, excluded from official Performance and GHIN. Practice averages separate from actual readable carries; no stock-yardage change inferred.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -3211,6 +3211,251 @@
           "unit": ""
         }
       ]
+    },
+    "2026-12-28-20yd-chip": {
+      "title": "Dec 28 — 20-yard chips",
+      "date": "2026-12-28",
+      "source": "Ian's December 28 practice report and subsequent clarifications",
+      "sample_note": "12 reported shots; individual leaves and finished-hole denominator not supplied.",
+      "summary_note": "12–10–12–11. Many near pin (self-report); two non-solid shots still on green. Individual leaves unknown.",
+      "metric_type": "practice",
+      "metrics": [
+        {
+          "label": "Attempts",
+          "value": 12,
+          "unit": ""
+        },
+        {
+          "label": "Solid contact",
+          "value": "10/12",
+          "unit": ""
+        },
+        {
+          "label": "On green",
+          "value": "12/12",
+          "unit": ""
+        },
+        {
+          "label": "Subsequent putts made per attempt",
+          "value": "11/12",
+          "unit": ""
+        }
+      ],
+      "rates": [
+        {
+          "label": "Solid contact",
+          "numerator": 10,
+          "denominator": 12
+        },
+        {
+          "label": "On green",
+          "numerator": 12,
+          "denominator": 12
+        },
+        {
+          "label": "Subsequent putts made / attempts",
+          "numerator": 11,
+          "denominator": 12
+        }
+      ]
+    },
+    "2026-12-28-15yd-pitch": {
+      "title": "Dec 28 — 15-yard pitch over bunker",
+      "date": "2026-12-28",
+      "source": "Ian's December 28 practice report and subsequent clarifications",
+      "sample_note": "9 reported shots; individual leaves and finished-hole denominator not supplied.",
+      "summary_note": "9–8–8–3; significant break. No matched lie comparison or measured carry/trajectory.",
+      "metric_type": "practice",
+      "metrics": [
+        {
+          "label": "Attempts",
+          "value": 9,
+          "unit": ""
+        },
+        {
+          "label": "Solid contact",
+          "value": "8/9",
+          "unit": ""
+        },
+        {
+          "label": "On green",
+          "value": "8/9",
+          "unit": ""
+        },
+        {
+          "label": "Subsequent putts made per attempt",
+          "value": "3/9",
+          "unit": ""
+        }
+      ],
+      "rates": [
+        {
+          "label": "Solid contact",
+          "numerator": 8,
+          "denominator": 9
+        },
+        {
+          "label": "On green",
+          "numerator": 8,
+          "denominator": 9
+        },
+        {
+          "label": "Subsequent putts made / attempts",
+          "numerator": 3,
+          "denominator": 9
+        }
+      ]
+    },
+    "2026-12-28-bunker": {
+      "title": "Dec 28 — bunker escapes",
+      "date": "2026-12-28",
+      "source": "Ian's December 28 practice report and subsequent clarifications",
+      "sample_note": "12 reported shots; individual leaves and finished-hole denominator not supplied.",
+      "summary_note": "Corrected notation 12–11–9–3. 75% on green versus 90% planned proportional target; contact 91.7%.",
+      "metric_type": "practice",
+      "metrics": [
+        {
+          "label": "Attempts",
+          "value": 12,
+          "unit": ""
+        },
+        {
+          "label": "Solid contact",
+          "value": "11/12",
+          "unit": ""
+        },
+        {
+          "label": "On green",
+          "value": "9/12",
+          "unit": ""
+        },
+        {
+          "label": "Subsequent putts made per attempt",
+          "value": "3/12",
+          "unit": ""
+        }
+      ],
+      "rates": [
+        {
+          "label": "Solid contact",
+          "numerator": 11,
+          "denominator": 12
+        },
+        {
+          "label": "On green",
+          "numerator": 9,
+          "denominator": 12
+        },
+        {
+          "label": "Subsequent putts made / attempts",
+          "numerator": 3,
+          "denominator": 12
+        }
+      ]
+    },
+    "2026-12-28-5ft-putting": {
+      "title": "Dec 28 — five-foot putting",
+      "date": "2026-12-28",
+      "source": "Ian's December 28 practice report and subsequent clarifications",
+      "sample_note": "30 attempts; initial set of 24 extended during streak.",
+      "summary_note": "30–25–11: 25 makes, 11 consecutive.",
+      "metric_type": "practice",
+      "metrics": [
+        {
+          "label": "Attempts",
+          "value": 30,
+          "unit": ""
+        },
+        {
+          "label": "Made",
+          "value": "25/30",
+          "unit": ""
+        },
+        {
+          "label": "Consecutive makes",
+          "value": 11,
+          "unit": ""
+        }
+      ],
+      "rates": [
+        {
+          "label": "Made",
+          "numerator": 25,
+          "denominator": 30
+        }
+      ]
+    },
+    "2026-12-28-putting-ladders": {
+      "title": "Dec 28 — outdoor putting ladders",
+      "date": "2026-12-28",
+      "source": "Ian's December 28 practice report and subsequent clarifications",
+      "sample_note": "32 first putts across two ladders; completed-hole denominator unspecified.",
+      "summary_note": "24–33 ft: two holed from original distance. 54–60 ft: zero holed from original distance; Ian felt pace needed work. No three-putts reported today.",
+      "metric_type": "practice",
+      "metrics": [
+        {
+          "label": "24–33 ft sets",
+          "value": "5/8 + 7/8",
+          "unit": ""
+        },
+        {
+          "label": "24–33 ft within 6 ft",
+          "value": "12/16",
+          "unit": ""
+        },
+        {
+          "label": "24–33 ft holed",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "label": "54–60 ft sets",
+          "value": "4/8 + 7/8",
+          "unit": ""
+        },
+        {
+          "label": "54–60 ft within 6 ft",
+          "value": "11/16",
+          "unit": ""
+        },
+        {
+          "label": "54–60 ft holed",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "label": "Combined within 6 ft",
+          "value": "23/32",
+          "unit": ""
+        },
+        {
+          "label": "Three-putts reported",
+          "value": 0,
+          "unit": ""
+        },
+        {
+          "label": "Completed-hole denominator",
+          "value": "Not specified",
+          "unit": ""
+        }
+      ],
+      "rates": [
+        {
+          "label": "24–33 ft within 6 ft",
+          "numerator": 12,
+          "denominator": 16
+        },
+        {
+          "label": "54–60 ft within 6 ft",
+          "numerator": 11,
+          "denominator": 16
+        },
+        {
+          "label": "All lags within 6 ft",
+          "numerator": 23,
+          "denominator": 32
+        }
+      ]
     }
   },
   "commitments": {
@@ -3919,7 +4164,7 @@
       ]
     },
     "MG-01": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-28",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3960,6 +4205,10 @@
         {
           "date": "2026-12-23",
           "text": "BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "GREEN mental state self-reported; less satisfactory long lag pace coexisted with excellent chipping."
         }
       ],
       "observation_ids": [
@@ -3967,7 +4216,9 @@
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
         "2026-12-20-sim-transfer",
-        "2026-12-23-Hay"
+        "2026-12-23-Hay",
+        "2026-12-28-20yd-chip",
+        "2026-12-28-putting-ladders"
       ],
       "hypotheses": [
         {
@@ -3979,7 +4230,7 @@
           "text": "Test whether free/guarded self-report and setup readiness relate to contact and directional outcome; do not deduce trust from a mishit or treat 'T-Rex' as diagnosed mechanics."
         }
       ],
-      "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome.",
+      "next_action": "Notice and accept mental state; carry choose–commit–swing freely into Wednesday's round.",
       "references": [
         {
           "label": "December 23 practice diary",
@@ -4016,6 +4267,10 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -4313,7 +4568,7 @@
       ]
     },
     "PD-05": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-28",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4334,12 +4589,21 @@
         {
           "date": "2026-12-23",
           "text": "One adapted session recorded: wedge precision and nine simulated par-3 holes."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "December 28 outdoor practice diary completed with clarified notation, GREEN state and zero three-putts reported."
         }
       ],
       "observation_ids": [
         "2026-12-20-sim-transfer",
         "2026-12-23-GW",
-        "2026-12-23-Hay"
+        "2026-12-23-Hay",
+        "2026-12-28-20yd-chip",
+        "2026-12-28-15yd-pitch",
+        "2026-12-28-bunker",
+        "2026-12-28-5ft-putting",
+        "2026-12-28-putting-ladders"
       ],
       "hypotheses": [],
       "next_action": "Capture diary and plan completion each session; consolidate analysis at weekly review if cadence confirmed.",
@@ -4363,6 +4627,10 @@
         {
           "label": "Complete CW50 review",
           "path": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W50.md"
+        },
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -4495,6 +4763,10 @@
         {
           "date": "2026-12-20",
           "text": "Simulated 56° bunker escape onto green, followed by two putts. Not outdoor sand evidence."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "20 yd chips: 10/12 solid, 12/12 on green, 11 subsequent putts made. Individual leave distances not measured."
         }
       ],
       "hypotheses": [],
@@ -4514,14 +4786,19 @@
         {
           "label": "December 2 diary — Indian Wells Players, 12 holes",
           "path": "../Diary Entries/2026/2026-12/20261202 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-28-20yd-chip"
       ],
-      "observation_date": "2026-12-20",
-      "next_action": "Preserved outdoor CW52 practice: measure actual escapes and leaves."
+      "observation_date": "2026-12-28",
+      "next_action": "Preserve committed chip; at next scheduled short-game test measure leaves and lie."
     },
     "PU-04": {
       "facts": [
@@ -4562,6 +4839,10 @@
         {
           "date": "2026-12-15",
           "text": "One simulated 60 ft lag finished within 6 ft then converted. Simulator mode unknown; not outdoor putting evidence."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "54–60 ft: 4/8 and 7/8 within six feet, total 11/16; zero holed from original range; zero three-putts reported overall."
         }
       ],
       "hypotheses": [],
@@ -4577,13 +4858,18 @@
         {
           "label": "December 15 diary — driver trust and long-approach transfer",
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
         }
       ],
       "observation_ids": [
-        "2026-12-02-IWGR-round"
+        "2026-12-02-IWGR-round",
+        "2026-12-28-putting-ladders"
       ],
-      "observation_date": "2026-12-15",
-      "next_action": "Record exact lag leaves and direction at 30/45/60 ft; use a fixed 3-ft comparison criterion."
+      "observation_date": "2026-12-28",
+      "next_action": "Proposed next scheduled outdoor session: repeat 16 lags at 54–60 ft, visualize final six feet and slope, aim 12/16 within six feet; record direction of misses and completed holes."
     },
     "DR-02": {
       "facts": [
@@ -5005,6 +5291,10 @@
         {
           "date": "2026-12-20",
           "text": "Three holes without mulligans followed by seven readable driver experiment shots; no independently timed blocks or matched A/B record."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "All six drills reported with counts, including misses; compared proportional targets for chips, bunkers and lags. Mindfulness, routine adherence and actual duration unrecorded."
         }
       ],
       "hypotheses": [],
@@ -5016,7 +5306,12 @@
         "2026-12-16-full-swing-4H",
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-28-20yd-chip",
+        "2026-12-28-15yd-pitch",
+        "2026-12-28-bunker",
+        "2026-12-28-5ft-putting",
+        "2026-12-28-putting-ladders"
       ],
       "references": [
         {
@@ -5034,10 +5329,14 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-20",
-      "next_action": "Capture diary and plan completion each session; consolidate analysis at weekly review if cadence confirmed."
+      "observation_date": "2026-12-28",
+      "next_action": "Continue proportionate diary updates and consolidate at weekly review."
     },
     "CM-03": {
       "facts": [
@@ -5059,46 +5358,244 @@
       "observation_date": "2026-12-16"
     },
     "PU-08": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-28",
       "facts": [
         {
           "date": "2026-12-23",
           "text": "The Hay, nine simulated par-3 holes: 28 (+1), 1 birdie, 6 pars, 2 bogeys; 4/9 GIR, 0/9 three-putts. Putting mode unknown; practice only."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Zero three-putts reported in outdoor practice, denominator unknown; 25/30 from five feet. No official round evidence."
         }
       ],
       "observation_ids": [
-        "2026-12-23-Hay"
+        "2026-12-23-Hay",
+        "2026-12-28-putting-ladders",
+        "2026-12-28-5ft-putting"
       ],
       "references": [
         {
           "label": "December 23 practice diary",
           "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
         }
       ]
+    },
+    "SG-02": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "15 yd pitch over bunker: 8/9 solid, 8/9 on green, three subsequent putts made; carry/trajectory not measured."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-15yd-pitch"
+      ],
+      "observation_date": "2026-12-28"
+    },
+    "SG-03": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "Outdoor bunker: 12–11–9–3; 9/12 escapes on green, below 90% plan target despite 11/12 solid contact."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-bunker"
+      ],
+      "observation_date": "2026-12-28",
+      "next_action": "At next scheduled outdoor short-game session, record escape and leave distance by target."
+    },
+    "SG-04": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "Outdoor 15 yd pitch over bunker and 20 yd chip supplied distinct shot outcomes; lie/selection adherence unrecorded, no causal comparison."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-15yd-pitch",
+        "2026-12-28-20yd-chip"
+      ],
+      "observation_date": "2026-12-28"
+    },
+    "SG-06": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "15 yd pitch over bunker, significant break: 8/9 on green; difficult non-bunker lie type was not reported."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-15yd-pitch"
+      ],
+      "observation_date": "2026-12-28"
+    },
+    "SG-07": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "Outdoor chip/pitch/bunker and putting ladders; on-course transfer and randomization not established."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-20yd-chip",
+        "2026-12-28-15yd-pitch",
+        "2026-12-28-bunker",
+        "2026-12-28-putting-ladders"
+      ],
+      "observation_date": "2026-12-28"
+    },
+    "SG-08": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "Practice: 17 subsequent putts made across 33 short-game shots; no official scrambling rate or two-chip outcome recorded."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-20yd-chip",
+        "2026-12-28-15yd-pitch",
+        "2026-12-28-bunker"
+      ],
+      "observation_date": "2026-12-28"
+    },
+    "PU-02": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "Ladders: 12/16 (24–33 ft), 11/16 (54–60 ft) within six feet; 23/32 aggregate. Long-lag first set 4/8."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-putting-ladders"
+      ],
+      "observation_date": "2026-12-28"
+    },
+    "PU-03": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "5 ft: 25/30 made, 11 consecutive."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-5ft-putting"
+      ],
+      "observation_date": "2026-12-28"
+    },
+    "PU-07": {
+      "facts": [
+        {
+          "date": "2026-12-28",
+          "text": "Pitch over bunker involved significant break; two putting ladders measured; individual putt slopes and direction not recorded."
+        }
+      ],
+      "hypotheses": [],
+      "references": [
+        {
+          "label": "December 28 outdoor short-game diary",
+          "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_ids": [
+        "2026-12-28-15yd-pitch",
+        "2026-12-28-putting-ladders"
+      ],
+      "observation_date": "2026-12-28"
     }
   },
   "latest_session": {
-    "date": "2026-12-23",
-    "title": "Bright green — gap wedge precision and The Hay",
-    "summary": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data. The Hay, nine simulated par-3 holes: 28 (+1), 1 birdie, 6 pars, 2 bogeys; 4/9 GIR, 0/9 three-putts. Putting mode unknown; practice only. BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable. Original long-approach/driver experiment not evaluated. No official outdoor/index statistics changed.",
+    "date": "2026-12-28",
+    "title": "Green — outdoor short game, putting ladders and bunker escapes",
+    "summary": "GREEN. Outdoor short game: 20 yd chip 12–10–12–11, 15 yd pitch over bunker 9–8–8–3 (significant break), bunker 12–11–9–3 (attempts / solid / on green / subsequent putts made). Five feet 25/30 made, 11 consecutive; 24–33 ft 12/16 and 54–60 ft 11/16 within six feet (23/32 combined), two and zero holed from original distance respectively; zero three-putts reported (completed-hole denominator unspecified). Long-lag pace remains a proposed development test; actual duration, individual leaves, mindfulness and routine adherence unrecorded. No official round or index change.",
     "commitment_ids": [
-      "AP-01",
-      "AP-03",
-      "AP-04",
-      "AP-08",
+      "SG-01",
+      "SG-02",
+      "SG-03",
+      "SG-04",
+      "SG-06",
+      "SG-07",
+      "SG-08",
+      "PU-02",
+      "PU-03",
+      "PU-06",
+      "PU-07",
       "PU-08",
       "MG-01",
-      "MG-03",
-      "MG-04",
+      "PD-03",
       "PD-05"
     ],
     "observation_ids": [
-      "2026-12-23-GW",
-      "2026-12-23-Hay"
+      "2026-12-28-20yd-chip",
+      "2026-12-28-15yd-pitch",
+      "2026-12-28-bunker",
+      "2026-12-28-5ft-putting",
+      "2026-12-28-putting-ladders"
     ],
     "reference": {
-      "label": "December 23 practice diary",
-      "path": "../Diary Entries/2026/2026-12/20261223 - SWINGWELL Golf Diary Entry.md"
+      "label": "December 28 outdoor short-game diary",
+      "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
     }
   },
   "weekly_review": {

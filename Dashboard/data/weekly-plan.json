@@ -60,7 +60,12 @@
         "At least 8/12 lags within 6 ft; report hits/actual first putts. Aim for zero three-putts among completed holes; record denominator."
       ],
       "process_commitment": "Read the lie and slope, choose landing spot or pace, then commit.",
-      "stop_rule": "Shorten or stop if time or readiness demands. No catch-up."
+      "stop_rule": "Shorten or stop if time or readiness demands. No catch-up.",
+      "status": "completed",
+      "completed_on": "2026-12-28",
+      "summary": "GREEN. Outdoor short game: 20 yd chip 12–10–12–11, 15 yd pitch over bunker 9–8–8–3 (significant break), bunker 12–11–9–3 (attempts / solid / on green / subsequent putts made). Five feet 25/30 made, 11 consecutive; 24–33 ft 12/16 and 54–60 ft 11/16 within six feet (23/32 combined), two and zero holed from original distance respectively; zero three-putts reported (completed-hole denominator unspecified). Long-lag pace remains a proposed development test; actual duration, individual leaves, mindfulness and routine adherence unrecorded. No official round or index change.",
+      "diary_path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md",
+      "actual_duration_minutes": null
     },
     {
       "id": "2026-W53-S2",
