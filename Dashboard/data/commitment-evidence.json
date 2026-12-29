@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "matrix_version": "1.3",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Dated practice and outdoor evidence retained. All indoor tournament play is specialized practice; tournament scores/metrics remain in diaries, excluded from official Performance and GHIN. Practice averages separate from actual readable carries; no stock-yardage change inferred.",
   "observations": {
     "2026-11-22-full-swing-6i": {
@@ -3456,11 +3456,579 @@
           "denominator": 32
         }
       ]
+    },
+    "2026-12-29-full-swing-PW": {
+      "title": "Dec 29 — PW",
+      "date": "2026-12-29",
+      "source": "Ian's December 29 practice report and eight Full Swing shot-history photographs (IMG_1217–IMG_1221, IMG_1223–IMG_1225.jpeg)",
+      "sample_note": "4 distinctly readable rows; full per-club count unconfirmed.",
+      "summary_note": "Four readable rows (4–1); all four within ±10 yd at landing, three at finish. Actual warm-up/measurement labels unknown. Simulator displayed averages separate from readable subset; left negative/right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 116.4,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 122.2,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 92.4,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 77.1,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.2,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 79,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 7349,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 44.1,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": -5,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": -5.8,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": -2,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 1.4,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -3.4,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 27.8,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 48.5,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          113.9,
+          122.7,
+          121.9,
+          107.2
+        ],
+        "total": [
+          116.6,
+          132,
+          130.3,
+          109.8
+        ],
+        "side_carry": [
+          2.4,
+          -9.9,
+          -8.8,
+          -3.7
+        ],
+        "side_total": [
+          1.6,
+          -10.9,
+          -9.8,
+          -4.2
+        ],
+        "row_ids": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "coverage": "partial",
+        "label": "PW — readable carry history",
+        "order": "Displayed descending row numbers; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-29-full-swing-8i": {
+      "title": "Dec 29 — 8i",
+      "date": "2026-12-29",
+      "source": "Ian's December 29 practice report and eight Full Swing shot-history photographs (IMG_1217–IMG_1221, IMG_1223–IMG_1225.jpeg)",
+      "sample_note": "6 distinctly readable rows; full per-club count unconfirmed.",
+      "summary_note": "Six readable rows (10–5); all six within ±10 yd at landing, four at finish; five carries 136.7–147.0 yd and one 112.2 yd. Simulator displayed averages separate from readable subset; left negative/right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 137.2,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 143.1,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 102.3,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 76,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.35,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 85,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 7181,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 31,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": -5.8,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": -6.9,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": -1.8,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 2.9,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -4.8,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 23.8,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 46.5,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          142.3,
+          146.2,
+          136.7,
+          147,
+          112.2,
+          138.8
+        ],
+        "total": [
+          147.3,
+          146.2,
+          145.1,
+          148.4,
+          123.3,
+          148.4
+        ],
+        "side_carry": [
+          1,
+          -1.3,
+          -8,
+          -8.3,
+          -9.3,
+          -9.1
+        ],
+        "side_total": [
+          -1,
+          -1.8,
+          -9,
+          -8.9,
+          -10.7,
+          -10.1
+        ],
+        "row_ids": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "coverage": "partial",
+        "label": "8i — readable carry history",
+        "order": "Displayed descending row numbers; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-29-full-swing-4H": {
+      "title": "Dec 29 — 4H",
+      "date": "2026-12-29",
+      "source": "Ian's December 29 practice report and eight Full Swing shot-history photographs (IMG_1217–IMG_1221, IMG_1223–IMG_1225.jpeg)",
+      "sample_note": "5 distinctly readable rows; full per-club count unconfirmed.",
+      "summary_note": "Five readable rows (15–11); all five land 1.0–3.5 yd right (2.5 yd lateral range), carry range 144.3–183.7 yd (39.4 yd). Simulator displayed averages separate from readable subset; left negative/right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 163,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 186.4,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 113.1,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 79.6,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.42,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 57.3,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 2989,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 42.3,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": 2.2,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": 2.3,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": 1.4,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 4.3,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -2.9,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 16.5,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 33,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          149,
+          183.7,
+          144.3,
+          162.1,
+          175.9
+        ],
+        "total": [
+          170.6,
+          207.1,
+          172.8,
+          183,
+          198.3
+        ],
+        "side_carry": [
+          2.3,
+          3.5,
+          1.2,
+          2.8,
+          1
+        ],
+        "side_total": [
+          2.5,
+          3.5,
+          1.3,
+          3,
+          1.1
+        ],
+        "row_ids": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "coverage": "partial",
+        "label": "4H — readable carry history",
+        "order": "Displayed descending row numbers; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-29-full-swing-D": {
+      "title": "Dec 29 — D",
+      "date": "2026-12-29",
+      "source": "Ian's December 29 practice report and eight Full Swing shot-history photographs (IMG_1217–IMG_1221, IMG_1223–IMG_1225.jpeg)",
+      "sample_note": "7 distinctly readable rows; full per-club count unconfirmed.",
+      "summary_note": "Seven readable rows (23–17); 5/7 inside ±20 yd at landing and finish; two right misses, retain both. Mean club speed 92.6 mph; mean face-to-path −1.5°. Simulator displayed averages separate from readable subset; left negative/right positive.",
+      "metrics": [
+        {
+          "label": "Carry",
+          "value": 210.1,
+          "unit": "yd"
+        },
+        {
+          "label": "Total",
+          "value": 228.6,
+          "unit": "yd"
+        },
+        {
+          "label": "Ball speed",
+          "value": 132.7,
+          "unit": "mph"
+        },
+        {
+          "label": "Club speed",
+          "value": 92.6,
+          "unit": "mph"
+        },
+        {
+          "label": "Smash factor",
+          "value": 1.43,
+          "unit": ""
+        },
+        {
+          "label": "Apex",
+          "value": 88.7,
+          "unit": "ft"
+        },
+        {
+          "label": "Spin",
+          "value": 2284,
+          "unit": "rpm"
+        },
+        {
+          "label": "Proximity (not lateral deviation)",
+          "value": 63.8,
+          "unit": "ft"
+        },
+        {
+          "label": "Mean side carry",
+          "value": 11.2,
+          "unit": "yd"
+        },
+        {
+          "label": "Mean side total",
+          "value": 12.3,
+          "unit": "yd"
+        },
+        {
+          "label": "Face angle",
+          "value": 3.8,
+          "unit": "°"
+        },
+        {
+          "label": "Club path",
+          "value": 5.3,
+          "unit": "°"
+        },
+        {
+          "label": "Face to path",
+          "value": -1.5,
+          "unit": "°"
+        },
+        {
+          "label": "Launch angle",
+          "value": 17.6,
+          "unit": "°"
+        },
+        {
+          "label": "Descent angle",
+          "value": 38.9,
+          "unit": "°"
+        }
+      ],
+      "shots": {
+        "unit": "yd",
+        "carry": [
+          213.8,
+          215.5,
+          205.4,
+          200.7,
+          217.2,
+          211.8,
+          210
+        ],
+        "total": [
+          237.5,
+          230.3,
+          228.9,
+          217.5,
+          235.9,
+          230.5,
+          224.5
+        ],
+        "side_carry": [
+          -4.4,
+          35.6,
+          23.2,
+          10.7,
+          11,
+          5.8,
+          4.8
+        ],
+        "side_total": [
+          -5.4,
+          39,
+          27,
+          11.5,
+          12,
+          6.2,
+          5.2
+        ],
+        "row_ids": [
+          23,
+          22,
+          21,
+          20,
+          19,
+          18,
+          17
+        ],
+        "coverage": "partial",
+        "label": "D — readable carry history",
+        "order": "Displayed descending row numbers; no unseen shots reconstructed."
+      }
+    },
+    "2026-12-29-quivira-transfer": {
+      "title": "Quivira — two simulated holes, practice transfer",
+      "date": "2026-12-29",
+      "source": "Ian's December 29 practice report and eight Full Swing shot-history photographs (IMG_1217–IMG_1221, IMG_1223–IMG_1225.jpeg)",
+      "sample_note": "Two simulated holes, putting mode unspecified; not official outdoor data.",
+      "summary_note": "6th (157 yd par 3): deliberate bank to right embankment, rolled within 6 ft, one putt birdie. 18th (380 yd par 4): reported 228 yd drive fairway, underhit 6i 120 yd fairway, reported 40 yd chip within 4 ft, one putt par. Distances reported, not reconstructed; no round/index effect.",
+      "metrics": [
+        {
+          "label": "Holes",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "label": "Relative score",
+          "value": "−1 / E",
+          "unit": ""
+        },
+        {
+          "label": "Total score",
+          "value": 6,
+          "unit": "strokes"
+        },
+        {
+          "label": "Putts (simulated)",
+          "value": 2,
+          "unit": ""
+        },
+        {
+          "label": "Reported drive",
+          "value": 228,
+          "unit": "yd"
+        },
+        {
+          "label": "Mental state",
+          "value": "GREEN",
+          "unit": ""
+        }
+      ]
+    },
+    "2026-12-29-6i-recovery": {
+      "title": "Dec 29 — post-play six-iron recovery",
+      "date": "2026-12-29",
+      "source": "Ian's December 29 practice report and eight Full Swing shot-history photographs (IMG_1217–IMG_1221, IMG_1223–IMG_1225.jpeg)",
+      "sample_note": "Five attempts reported; no individual measurements or shots supplied.",
+      "summary_note": "After one reported 120 yd underhit approach, Ian hit 6i five times and recovered to a reported 150–160 yd carry range. Do not infer all five were in range or derive a new stock yardage.",
+      "metrics": [
+        {
+          "label": "Post-play attempts",
+          "value": 5,
+          "unit": ""
+        },
+        {
+          "label": "Reported restored carry range",
+          "value": "150–160",
+          "unit": "yd"
+        }
+      ]
     }
   },
   "commitments": {
     "AP-01": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3493,6 +4061,10 @@
         {
           "date": "2026-12-23",
           "text": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Displayed PW/8i means 116.4/137.2 yd carry; 8i one 112.2 yd outlier. No new stock yardage."
         }
       ],
       "observation_ids": [
@@ -3515,7 +4087,9 @@
         "2026-12-20-full-swing-8i",
         "2026-12-20-full-swing-4H",
         "2026-12-20-sim-transfer",
-        "2026-12-23-GW"
+        "2026-12-23-GW",
+        "2026-12-29-full-swing-PW",
+        "2026-12-29-full-swing-8i"
       ],
       "hypotheses": [
         {
@@ -3560,11 +4134,15 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "AP-02": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3597,6 +4175,10 @@
         {
           "date": "2026-12-20",
           "text": "8i 140.6 yd carry; 4/5 readable finish within ±5 yd; 4H 162.9 mean carry including 118 yd low flight; four carries 170.4–178.1. Birdie on par 3 after 8i to 10 ft."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "4H five readable carries 144.3–183.7 yd; 6i recovered reported 150–160 yd after five post-play attempts."
         }
       ],
       "observation_ids": [
@@ -3614,7 +4196,9 @@
         "2026-12-20-full-swing-PW",
         "2026-12-20-full-swing-8i",
         "2026-12-20-full-swing-4H",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-29-full-swing-4H",
+        "2026-12-29-6i-recovery"
       ],
       "hypotheses": [
         {
@@ -3651,6 +4235,10 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -3687,7 +4275,7 @@
       ]
     },
     "AP-03": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3712,6 +4300,10 @@
         {
           "date": "2026-12-23",
           "text": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "4H carry range 39.4 yd; 8i five of six 136.7–147 yd, 112.2 yd outlier; repeat when rested."
         }
       ],
       "observation_ids": [
@@ -3728,7 +4320,10 @@
         "2026-12-16-full-swing-6i",
         "2026-12-16-full-swing-4H",
         "2026-12-16-random-approaches",
-        "2026-12-23-GW"
+        "2026-12-23-GW",
+        "2026-12-29-full-swing-4H",
+        "2026-12-29-full-swing-8i",
+        "2026-12-29-6i-recovery"
       ],
       "hypotheses": [
         {
@@ -3761,11 +4356,15 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "AP-04": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -3798,6 +4397,10 @@
         {
           "date": "2026-12-23",
           "text": "14/15 gap-wedge attempts to 100 yd within the reported 5-yard circle (93.3%); one carried 115 yd and was 7 yd left. Circle radius versus diameter unspecified; no shot-by-shot data."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "4H all 5/5 1.0–3.5 yd right at landing; 8i 6/6 within ±10 yd; PW 4/4 within ±10 yd landing."
         }
       ],
       "observation_ids": [
@@ -3820,7 +4423,10 @@
         "2026-12-20-full-swing-8i",
         "2026-12-20-full-swing-4H",
         "2026-12-20-sim-transfer",
-        "2026-12-23-GW"
+        "2026-12-23-GW",
+        "2026-12-29-full-swing-4H",
+        "2026-12-29-full-swing-8i",
+        "2026-12-29-full-swing-PW"
       ],
       "hypotheses": [
         {
@@ -3865,6 +4471,10 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -4164,7 +4774,7 @@
       ]
     },
     "MG-01": {
-      "observation_date": "2026-12-28",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4209,6 +4819,10 @@
         {
           "date": "2026-12-28",
           "text": "GREEN mental state self-reported; less satisfactory long lag pace coexisted with excellent chipping."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "GREEN despite 05:00 practice and self-reported fatigue."
         }
       ],
       "observation_ids": [
@@ -4218,7 +4832,8 @@
         "2026-12-20-sim-transfer",
         "2026-12-23-Hay",
         "2026-12-28-20yd-chip",
-        "2026-12-28-putting-ladders"
+        "2026-12-28-putting-ladders",
+        "2026-12-29-quivira-transfer"
       ],
       "hypotheses": [
         {
@@ -4271,11 +4886,15 @@
         {
           "label": "December 28 outdoor short-game diary",
           "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "MG-03": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4312,6 +4931,10 @@
         {
           "date": "2026-12-23",
           "text": "BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Intentional embankment target on simulated sixth; routine adherence not independently tallied."
         }
       ],
       "observation_ids": [
@@ -4319,7 +4942,8 @@
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
         "2026-12-20-sim-transfer",
-        "2026-12-23-Hay"
+        "2026-12-23-Hay",
+        "2026-12-29-quivira-transfer"
       ],
       "hypotheses": [
         {
@@ -4364,11 +4988,15 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "MG-04": {
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4405,13 +5033,20 @@
         {
           "date": "2026-12-23",
           "text": "BRIGHT GREEN golf readiness; high swing trust (self-report). Independent per-shot free/guarded and solid/mishit tags unavailable."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Ian reported fatigue left only swing trust; 4H strong lateral control. No independent swing tags or causal claim."
         }
       ],
       "observation_ids": [
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
         "2026-12-20-sim-transfer",
-        "2026-12-23-Hay"
+        "2026-12-23-Hay",
+        "2026-12-29-full-swing-4H",
+        "2026-12-29-full-swing-D",
+        "2026-12-29-quivira-transfer"
       ],
       "hypotheses": [
         {
@@ -4476,11 +5111,15 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "MG-05": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4513,13 +5152,19 @@
         {
           "date": "2026-12-20",
           "text": "BRIGHT GREEN; setup felt solid but trust uncertain. Ian associates fat strike with indecision and hooks with 'T-Rex' action. No per-shot commitment labels; hypotheses only."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Responded to underhit 6i with successful simulated recovery and five post-play 6i attempts."
         }
       ],
       "observation_ids": [
         "2026-12-02-IWGR-round",
         "2026-12-16-random-approaches",
         "2026-12-19-sim-transfer",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-29-quivira-transfer",
+        "2026-12-29-6i-recovery"
       ],
       "hypotheses": [
         {
@@ -4564,11 +5209,15 @@
         {
           "label": "December 16 diary — long-approach calibration and swing trust",
           "path": "../Diary Entries/2026/2026-12/20261216 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
     "PD-05": {
-      "observation_date": "2026-12-28",
+      "observation_date": "2026-12-29",
       "facts": [
         {
           "date": "2026-11-22",
@@ -4593,6 +5242,10 @@
         {
           "date": "2026-12-28",
           "text": "December 28 outdoor practice diary completed with clarified notation, GREEN state and zero three-putts reported."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Dec 29 practice diary: GREEN, Full Swing measurements and two simulated holes."
         }
       ],
       "observation_ids": [
@@ -4603,7 +5256,13 @@
         "2026-12-28-15yd-pitch",
         "2026-12-28-bunker",
         "2026-12-28-5ft-putting",
-        "2026-12-28-putting-ladders"
+        "2026-12-28-putting-ladders",
+        "2026-12-29-full-swing-PW",
+        "2026-12-29-full-swing-8i",
+        "2026-12-29-full-swing-4H",
+        "2026-12-29-full-swing-D",
+        "2026-12-29-quivira-transfer",
+        "2026-12-29-6i-recovery"
       ],
       "hypotheses": [],
       "next_action": "Capture diary and plan completion each session; consolidate analysis at weekly review if cadence confirmed.",
@@ -4631,6 +5290,10 @@
         {
           "label": "December 28 outdoor short-game diary",
           "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ]
     },
@@ -4892,6 +5555,10 @@
         {
           "date": "2026-12-20",
           "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Driver mean side carry 11.2 yd right; 5/7 visible landings and finishes within ±20 yd; two right misses."
         }
       ],
       "hypotheses": [
@@ -4911,7 +5578,8 @@
         "2026-12-19-full-swing-D",
         "2026-12-19-sim-transfer",
         "2026-12-20-full-swing-D",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-29-full-swing-D"
       ],
       "references": [
         {
@@ -4933,9 +5601,13 @@
         {
           "label": "December 15 diary — driver trust and long-approach transfer",
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-29",
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-05": {
@@ -4955,6 +5627,10 @@
         {
           "date": "2026-12-20",
           "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Driver displayed club speed 92.6 mph and total 228.6 yd; lower speed than Dec 19 (96.8 mph) and Dec 20 (95.4 mph); no speed chase."
         }
       ],
       "hypotheses": [
@@ -4974,7 +5650,8 @@
         "2026-12-19-full-swing-D",
         "2026-12-19-sim-transfer",
         "2026-12-20-full-swing-D",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-29-full-swing-D"
       ],
       "references": [
         {
@@ -4992,9 +5669,13 @@
         {
           "label": "December 15 diary — driver trust and long-approach transfer",
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-29",
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-06": {
@@ -5014,6 +5695,10 @@
         {
           "date": "2026-12-20",
           "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Driver 210.1 yd carry / 228.6 yd total displayed; 5/7 readable within ±20 yd at landing and finish."
         }
       ],
       "hypotheses": [
@@ -5033,7 +5718,8 @@
         "2026-12-19-full-swing-D",
         "2026-12-19-sim-transfer",
         "2026-12-20-full-swing-D",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-29-full-swing-D"
       ],
       "references": [
         {
@@ -5051,9 +5737,13 @@
         {
           "label": "December 15 diary — driver trust and long-approach transfer",
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-29",
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-07": {
@@ -5073,6 +5763,10 @@
         {
           "date": "2026-12-20",
           "text": "After three holes, driver experiment: −4.6° mean face-to-path vs −8.7° Saturday, 95.4 vs 96.8 mph, 4/7 within ±20 yd both landing and finish. Both-side misses persisted; no controlled A/B labels."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Quivira simulated 380 yd par 4: reported 228 yd drive on fairway. Practice transfer only."
         }
       ],
       "hypotheses": [
@@ -5093,7 +5787,8 @@
         "2026-12-19-full-swing-D",
         "2026-12-19-sim-transfer",
         "2026-12-20-full-swing-D",
-        "2026-12-20-sim-transfer"
+        "2026-12-20-sim-transfer",
+        "2026-12-29-quivira-transfer"
       ],
       "references": [
         {
@@ -5111,9 +5806,13 @@
         {
           "label": "December 15 diary — driver trust and long-approach transfer",
           "path": "../Diary Entries/2026/2026-12/20261215 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-29",
       "next_action": "CW52: complete setup then let swing happen, label free/guarded before looking at data where practical; retain all shots and compare independently to contact and lateral outcome."
     },
     "DR-08": {
@@ -5295,6 +5994,10 @@
         {
           "date": "2026-12-28",
           "text": "All six drills reported with counts, including misses; compared proportional targets for chips, bunkers and lags. Mindfulness, routine adherence and actual duration unrecorded."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "22 readable shot rows across PW/8i/4H/D; five 6i attempts self-reported; planned 100 yd GW and independent trust/contact tags not measured."
         }
       ],
       "hypotheses": [],
@@ -5311,7 +6014,13 @@
         "2026-12-28-15yd-pitch",
         "2026-12-28-bunker",
         "2026-12-28-5ft-putting",
-        "2026-12-28-putting-ladders"
+        "2026-12-28-putting-ladders",
+        "2026-12-29-full-swing-PW",
+        "2026-12-29-full-swing-8i",
+        "2026-12-29-full-swing-4H",
+        "2026-12-29-full-swing-D",
+        "2026-12-29-quivira-transfer",
+        "2026-12-29-6i-recovery"
       ],
       "references": [
         {
@@ -5333,9 +6042,13 @@
         {
           "label": "December 28 outdoor short-game diary",
           "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ],
-      "observation_date": "2026-12-28",
+      "observation_date": "2026-12-29",
       "next_action": "Continue proportionate diary updates and consolidate at weekly review."
     },
     "CM-03": {
@@ -5429,6 +6142,10 @@
         {
           "date": "2026-12-28",
           "text": "Outdoor 15 yd pitch over bunker and 20 yd chip supplied distinct shot outcomes; lie/selection adherence unrecorded, no causal comparison."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Reported 40 yd chip to within 4 ft on simulated eighteenth; one putt par; not outdoor."
         }
       ],
       "hypotheses": [],
@@ -5436,13 +6153,18 @@
         {
           "label": "December 28 outdoor short-game diary",
           "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ],
       "observation_ids": [
         "2026-12-28-15yd-pitch",
-        "2026-12-28-20yd-chip"
+        "2026-12-28-20yd-chip",
+        "2026-12-29-quivira-transfer"
       ],
-      "observation_date": "2026-12-28"
+      "observation_date": "2026-12-29"
     },
     "SG-06": {
       "facts": [
@@ -5490,6 +6212,10 @@
         {
           "date": "2026-12-28",
           "text": "Practice: 17 subsequent putts made across 33 short-game shots; no official scrambling rate or two-chip outcome recorded."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Simulated par save after underhit 6i; one putt from within 4 ft. Not official scrambling."
         }
       ],
       "hypotheses": [],
@@ -5497,14 +6223,19 @@
         {
           "label": "December 28 outdoor short-game diary",
           "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+        },
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
         }
       ],
       "observation_ids": [
         "2026-12-28-20yd-chip",
         "2026-12-28-15yd-pitch",
-        "2026-12-28-bunker"
+        "2026-12-28-bunker",
+        "2026-12-29-quivira-transfer"
       ],
-      "observation_date": "2026-12-28"
+      "observation_date": "2026-12-29"
     },
     "PU-02": {
       "facts": [
@@ -5563,39 +6294,81 @@
         "2026-12-28-putting-ladders"
       ],
       "observation_date": "2026-12-28"
+    },
+    "AP-06": {
+      "facts": [
+        {
+          "date": "2026-12-29",
+          "text": "Quivira simulated par 3 used right embankment intentionally, rolled within 6 ft; birdie. Not outdoor evidence."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [
+        "2026-12-29-quivira-transfer"
+      ],
+      "references": [
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-29"
+    },
+    "DR-03": {
+      "facts": [
+        {
+          "date": "2026-12-29",
+          "text": "Driver displayed average face-to-path −1.5°, vs −8.7° on Dec 19 and −4.6° Dec 20; unequal contexts, no causal claim."
+        }
+      ],
+      "hypotheses": [],
+      "observation_ids": [
+        "2026-12-29-full-swing-D"
+      ],
+      "references": [
+        {
+          "label": "December 29 pre-round practice diary",
+          "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
+        }
+      ],
+      "observation_date": "2026-12-29"
     }
   },
   "latest_session": {
-    "date": "2026-12-28",
-    "title": "Green — outdoor short game, putting ladders and bunker escapes",
-    "summary": "GREEN. Outdoor short game: 20 yd chip 12–10–12–11, 15 yd pitch over bunker 9–8–8–3 (significant break), bunker 12–11–9–3 (attempts / solid / on green / subsequent putts made). Five feet 25/30 made, 11 consecutive; 24–33 ft 12/16 and 54–60 ft 11/16 within six feet (23/32 combined), two and zero holed from original distance respectively; zero three-putts reported (completed-hole denominator unspecified). Long-lag pace remains a proposed development test; actual duration, individual leaves, mindfulness and routine adherence unrecorded. No official round or index change.",
+    "date": "2026-12-29",
+    "title": "Green at 0500 — confident dispersion and Quivira transfer",
+    "summary": "05:00 Full Swing confidence primer, GREEN despite fatigue; self-reported swing trust. PW/8i/4H/D displayed mean carry 116.4/137.2/163.0/210.1 yd, total 122.2/143.1/186.4/228.6 yd; club speed 77.1/76.0/79.6/92.6 mph. 22 distinct readable rows; 4H all five landing 1.0–3.5 yd right, carry range 144.3–183.7; driver 5/7 within ±20 yd at landing and finish, two right misses. Quivira two simulated holes: birdie on 157 yd par 3 (#6) using embankment; par on 380 yd #18 after 228 yd fairway drive, 120 yd underhit 6i, 40 yd chip to within 4 ft and one putt. Five post-play 6i attempts restored reported carry range to 150–160 yd. Hypothesis encouraging but independent free/guarded × contact tags, setup adherence and target-specific GW criteria unrecorded. No outdoor/index change.",
     "commitment_ids": [
-      "SG-01",
-      "SG-02",
-      "SG-03",
+      "AP-01",
+      "AP-02",
+      "AP-03",
+      "AP-04",
+      "AP-06",
+      "DR-02",
+      "DR-03",
+      "DR-05",
+      "DR-06",
+      "DR-07",
       "SG-04",
-      "SG-06",
-      "SG-07",
       "SG-08",
-      "PU-02",
-      "PU-03",
-      "PU-06",
-      "PU-07",
-      "PU-08",
       "MG-01",
+      "MG-03",
+      "MG-04",
+      "MG-05",
       "PD-03",
       "PD-05"
     ],
     "observation_ids": [
-      "2026-12-28-20yd-chip",
-      "2026-12-28-15yd-pitch",
-      "2026-12-28-bunker",
-      "2026-12-28-5ft-putting",
-      "2026-12-28-putting-ladders"
+      "2026-12-29-full-swing-PW",
+      "2026-12-29-full-swing-8i",
+      "2026-12-29-full-swing-4H",
+      "2026-12-29-full-swing-D",
+      "2026-12-29-quivira-transfer",
+      "2026-12-29-6i-recovery"
     ],
     "reference": {
-      "label": "December 28 outdoor short-game diary",
-      "path": "../Diary Entries/2026/2026-12/20261228 - SWINGWELL Golf Diary Entry.md"
+      "label": "December 29 pre-round practice diary",
+      "path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md"
     }
   },
   "weekly_review": {

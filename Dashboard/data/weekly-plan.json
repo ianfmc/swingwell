@@ -116,7 +116,12 @@
         "Complete the pre-shot decision routine on all measured attempts; record count/actual. Natural speed, no speed chase."
       ],
       "process_commitment": "Choose, commit, swing freely; finish feeling ready to play.",
-      "stop_rule": "Optional. Skip or stop if family/time/readiness demands. No mechanical changes before round."
+      "stop_rule": "Optional. Skip or stop if family/time/readiness demands. No mechanical changes before round.",
+      "status": "completed",
+      "completed_on": "2026-12-29",
+      "summary": "05:00 Full Swing confidence primer, GREEN despite fatigue; self-reported swing trust. PW/8i/4H/D displayed mean carry 116.4/137.2/163.0/210.1 yd, total 122.2/143.1/186.4/228.6 yd; club speed 77.1/76.0/79.6/92.6 mph. 22 distinct readable rows; 4H all five landing 1.0–3.5 yd right, carry range 144.3–183.7; driver 5/7 within ±20 yd at landing and finish, two right misses. Quivira two simulated holes: birdie on 157 yd par 3 (#6) using embankment; par on 380 yd #18 after 228 yd fairway drive, 120 yd underhit 6i, 40 yd chip to within 4 ft and one putt. Five post-play 6i attempts restored reported carry range to 150–160 yd. Hypothesis encouraging but independent free/guarded × contact tags, setup adherence and target-specific GW criteria unrecorded. No outdoor/index change.",
+      "diary_path": "../Diary Entries/2026/2026-12/20261229 - SWINGWELL Golf Diary Entry.md",
+      "actual_duration_minutes": null
     }
   ],
   "review_ref": "../Monthly Summaries/SWINGWELL-Weekly-Review-2026-W52.md"
