@@ -336,7 +336,7 @@
         }
       });
 
-    fetch('data/practice-round-metrics.json?v=20261228')
+    fetch('data/practice-round-metrics.json?v=20261229')
       .then((response) => response.json())
       .then((metrics) => {
         document.querySelector('#practice-round-ratio').textContent = metrics.ratio.toFixed(1);
